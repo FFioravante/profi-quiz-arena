@@ -1,0 +1,5651 @@
+{
+ "meta": {
+  "titulo": "Banco inicial PROFI Quiz Arena",
+  "versao": "1.3",
+  "autor": "PROFI Interactive Labs"
+ },
+ "temas": [
+  {
+   "id": "logistica",
+   "nome": "Logística",
+   "cor": "#3FA9F5",
+   "icone": "📦"
+  },
+  {
+   "id": "pcp",
+   "nome": "PCP",
+   "cor": "#FFC93C",
+   "icone": "🏭"
+  },
+  {
+   "id": "gerais",
+   "nome": "Conhecimentos Gerais",
+   "cor": "#B07CFF",
+   "icone": "🌎"
+  },
+  {
+   "id": "esportes",
+   "nome": "Esportes",
+   "cor": "#20C08A",
+   "icone": "⚽"
+  },
+  {
+   "id": "entretenimento",
+   "nome": "Entretenimento",
+   "cor": "#FF5E8A",
+   "icone": "🎬"
+  }
+ ],
+ "perguntas": [
+  {
+   "id": "LOG-01",
+   "tema": "logistica",
+   "pergunta": "O que significa a sigla FIFO?",
+   "alternativas": [
+    "Primeiro que entra, primeiro que sai",
+    "Último que entra, primeiro que sai",
+    "Primeiro que vence, primeiro que sai",
+    "Fluxo interno de fornecimento organizado"
+   ],
+   "correta": 0,
+   "resposta": "Primeiro que entra, primeiro que sai (First In, First Out)",
+   "aceitar": [
+    "first in first out",
+    "o mais antigo sai primeiro"
+   ],
+   "explicacao": "No FIFO o lote que chegou antes é o primeiro a ser expedido, evitando produto parado e envelhecido."
+  },
+  {
+   "id": "LOG-02",
+   "tema": "logistica",
+   "pergunta": "No critério FEFO, qual produto deve sair primeiro do estoque?",
+   "alternativas": [
+    "O que chegou por último",
+    "O que vence primeiro",
+    "O mais barato",
+    "O que está mais perto da doca"
+   ],
+   "correta": 1,
+   "resposta": "O que vence primeiro (First Expired, First Out)",
+   "aceitar": [
+    "o de validade mais próxima",
+    "first expired first out"
+   ],
+   "explicacao": "FEFO olha a data de validade, não a de entrada. É o critério usado para alimentos e medicamentos."
+  },
+  {
+   "id": "LOG-03",
+   "tema": "logistica",
+   "pergunta": "O que significa a sigla LIFO?",
+   "alternativas": [
+    "Primeiro que entra, primeiro que sai",
+    "Lote identificado, fluxo organizado",
+    "Último que entra, primeiro que sai",
+    "Logística interna de fornecedores"
+   ],
+   "correta": 2,
+   "resposta": "Último que entra, primeiro que sai (Last In, First Out)",
+   "aceitar": [
+    "last in first out"
+   ],
+   "explicacao": "No LIFO o último item guardado é o primeiro a sair, como numa pilha de chapas ou em um porta-pallet drive-in."
+  },
+  {
+   "id": "LOG-04",
+   "tema": "logistica",
+   "pergunta": "Qual equipamento simples é usado para movimentar pallets no chão do armazém, empurrado pelo operador?",
+   "pergunta_aberta": "Como se chama o equipamento manual, com garfos e uma alavanca hidráulica, usado para arrastar pallets no chão?",
+   "alternativas": [
+    "Ponte rolante",
+    "Empilhadeira retrátil",
+    "Esteira transportadora",
+    "Paleteira manual"
+   ],
+   "correta": 3,
+   "resposta": "Paleteira manual",
+   "aceitar": [
+    "transpaleteira",
+    "carrinho hidráulico",
+    "paleteira"
+   ],
+   "explicacao": "A paleteira manual levanta o pallet só alguns centímetros, o suficiente para deslocá-lo. Não serve para empilhar."
+  },
+  {
+   "id": "LOG-05",
+   "tema": "logistica",
+   "pergunta": "Na Curva ABC de estoque, o que caracteriza os itens da classe A?",
+   "alternativas": [
+    "São muitos itens de baixo valor",
+    "São poucos itens que concentram a maior parte do valor",
+    "São os itens mais leves",
+    "São os itens com defeito"
+   ],
+   "correta": 1,
+   "resposta": "Poucos itens que concentram a maior parte do valor (cerca de 20% dos itens e 80% do valor)",
+   "aceitar": [
+    "os mais importantes",
+    "os de maior valor"
+   ],
+   "explicacao": "A classe A tem poucos itens, mas eles representam a maior parte do dinheiro investido. Por isso recebem controle mais rigoroso."
+  },
+  {
+   "id": "LOG-06",
+   "tema": "logistica",
+   "pergunta": "Como se chama a atividade de separar no estoque os itens de um pedido do cliente?",
+   "alternativas": [
+    "Picking",
+    "Cross docking",
+    "Inventário",
+    "Unitização"
+   ],
+   "correta": 0,
+   "resposta": "Picking (separação de pedidos)",
+   "aceitar": [
+    "separação",
+    "separação de pedidos"
+   ],
+   "explicacao": "Picking é a separação. Costuma ser a atividade que mais consome mão de obra dentro do armazém."
+  },
+  {
+   "id": "LOG-07",
+   "tema": "logistica",
+   "pergunta": "O que é o inventário rotativo?",
+   "alternativas": [
+    "Contar todo o estoque uma vez por ano com o armazém parado",
+    "Girar os pallets para conferir a etiqueta",
+    "Contar periodicamente uma parte dos itens, sem parar a operação",
+    "Trocar os produtos de posição todo mês"
+   ],
+   "correta": 2,
+   "resposta": "Contagem periódica de parte dos itens, sem parar a operação",
+   "aceitar": [
+    "contagem cíclica",
+    "contar um pouco de cada vez"
+   ],
+   "explicacao": "No rotativo (ou cíclico) o estoque é contado aos poucos, em ciclos. Assim o armazém não precisa fechar para o inventário."
+  },
+  {
+   "id": "LOG-08",
+   "tema": "logistica",
+   "pergunta": "O que é cross docking?",
+   "alternativas": [
+    "Guardar a carga por muito tempo para esperar preço melhor",
+    "Receber e expedir a mercadoria quase direto, sem armazenar",
+    "Trocar a doca de carregamento no meio da operação",
+    "Conferir a carga duas vezes"
+   ],
+   "correta": 1,
+   "resposta": "Receber e expedir a mercadoria quase direto, sem estocar",
+   "aceitar": [
+    "passa direto da doca de entrada para a de saída"
+   ],
+   "explicacao": "No cross docking a carga cruza o CD: chega, é separada por destino e sai no mesmo dia, sem ir para a armazenagem."
+  },
+  {
+   "id": "LOG-09",
+   "tema": "logistica",
+   "pergunta": "Qual documento fiscal acompanha a mercadoria durante o transporte?",
+   "alternativas": [
+    "Ordem de produção",
+    "Romaneio de separação",
+    "Nota fiscal (DANFE)",
+    "Ficha de inventário"
+   ],
+   "correta": 2,
+   "resposta": "Nota fiscal (DANFE da NF-e)",
+   "aceitar": [
+    "nota fiscal",
+    "NF-e",
+    "DANFE"
+   ],
+   "explicacao": "A NF-e é eletrônica; o DANFE é a versão impressa que viaja com a carga e é conferida na fiscalização e no recebimento."
+  },
+  {
+   "id": "LOG-10",
+   "tema": "logistica",
+   "pergunta": "O que é lead time?",
+   "alternativas": [
+    "O tempo entre fazer o pedido e receber o produto",
+    "O tempo que o motorista dirige por dia",
+    "O líder do turno do armazém",
+    "O prazo de validade do produto"
+   ],
+   "correta": 0,
+   "resposta": "O tempo entre o pedido e a entrega (ou disponibilidade) do produto",
+   "aceitar": [
+    "tempo de atendimento",
+    "tempo de ressuprimento"
+   ],
+   "explicacao": "Lead time é o tempo total do ciclo: do pedido até o produto estar disponível. Quanto maior, mais estoque de segurança é preciso."
+  },
+  {
+   "id": "LOG-11",
+   "tema": "logistica",
+   "pergunta": "Qual modal de transporte leva a maior parte das cargas no Brasil?",
+   "alternativas": [
+    "Ferroviário",
+    "Aquaviário",
+    "Aéreo",
+    "Rodoviário"
+   ],
+   "correta": 3,
+   "resposta": "Rodoviário (caminhões)",
+   "aceitar": [
+    "caminhão",
+    "rodovias"
+   ],
+   "explicacao": "O Brasil depende muito das rodovias: mais da metade da carga viaja de caminhão, mesmo em longas distâncias."
+  },
+  {
+   "id": "LOG-12",
+   "tema": "logistica",
+   "pergunta": "O que é um WMS?",
+   "alternativas": [
+    "Um tipo de empilhadeira elétrica",
+    "Um sistema de gerenciamento de armazém",
+    "Uma norma de segurança do trabalho",
+    "Um modelo de pallet"
+   ],
+   "correta": 1,
+   "resposta": "Sistema de gerenciamento de armazém (Warehouse Management System)",
+   "aceitar": [
+    "warehouse management system",
+    "software do armazém"
+   ],
+   "explicacao": "O WMS controla endereços, entradas, separação e inventário, e diz ao operador onde guardar e de onde tirar cada item."
+  },
+  {
+   "id": "LOG-13",
+   "tema": "logistica",
+   "pergunta": "Para que serve o estoque de segurança?",
+   "alternativas": [
+    "Para guardar produtos com defeito",
+    "Para proteger o atendimento contra atrasos e variações da demanda",
+    "Para deixar o armazém mais cheio",
+    "Para separar produtos perigosos"
+   ],
+   "correta": 1,
+   "resposta": "Proteger contra atrasos do fornecedor e variações de demanda",
+   "aceitar": [
+    "evitar falta de produto",
+    "evitar ruptura"
+   ],
+   "explicacao": "É uma quantidade extra que só é usada quando algo sai do planejado, evitando a ruptura (falta do produto)."
+  },
+  {
+   "id": "LOG-14",
+   "tema": "logistica",
+   "pergunta": "O que é logística reversa?",
+   "alternativas": [
+    "Entregar os pedidos na ordem inversa",
+    "Dirigir o caminhão de ré na doca",
+    "O retorno de produtos e embalagens para reaproveitamento ou descarte correto",
+    "Comprar do cliente em vez de vender"
+   ],
+   "correta": 2,
+   "resposta": "Retorno de produtos, embalagens ou resíduos para reaproveitamento ou descarte correto",
+   "aceitar": [
+    "devolução e reciclagem",
+    "o caminho de volta do produto"
+   ],
+   "explicacao": "É o fluxo do consumidor de volta para a empresa: devoluções, recall, pilhas, pneus, embalagens retornáveis."
+  },
+  {
+   "id": "LOG-15",
+   "tema": "logistica",
+   "pergunta": "O que significa a sigla EPI?",
+   "alternativas": [
+    "Equipamento de Proteção Individual",
+    "Estoque de Produtos Industriais",
+    "Etiqueta de Produto Identificado",
+    "Equipe de Prevenção Interna"
+   ],
+   "correta": 0,
+   "resposta": "Equipamento de Proteção Individual",
+   "aceitar": [],
+   "explicacao": "Botina, luvas, capacete e protetor auricular são EPIs. No armazém, a botina de bico protegido é obrigatória."
+  },
+  {
+   "id": "LOG-16",
+   "tema": "logistica",
+   "pergunta": "O que é o endereçamento de um armazém?",
+   "alternativas": [
+    "O CEP do armazém",
+    "A lista de clientes atendidos",
+    "A identificação de cada posição de estoque (rua, prédio, nível, posição)",
+    "O cadastro dos motoristas"
+   ],
+   "correta": 2,
+   "resposta": "A identificação de cada posição de estoque (rua, prédio, nível e posição)",
+   "aceitar": [
+    "dar um endereço para cada local do estoque"
+   ],
+   "explicacao": "Com o endereço, qualquer pessoa ou sistema encontra o produto sem depender da memória de quem guardou."
+  },
+  {
+   "id": "LOG-17",
+   "tema": "logistica",
+   "pergunta": "Quais são as medidas do pallet padrão PBR?",
+   "alternativas": [
+    "0,80 m × 1,20 m",
+    "1,00 m × 1,20 m",
+    "1,20 m × 1,20 m",
+    "1,00 m × 1,00 m"
+   ],
+   "correta": 1,
+   "resposta": "1,00 m × 1,20 m",
+   "aceitar": [
+    "1 por 1,20",
+    "100 por 120 cm"
+   ],
+   "explicacao": "O PBR é o pallet padrão brasileiro. As medidas de 1,00 × 1,20 m orientam porta-pallets, caminhões e docas."
+  },
+  {
+   "id": "LOG-18",
+   "tema": "logistica",
+   "pergunta": "O que mede a acuracidade de estoque?",
+   "alternativas": [
+    "A velocidade das empilhadeiras",
+    "Quanto o estoque físico bate com o registrado no sistema",
+    "A quantidade de pedidos atrasados",
+    "O peso total do estoque"
+   ],
+   "correta": 1,
+   "resposta": "O quanto o estoque físico confere com o estoque do sistema",
+   "aceitar": [
+    "precisão do estoque",
+    "estoque físico igual ao do sistema"
+   ],
+   "explicacao": "Se o sistema diz 10 e na prateleira tem 8, a acuracidade caiu. Sem ela, vendemos o que não temos."
+  },
+  {
+   "id": "LOG-19",
+   "tema": "logistica",
+   "pergunta": "Como se chama a etapa em que a mercadoria é conferida, carregada e despachada para o cliente?",
+   "alternativas": [
+    "Recebimento",
+    "Armazenagem",
+    "Expedição",
+    "Inventário"
+   ],
+   "correta": 2,
+   "resposta": "Expedição",
+   "aceitar": [
+    "despacho",
+    "carregamento"
+   ],
+   "explicacao": "A expedição é a última etapa dentro do armazém. Erro aqui chega direto ao cliente."
+  },
+  {
+   "id": "LOG-20",
+   "tema": "logistica",
+   "pergunta": "Qual modal é o mais indicado para levar grandes volumes de grãos e minério por longas distâncias em terra?",
+   "alternativas": [
+    "Ferroviário",
+    "Aéreo",
+    "Rodoviário com vans",
+    "Dutoviário"
+   ],
+   "correta": 0,
+   "resposta": "Ferroviário (trem)",
+   "aceitar": [
+    "trem",
+    "ferrovia"
+   ],
+   "explicacao": "O trem carrega muito volume com custo baixo por tonelada em longas distâncias, ideal para granéis."
+  },
+  {
+   "id": "LOG-21",
+   "tema": "logistica",
+   "pergunta": "O que significa a sigla CD em logística?",
+   "alternativas": [
+    "Controle de Documentos",
+    "Carga Dividida",
+    "Centro de Distribuição",
+    "Custo Direto"
+   ],
+   "correta": 2,
+   "resposta": "Centro de Distribuição",
+   "aceitar": [],
+   "explicacao": "O CD recebe de vários fornecedores e distribui para lojas ou clientes, concentrando estoque em um ponto estratégico."
+  },
+  {
+   "id": "LOG-22",
+   "tema": "logistica",
+   "pergunta": "No armazém, para que serve a doca?",
+   "alternativas": [
+    "Para guardar os EPIs",
+    "Para carga e descarga dos veículos",
+    "Para o descanso dos operadores",
+    "Para armazenar produtos perigosos"
+   ],
+   "correta": 1,
+   "resposta": "Para carregar e descarregar os veículos",
+   "aceitar": [
+    "carga e descarga",
+    "encostar o caminhão"
+   ],
+   "explicacao": "A doca é a ponte entre o caminhão e o armazém. A altura e o nivelador facilitam a entrada das paleteiras."
+  },
+  {
+   "id": "LOG-23",
+   "tema": "logistica",
+   "pergunta": "No picking by light, o que indica ao operador onde pegar o produto?",
+   "alternativas": [
+    "Uma lista impressa",
+    "Um comando de voz",
+    "Luzes instaladas nas posições, mostrando local e quantidade",
+    "O supervisor apontando"
+   ],
+   "correta": 2,
+   "resposta": "Luzes (displays) nas posições, indicando o local e a quantidade",
+   "aceitar": [
+    "luz acesa na prateleira",
+    "led na posição"
+   ],
+   "explicacao": "A luz acende na posição certa com a quantidade. O operador pega, confirma no botão e segue: rápido e com menos erros."
+  },
+  {
+   "id": "LOG-24",
+   "tema": "logistica",
+   "pergunta": "O que indica o giro de estoque?",
+   "alternativas": [
+    "Quantas vezes o estoque se renova em um período",
+    "Quantos pallets cabem em uma rua",
+    "O sentido de circulação das empilhadeiras",
+    "Quantas vezes o produto foi contado"
+   ],
+   "correta": 0,
+   "resposta": "Quantas vezes o estoque se renova em um período",
+   "aceitar": [
+    "rotatividade do estoque"
+   ],
+   "explicacao": "Giro alto quer dizer que o produto vende e é reposto rápido. Giro baixo indica dinheiro parado no armazém."
+  },
+  {
+   "id": "LOG-25",
+   "tema": "logistica",
+   "pergunta": "O que é a \"última milha\" (last mile) na logística?",
+   "alternativas": [
+    "O último caminhão do dia",
+    "A etapa final da entrega, até o cliente final",
+    "A distância máxima permitida por lei",
+    "O último corredor do armazém"
+   ],
+   "correta": 1,
+   "resposta": "A etapa final da entrega até o cliente final",
+   "aceitar": [
+    "entrega na casa do cliente"
+   ],
+   "explicacao": "É o trecho mais caro e difícil: muitas paradas, trânsito e cliente ausente. O e-commerce tornou essa etapa central."
+  },
+  {
+   "id": "LOG-26",
+   "tema": "logistica",
+   "pergunta": "O que é o ponto de pedido (ponto de reposição)?",
+   "alternativas": [
+    "O local onde o cliente retira o pedido",
+    "O dia do mês em que se faz o inventário",
+    "O nível de estoque que indica a hora de fazer um novo pedido",
+    "O valor mínimo de uma compra"
+   ],
+   "correta": 2,
+   "resposta": "O nível de estoque que indica a hora de pedir de novo",
+   "aceitar": [
+    "ponto de reposição",
+    "hora de comprar"
+   ],
+   "explicacao": "Quando o estoque cai até esse nível, faz-se o pedido para a reposição chegar antes de acabar."
+  },
+  {
+   "id": "LOG-27",
+   "tema": "logistica",
+   "pergunta": "Qual equipamento é mais indicado para guardar pallets em grandes alturas e corredores estreitos?",
+   "alternativas": [
+    "Empilhadeira retrátil",
+    "Paleteira manual",
+    "Carrinho plataforma",
+    "Esteira de roletes"
+   ],
+   "correta": 0,
+   "resposta": "Empilhadeira retrátil",
+   "aceitar": [
+    "retrátil"
+   ],
+   "explicacao": "O mastro da retrátil avança e recua, o que permite trabalhar alto em corredores mais estreitos."
+  },
+  {
+   "id": "LOG-28",
+   "tema": "logistica",
+   "pergunta": "Como se chama a estrutura metálica com vários níveis usada para armazenar pallets?",
+   "alternativas": [
+    "Mezanino",
+    "Doca",
+    "Cantilever",
+    "Porta-pallet"
+   ],
+   "correta": 3,
+   "resposta": "Porta-pallet",
+   "aceitar": [
+    "porta pallet",
+    "estante porta-pallet"
+   ],
+   "explicacao": "O porta-pallet aproveita a altura do armazém e dá um endereço para cada pallet."
+  },
+  {
+   "id": "LOG-29",
+   "tema": "logistica",
+   "pergunta": "O que é unitização de carga?",
+   "alternativas": [
+    "Separar a carga em unidades menores",
+    "Juntar vários volumes em uma unidade maior, como um pallet ou contêiner",
+    "Contar as unidades na nota fiscal",
+    "Usar um só tipo de caminhão"
+   ],
+   "correta": 1,
+   "resposta": "Agrupar vários volumes em uma unidade maior (pallet, contêiner)",
+   "aceitar": [
+    "paletizar",
+    "agrupar a carga"
+   ],
+   "explicacao": "Unitizar reduz o número de movimentações e protege a carga: move-se um pallet em vez de 40 caixas."
+  },
+  {
+   "id": "LOG-30",
+   "tema": "logistica",
+   "pergunta": "Para que serve o filme stretch na expedição?",
+   "alternativas": [
+    "Identificar o cliente da carga",
+    "Envolver e estabilizar a carga no pallet",
+    "Refrigerar os produtos",
+    "Substituir a nota fiscal"
+   ],
+   "correta": 1,
+   "resposta": "Envolver e firmar a carga no pallet",
+   "aceitar": [
+    "amarrar a carga",
+    "proteger a carga"
+   ],
+   "explicacao": "O stretch segura as caixas no pallet e evita que tombem ou se desmontem no transporte."
+  },
+  {
+   "id": "LOG-31",
+   "tema": "logistica",
+   "pergunta": "Como se chama a navegação de cargas entre portos do mesmo país?",
+   "alternativas": [
+    "Longo curso",
+    "Navegação interior",
+    "Transbordo",
+    "Cabotagem"
+   ],
+   "correta": 3,
+   "resposta": "Cabotagem",
+   "aceitar": [],
+   "explicacao": "Cabotagem é navegar pela costa do próprio país. Longo curso é entre países."
+  },
+  {
+   "id": "LOG-32",
+   "tema": "logistica",
+   "pergunta": "Quais são os dois tamanhos mais comuns de contêiner?",
+   "alternativas": [
+    "20 e 40 pés",
+    "10 e 30 pés",
+    "15 e 45 pés",
+    "25 e 50 pés"
+   ],
+   "correta": 0,
+   "resposta": "20 e 40 pés",
+   "aceitar": [
+    "20 pés e 40 pés"
+   ],
+   "explicacao": "O contêiner de 20 pés tem cerca de 6 metros; o de 40, cerca de 12 metros."
+  },
+  {
+   "id": "LOG-33",
+   "tema": "logistica",
+   "pergunta": "O que mede o indicador OTIF?",
+   "alternativas": [
+    "Ocupação total do armazém",
+    "Custo do frete por tonelada",
+    "Entregas feitas no prazo e completas",
+    "Tempo de vida das empilhadeiras"
+   ],
+   "correta": 2,
+   "resposta": "Entregas no prazo e completas (On Time In Full)",
+   "aceitar": [
+    "on time in full",
+    "no prazo e completo"
+   ],
+   "explicacao": "Só conta como OTIF a entrega que chegou na data certa E com tudo o que foi pedido."
+  },
+  {
+   "id": "LOG-34",
+   "tema": "logistica",
+   "pergunta": "Como se chama o dano físico sofrido pela mercadoria durante a movimentação ou o transporte?",
+   "alternativas": [
+    "Ruptura",
+    "Obsolescência",
+    "Avaria",
+    "Devolução"
+   ],
+   "correta": 2,
+   "resposta": "Avaria",
+   "aceitar": [
+    "dano",
+    "produto avariado"
+   ],
+   "explicacao": "Avaria gera perda, retrabalho e reclamação. Boa embalagem e manuseio correto evitam a maioria."
+  },
+  {
+   "id": "LOG-35",
+   "tema": "logistica",
+   "pergunta": "Qual documento lista os volumes de uma carga para conferência no carregamento e na entrega?",
+   "alternativas": [
+    "Romaneio de carga",
+    "Ordem de produção",
+    "Ficha de EPI",
+    "Curva ABC"
+   ],
+   "correta": 0,
+   "resposta": "Romaneio de carga",
+   "aceitar": [
+    "romaneio"
+   ],
+   "explicacao": "O romaneio detalha o que vai no veículo: volumes, pedidos e destinos. Ajuda a conferir sem erro."
+  },
+  {
+   "id": "LOG-36",
+   "tema": "logistica",
+   "pergunta": "Na conferência cega do recebimento, o que o conferente faz?",
+   "alternativas": [
+    "Confere de olhos vendados",
+    "Aceita a carga sem conferir",
+    "Confere só a nota fiscal",
+    "Conta a mercadoria sem saber a quantidade que está na nota"
+   ],
+   "correta": 3,
+   "resposta": "Conta sem saber a quantidade da nota fiscal",
+   "aceitar": [
+    "conta sem ver a nota"
+   ],
+   "explicacao": "Sem ver o número esperado, o conferente não é influenciado e a contagem fica mais confiável."
+  },
+  {
+   "id": "LOG-37",
+   "tema": "logistica",
+   "pergunta": "Na Curva ABC, como são os itens da classe C?",
+   "alternativas": [
+    "Poucos itens de altíssimo valor",
+    "Muitos itens que representam pouco valor",
+    "Itens com defeito",
+    "Itens que vencem primeiro"
+   ],
+   "correta": 1,
+   "resposta": "Muitos itens de pouco valor",
+   "aceitar": [
+    "grande quantidade e baixo valor"
+   ],
+   "explicacao": "A classe C tem muitos itens, mas pouco dinheiro investido. Pode ter controle mais simples."
+  },
+  {
+   "id": "LOG-38",
+   "tema": "logistica",
+   "pergunta": "O que é o milk run na logística?",
+   "alternativas": [
+    "Transporte exclusivo de leite",
+    "Coleta programada em vários fornecedores, num roteiro fixo",
+    "Entrega expressa no mesmo dia",
+    "Devolução de embalagens vazias"
+   ],
+   "correta": 1,
+   "resposta": "Coleta programada em vários fornecedores num roteiro fixo",
+   "aceitar": [
+    "roteiro de coleta",
+    "coleta programada"
+   ],
+   "explicacao": "O nome vem do leiteiro, que passava nas casas sempre na mesma rota. Reduz frete e estoque."
+  },
+  {
+   "id": "LOG-39",
+   "tema": "logistica",
+   "pergunta": "O que é rastreabilidade?",
+   "alternativas": [
+    "Rastrear o celular do motorista",
+    "Contar os itens do estoque",
+    "Limpar o rastro das empilhadeiras",
+    "Saber a origem, o caminho e o destino de um produto ou lote"
+   ],
+   "correta": 3,
+   "resposta": "Saber a origem, o caminho e o destino de um produto ou lote",
+   "aceitar": [
+    "rastrear o lote",
+    "histórico do produto"
+   ],
+   "explicacao": "Com rastreabilidade dá para fazer recall só do lote com problema, sem recolher tudo."
+  },
+  {
+   "id": "LOG-40",
+   "tema": "logistica",
+   "pergunta": "O que é a cadeia de suprimentos (supply chain)?",
+   "alternativas": [
+    "O conjunto de empresas e etapas da matéria-prima até o cliente final",
+    "A corrente usada para prender a carga",
+    "O setor de compras de uma empresa",
+    "A lista de fornecedores aprovados"
+   ],
+   "correta": 0,
+   "resposta": "O conjunto de empresas e etapas da matéria-prima até o cliente final",
+   "aceitar": [
+    "supply chain"
+   ],
+   "explicacao": "Fornecedor, fábrica, CD, transportadora e loja formam uma cadeia: um elo com problema afeta todos."
+  },
+  {
+   "id": "LOG-41",
+   "tema": "logistica",
+   "pergunta": "Como se chama a etapa de embalar e preparar os pedidos já separados para o envio?",
+   "alternativas": [
+    "Picking",
+    "Putaway",
+    "Packing",
+    "Inventário"
+   ],
+   "correta": 2,
+   "resposta": "Packing (embalagem)",
+   "aceitar": [
+    "embalagem",
+    "embalar"
+   ],
+   "explicacao": "Depois do picking (separar) vem o packing (embalar). Putaway é guardar o produto no endereço."
+  },
+  {
+   "id": "LOG-42",
+   "tema": "logistica",
+   "pergunta": "Em qual estrutura a empilhadeira entra nos corredores da própria estante, sendo comum o LIFO?",
+   "alternativas": [
+    "Porta-pallet seletivo",
+    "Flow rack",
+    "Drive-in",
+    "Cantilever"
+   ],
+   "correta": 2,
+   "resposta": "Drive-in",
+   "aceitar": [
+    "drive in"
+   ],
+   "explicacao": "No drive-in os pallets ficam em túneis: o último a entrar fica na frente e sai primeiro."
+  },
+  {
+   "id": "LOG-43",
+   "tema": "logistica",
+   "pergunta": "Qual Norma Regulamentadora trata de transporte, movimentação, armazenagem e manuseio de materiais?",
+   "alternativas": [
+    "NR-11",
+    "NR-10",
+    "NR-35",
+    "NR-32"
+   ],
+   "correta": 0,
+   "resposta": "NR-11",
+   "aceitar": [
+    "NR 11",
+    "norma 11"
+   ],
+   "explicacao": "A NR-11 traz as regras de segurança para empilhadeiras, armazenagem e movimentação de cargas."
+  },
+  {
+   "id": "LOG-44",
+   "tema": "logistica",
+   "pergunta": "Qual cor identifica os equipamentos de combate a incêndio no armazém?",
+   "alternativas": [
+    "Amarelo",
+    "Verde",
+    "Azul",
+    "Vermelho"
+   ],
+   "correta": 3,
+   "resposta": "Vermelho",
+   "aceitar": [],
+   "explicacao": "Extintores, hidrantes e sua sinalização ficam em vermelho para serem achados rápido numa emergência."
+  },
+  {
+   "id": "LOG-45",
+   "tema": "logistica",
+   "pergunta": "No frete CIF, quem paga o transporte até o destino?",
+   "alternativas": [
+    "O comprador (destinatário)",
+    "O vendedor (remetente)",
+    "A transportadora",
+    "O governo"
+   ],
+   "correta": 1,
+   "resposta": "O vendedor (remetente)",
+   "aceitar": [
+    "quem vende",
+    "o remetente"
+   ],
+   "explicacao": "CIF: o vendedor paga o frete. FOB: o comprador assume o frete a partir da retirada."
+  },
+  {
+   "id": "LOG-46",
+   "tema": "logistica",
+   "pergunta": "Como se chama a contagem de todos os itens do estoque de uma só vez, geralmente com a operação parada?",
+   "alternativas": [
+    "Inventário rotativo",
+    "Inventário geral",
+    "Conferência cega",
+    "Picking"
+   ],
+   "correta": 1,
+   "resposta": "Inventário geral (periódico)",
+   "aceitar": [
+    "inventário anual",
+    "inventário periódico"
+   ],
+   "explicacao": "O inventário geral costuma ser anual e exige parar a operação. O rotativo conta aos poucos."
+  },
+  {
+   "id": "LOG-47",
+   "tema": "logistica",
+   "pergunta": "O que é um SKU?",
+   "alternativas": [
+    "Um tipo de pallet",
+    "Um modal de transporte",
+    "O nome do sistema do armazém",
+    "O código que identifica cada item único do estoque"
+   ],
+   "correta": 3,
+   "resposta": "O código que identifica cada item único do estoque (Stock Keeping Unit)",
+   "aceitar": [
+    "stock keeping unit",
+    "código do item"
+   ],
+   "explicacao": "Camiseta azul P e camiseta azul M são SKUs diferentes, mesmo sendo o mesmo produto."
+  },
+  {
+   "id": "LOG-48",
+   "tema": "logistica",
+   "pergunta": "Como se chama a falta do produto no estoque ou na prateleira quando o cliente quer comprar?",
+   "alternativas": [
+    "Ruptura",
+    "Avaria",
+    "Giro",
+    "Acuracidade"
+   ],
+   "correta": 0,
+   "resposta": "Ruptura",
+   "aceitar": [
+    "falta de estoque",
+    "stockout"
+   ],
+   "explicacao": "Ruptura é venda perdida e cliente insatisfeito. O estoque de segurança existe para evitá-la."
+  },
+  {
+   "id": "LOG-49",
+   "tema": "logistica",
+   "pergunta": "Qual modal transporta líquidos e gases por tubulações, como petróleo e gás natural?",
+   "alternativas": [
+    "Ferroviário",
+    "Aquaviário",
+    "Dutoviário",
+    "Rodoviário"
+   ],
+   "correta": 2,
+   "resposta": "Dutoviário",
+   "aceitar": [
+    "dutos",
+    "gasoduto",
+    "oleoduto"
+   ],
+   "explicacao": "Os dutos têm custo alto para construir, mas operam sem parar e com custo baixo por volume."
+  },
+  {
+   "id": "LOG-50",
+   "tema": "logistica",
+   "pergunta": "Como se chama o planejamento da melhor sequência de entregas de um veículo?",
+   "alternativas": [
+    "Unitização",
+    "Paletização",
+    "Roteirização",
+    "Consolidação"
+   ],
+   "correta": 2,
+   "resposta": "Roteirização",
+   "aceitar": [
+    "roteiro",
+    "planejar a rota"
+   ],
+   "explicacao": "Roteirizar bem reduz quilômetros, combustível e atrasos, e cumpre as janelas de entrega."
+  },
+  {
+   "id": "LOG-51",
+   "tema": "logistica",
+   "pergunta": "Chegaram dois lotes de vacina: o Lote 1 em março, vencendo em dezembro, e o Lote 2 em abril, vencendo em outubro. Qual deve sair primeiro?",
+   "alternativas": [
+    "O Lote 1, pelo critério FIFO",
+    "Tanto faz, os dois estão na validade",
+    "Metade de cada lote",
+    "O Lote 2, pelo critério FEFO"
+   ],
+   "correta": 3,
+   "resposta": "O Lote 2 (FEFO: vence primeiro)",
+   "aceitar": [
+    "lote 2",
+    "o que vence em outubro"
+   ],
+   "explicacao": "Pegadinha: o Lote 1 chegou antes, mas o Lote 2 vence antes. Para produtos com validade, vale o FEFO.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-52",
+   "tema": "logistica",
+   "pergunta": "Na Curva ABC, o que define se um item é classe A?",
+   "alternativas": [
+    "A quantidade de unidades no estoque",
+    "O valor que ele movimenta (consumo × custo)",
+    "O tamanho ou o peso do item",
+    "A ordem alfabética do código"
+   ],
+   "correta": 1,
+   "resposta": "O valor que movimenta (consumo × custo unitário)",
+   "aceitar": [
+    "valor",
+    "consumo vezes custo"
+   ],
+   "explicacao": "Pegadinha: ter muitas unidades não faz um item ser A. Um parafuso pode ter milhares de unidades e ser classe C.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-53",
+   "tema": "logistica",
+   "pergunta": "Um item consome 20 unidades por dia, o lead time é de 10 dias e o estoque de segurança é de 50. Qual é o ponto de pedido?",
+   "alternativas": [
+    "200 unidades",
+    "300 unidades",
+    "250 unidades",
+    "70 unidades"
+   ],
+   "correta": 2,
+   "resposta": "250 unidades",
+   "aceitar": [
+    "250"
+   ],
+   "explicacao": "Ponto de pedido = consumo × lead time + segurança = 20 × 10 + 50 = 250. Esquecer a segurança dá 200.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-54",
+   "tema": "logistica",
+   "pergunta": "Um item vende 1.200 unidades por ano e tem estoque médio de 100 unidades. Qual é o giro de estoque?",
+   "alternativas": [
+    "12 vezes por ano",
+    "120 vezes por ano",
+    "1,2 vez por ano",
+    "100 vezes por ano"
+   ],
+   "correta": 0,
+   "resposta": "12 vezes por ano",
+   "aceitar": [
+    "12"
+   ],
+   "explicacao": "Giro = saídas ÷ estoque médio = 1.200 ÷ 100 = 12. Ou seja, o estoque se renova uma vez por mês.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-55",
+   "tema": "logistica",
+   "pergunta": "Por que a empilhadeira contrabalançada tem um peso grande na parte de trás?",
+   "alternativas": [
+    "Para equilibrar a carga erguida nos garfos e não tombar para a frente",
+    "Para andar mais rápido nas rampas",
+    "Para frear melhor no piso molhado",
+    "Para aguentar batidas nas estantes"
+   ],
+   "correta": 0,
+   "resposta": "Para equilibrar a carga nos garfos e não tombar",
+   "aceitar": [
+    "contrapeso",
+    "equilibrar a carga"
+   ],
+   "explicacao": "É como uma gangorra: a carga de um lado e o contrapeso do outro. Passar do limite de carga faz a máquina tombar.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-56",
+   "tema": "logistica",
+   "pergunta": "Com a empilhadeira carregada, como se deve descer uma rampa?",
+   "alternativas": [
+    "De frente, com a carga apontando para baixo",
+    "Em zigue-zague, para reduzir a velocidade",
+    "De ré, com a carga voltada para o alto da rampa",
+    "Em ponto morto, para economizar energia"
+   ],
+   "correta": 2,
+   "resposta": "De ré, com a carga voltada para cima da rampa",
+   "aceitar": [
+    "de ré",
+    "de marcha à ré"
+   ],
+   "explicacao": "Pegadinha: parece estranho descer de ré, mas a carga sempre deve ficar do lado de cima da rampa para não escorregar dos garfos.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-57",
+   "tema": "logistica",
+   "pergunta": "No picking por zona, como o trabalho de separação é dividido?",
+   "alternativas": [
+    "Cada operador separa um pedido inteiro, do começo ao fim",
+    "Cada operador separa só os itens da sua área do armazém",
+    "Cada operador atende um cliente fixo",
+    "Cada turno separa um tipo de produto"
+   ],
+   "correta": 1,
+   "resposta": "Cada operador cuida de uma área e separa só os itens dela",
+   "aceitar": [
+    "por área",
+    "por zona"
+   ],
+   "explicacao": "Separar o pedido inteiro sozinho é o picking discreto. Na zona, o pedido passa de área em área.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-58",
+   "tema": "logistica",
+   "pergunta": "Qual modal costuma ter o MENOR custo por tonelada para grandes volumes de granel em longas distâncias?",
+   "alternativas": [
+    "Ferroviário",
+    "Rodoviário",
+    "Aéreo",
+    "Aquaviário"
+   ],
+   "correta": 3,
+   "resposta": "Aquaviário (hidrovias e navegação)",
+   "aceitar": [
+    "hidroviário",
+    "marítimo",
+    "navio",
+    "hidrovia"
+   ],
+   "explicacao": "Pegadinha: o trem é barato, mas o navio e as hidrovias são ainda mais baratos por tonelada. O que pesa contra é a lentidão.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-59",
+   "tema": "logistica",
+   "pergunta": "Um baú tem 12 m de comprimento. Quantos pallets PBR cabem em uma fileira, com o lado de 1,20 m no sentido do comprimento?",
+   "alternativas": [
+    "12",
+    "11",
+    "8",
+    "10"
+   ],
+   "correta": 3,
+   "resposta": "10 pallets",
+   "aceitar": [
+    "10",
+    "dez"
+   ],
+   "explicacao": "12 ÷ 1,20 = 10. Se o pallet fosse virado, com o lado de 1,00 m no comprimento, caberiam 12.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-60",
+   "tema": "logistica",
+   "pergunta": "Um modelo de tênis é vendido em 5 tamanhos e 2 cores. Quantos SKUs ele gera?",
+   "alternativas": [
+    "7",
+    "10",
+    "1",
+    "5"
+   ],
+   "correta": 1,
+   "resposta": "10 SKUs",
+   "aceitar": [
+    "10",
+    "dez"
+   ],
+   "explicacao": "Cada combinação de tamanho e cor é um SKU diferente: 5 × 2 = 10. Somar (5 + 2) é a pegadinha.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-61",
+   "tema": "logistica",
+   "pergunta": "No inventário, o que é uma sobra?",
+   "alternativas": [
+    "Quando o sistema tem mais itens do que o físico",
+    "Quando o item está avariado",
+    "Quando o estoque físico tem MAIS itens do que o sistema",
+    "Quando o item foi contado duas vezes"
+   ],
+   "correta": 2,
+   "resposta": "Quando o físico tem mais itens do que o sistema",
+   "aceitar": [
+    "físico maior que o sistema",
+    "divergência positiva"
+   ],
+   "explicacao": "Sobra também é erro: quase sempre significa que outro item foi registrado errado em algum lugar.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-62",
+   "tema": "logistica",
+   "pergunta": "Qual é a diferença entre NF-e e DANFE?",
+   "alternativas": [
+    "A NF-e é o documento eletrônico válido; o DANFE é só a representação impressa dela",
+    "São exatamente a mesma coisa",
+    "O DANFE é o documento válido e a NF-e é uma cópia",
+    "O DANFE só é usado em exportação"
+   ],
+   "correta": 0,
+   "resposta": "A NF-e é o documento eletrônico; o DANFE é a versão impressa dela",
+   "aceitar": [
+    "danfe é a impressão da nota"
+   ],
+   "explicacao": "O valor fiscal está na NF-e, no sistema da Receita. O DANFE serve para acompanhar a carga e consultar a nota pela chave de acesso.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-63",
+   "tema": "logistica",
+   "pergunta": "A devolução de um produto com defeito, ainda na garantia, é logística reversa de qual tipo?",
+   "alternativas": [
+    "Pós-venda",
+    "Pós-consumo",
+    "De suprimentos",
+    "Cross docking"
+   ],
+   "correta": 0,
+   "resposta": "Pós-venda",
+   "aceitar": [
+    "pós venda"
+   ],
+   "explicacao": "Pegadinha: pós-consumo é quando o produto chegou ao fim da vida útil, como pilhas e pneus velhos.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-64",
+   "tema": "logistica",
+   "pergunta": "O que é uma carga fracionada?",
+   "alternativas": [
+    "Uma carga de um só cliente, com caminhão exclusivo",
+    "Uma carga dividida entre vários caminhões",
+    "Um veículo que leva cargas de vários clientes ao mesmo tempo",
+    "Uma carga transportada sem nota fiscal"
+   ],
+   "correta": 2,
+   "resposta": "Um veículo levando cargas de vários clientes",
+   "aceitar": [
+    "carga consolidada de vários clientes"
+   ],
+   "explicacao": "Pegadinha: \"fracionada\" parece \"dividida em vários caminhões\", mas é o contrário. Caminhão exclusivo de um cliente é carga lotação.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "LOG-65",
+   "tema": "logistica",
+   "pergunta": "O que é um operador 3PL?",
+   "alternativas": [
+    "Um padrão de três pallets por posição",
+    "Uma empresa terceirizada que presta serviços logísticos",
+    "Um plano logístico em três fases",
+    "Um armazém com três pavimentos"
+   ],
+   "correta": 1,
+   "resposta": "Uma empresa terceirizada de serviços logísticos (third-party logistics)",
+   "aceitar": [
+    "operador logístico",
+    "third party logistics",
+    "terceirizado"
+   ],
+   "explicacao": "O 3PL armazena, separa e transporta para outras empresas, que ficam livres para cuidar do seu negócio principal.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-01",
+   "tema": "pcp",
+   "pergunta": "O que significa a sigla PCP?",
+   "alternativas": [
+    "Programa de Controle de Pessoas",
+    "Planejamento e Controle da Produção",
+    "Processo de Compra de Peças",
+    "Plano de Contingência Padrão"
+   ],
+   "correta": 1,
+   "resposta": "Planejamento e Controle da Produção",
+   "aceitar": [],
+   "explicacao": "O PCP decide o que, quanto, quando e onde produzir, e acompanha se o plano está sendo cumprido."
+  },
+  {
+   "id": "PCP-02",
+   "tema": "pcp",
+   "pergunta": "O que significa a sigla MRP?",
+   "alternativas": [
+    "Planejamento das Necessidades de Materiais",
+    "Manutenção de Recursos Produtivos",
+    "Método de Redução de Perdas",
+    "Matriz de Responsabilidade do Processo"
+   ],
+   "correta": 0,
+   "resposta": "Planejamento das Necessidades de Materiais (Material Requirements Planning)",
+   "aceitar": [
+    "material requirements planning"
+   ],
+   "explicacao": "O MRP parte do plano de produção e da lista de materiais para calcular o que comprar ou fabricar, e quando."
+  },
+  {
+   "id": "PCP-03",
+   "tema": "pcp",
+   "pergunta": "No sistema Kanban, qual é a função do cartão?",
+   "alternativas": [
+    "Registrar a presença do operador",
+    "Autorizar a produção ou movimentação de um item",
+    "Mostrar o salário da equipe",
+    "Indicar peça com defeito"
+   ],
+   "correta": 1,
+   "resposta": "Autorizar (sinalizar) a produção ou a movimentação de um item",
+   "aceitar": [
+    "sinalizar o que produzir",
+    "pedir reposição"
+   ],
+   "explicacao": "Kanban é sistema puxado: só se produz quando o cartão chega, indicando que o processo seguinte consumiu."
+  },
+  {
+   "id": "PCP-04",
+   "tema": "pcp",
+   "pergunta": "Qual é a ideia central do Just in Time?",
+   "alternativas": [
+    "Produzir o máximo possível para ter estoque",
+    "Produzir o necessário, na quantidade necessária, no momento necessário",
+    "Trabalhar sempre com horas extras",
+    "Comprar tudo do mesmo fornecedor"
+   ],
+   "correta": 1,
+   "resposta": "Produzir só o necessário, na quantidade e no momento necessários",
+   "aceitar": [
+    "no tempo certo",
+    "sem estoque desnecessário"
+   ],
+   "explicacao": "O JIT vem do Sistema Toyota e ataca o estoque em excesso, que esconde problemas e prende dinheiro."
+  },
+  {
+   "id": "PCP-05",
+   "tema": "pcp",
+   "pergunta": "Na produção, o que é um gargalo?",
+   "alternativas": [
+    "A máquina mais nova da fábrica",
+    "O recurso de menor capacidade, que limita a produção de todo o processo",
+    "O estoque de produto acabado",
+    "O setor de expedição"
+   ],
+   "correta": 1,
+   "resposta": "O recurso de menor capacidade, que limita todo o processo",
+   "aceitar": [
+    "a etapa mais lenta",
+    "a restrição"
+   ],
+   "explicacao": "A linha só anda no ritmo do gargalo. Uma hora perdida no gargalo é uma hora perdida da fábrica inteira."
+  },
+  {
+   "id": "PCP-06",
+   "tema": "pcp",
+   "pergunta": "O que é o setup de uma máquina?",
+   "alternativas": [
+    "O tempo de preparação para trocar de um produto para outro",
+    "A potência do motor",
+    "O manual de instruções",
+    "A manutenção corretiva"
+   ],
+   "correta": 0,
+   "resposta": "A preparação da máquina para trocar de produto (troca de ferramenta e ajustes)",
+   "aceitar": [
+    "troca de ferramenta",
+    "preparação da máquina"
+   ],
+   "explicacao": "Durante o setup a máquina não produz. Por isso reduzir o tempo de setup aumenta a capacidade."
+  },
+  {
+   "id": "PCP-07",
+   "tema": "pcp",
+   "pergunta": "Qual é o objetivo do SMED (troca rápida de ferramentas)?",
+   "alternativas": [
+    "Trocar de fornecedor rapidamente",
+    "Fazer o setup em menos de 10 minutos",
+    "Comprar máquinas mais rápidas",
+    "Eliminar a manutenção preventiva"
+   ],
+   "correta": 1,
+   "resposta": "Reduzir o setup para menos de 10 minutos (um só dígito de minutos)",
+   "aceitar": [
+    "reduzir o tempo de setup",
+    "troca rápida"
+   ],
+   "explicacao": "SMED quer dizer troca de ferramenta em um dígito de minutos. Com setup curto dá para produzir lotes menores."
+  },
+  {
+   "id": "PCP-08",
+   "tema": "pcp",
+   "pergunta": "Qual destes NÃO é um dos 7 desperdícios do Lean?",
+   "pergunta_aberta": "Cite um dos 7 desperdícios do Lean.",
+   "alternativas": [
+    "Superprodução",
+    "Espera",
+    "Defeitos",
+    "Manutenção preventiva"
+   ],
+   "correta": 3,
+   "resposta": "Manutenção preventiva (não é desperdício). Os 7 são: superprodução, espera, transporte, processamento excessivo, estoque, movimentação e defeitos",
+   "aceitar": [
+    "superprodução",
+    "espera",
+    "transporte",
+    "processamento excessivo",
+    "estoque",
+    "movimentação",
+    "defeitos"
+   ],
+   "explicacao": "Manutenção preventiva evita paradas e agrega confiabilidade. Os desperdícios são atividades que consomem recurso sem agregar valor."
+  },
+  {
+   "id": "PCP-09",
+   "tema": "pcp",
+   "pergunta": "Qual senso do 5S trata de separar o que é necessário do que é desnecessário?",
+   "alternativas": [
+    "Senso de Utilização (Seiri)",
+    "Senso de Limpeza (Seiso)",
+    "Senso de Autodisciplina (Shitsuke)",
+    "Senso de Ordenação (Seiton)"
+   ],
+   "correta": 0,
+   "resposta": "Senso de Utilização (Seiri)",
+   "aceitar": [
+    "seiri",
+    "utilização",
+    "descarte"
+   ],
+   "explicacao": "O Seiri vem primeiro: tira do posto tudo o que não é usado. Só depois se organiza (Seiton) o que ficou."
+  },
+  {
+   "id": "PCP-10",
+   "tema": "pcp",
+   "pergunta": "O que significam as letras do ciclo PDCA?",
+   "alternativas": [
+    "Produzir, Despachar, Cobrar, Arquivar",
+    "Planejar, Executar, Verificar, Agir",
+    "Pedir, Demandar, Comprar, Armazenar",
+    "Projetar, Desenhar, Construir, Aprovar"
+   ],
+   "correta": 1,
+   "resposta": "Planejar, Executar (Fazer), Verificar (Checar) e Agir",
+   "aceitar": [
+    "plan do check act",
+    "planejar fazer checar agir"
+   ],
+   "explicacao": "O PDCA é um ciclo de melhoria: depois de agir, volta-se a planejar, girando sempre."
+  },
+  {
+   "id": "PCP-11",
+   "tema": "pcp",
+   "pergunta": "O que é o takt time?",
+   "alternativas": [
+    "O ritmo de produção necessário para atender a demanda do cliente",
+    "O tempo de almoço da equipe",
+    "O tempo de vida útil de uma máquina",
+    "O prazo de entrega do fornecedor"
+   ],
+   "correta": 0,
+   "resposta": "O ritmo de produção exigido pela demanda (tempo disponível ÷ demanda)",
+   "aceitar": [
+    "tempo disponível dividido pela demanda",
+    "ritmo da demanda"
+   ],
+   "explicacao": "Takt vem do alemão: compasso. Ele diz de quanto em quanto tempo uma peça precisa sair para atender o cliente."
+  },
+  {
+   "id": "PCP-12",
+   "tema": "pcp",
+   "pergunta": "Um turno tem 480 minutos disponíveis e a demanda é de 240 peças. Qual é o takt time?",
+   "alternativas": [
+    "1 minuto por peça",
+    "2 minutos por peça",
+    "4 minutos por peça",
+    "0,5 minuto por peça"
+   ],
+   "correta": 1,
+   "resposta": "2 minutos por peça",
+   "aceitar": [
+    "2 minutos",
+    "120 segundos"
+   ],
+   "explicacao": "Takt = tempo disponível ÷ demanda = 480 ÷ 240 = 2 minutos por peça."
+  },
+  {
+   "id": "PCP-13",
+   "tema": "pcp",
+   "pergunta": "O OEE é calculado pela multiplicação de quais três fatores?",
+   "pergunta_aberta": "Quais são os três fatores que formam o OEE (Eficiência Global do Equipamento)?",
+   "alternativas": [
+    "Custo × Prazo × Preço",
+    "Disponibilidade × Performance × Qualidade",
+    "Demanda × Estoque × Lead time",
+    "Pessoas × Máquinas × Materiais"
+   ],
+   "correta": 1,
+   "resposta": "Disponibilidade × Performance × Qualidade",
+   "aceitar": [
+    "disponibilidade, desempenho e qualidade"
+   ],
+   "explicacao": "O OEE mostra quanto do tempo da máquina virou peça boa na velocidade certa. 85% é considerado classe mundial."
+  },
+  {
+   "id": "PCP-14",
+   "tema": "pcp",
+   "pergunta": "Para que serve a ordem de produção?",
+   "alternativas": [
+    "Para autorizar a fabricação de um item, na quantidade e no prazo definidos",
+    "Para registrar as férias",
+    "Para pedir material ao fornecedor",
+    "Para emitir a nota fiscal"
+   ],
+   "correta": 0,
+   "resposta": "Autorizar a fabricação de um item, com quantidade e prazo",
+   "aceitar": [
+    "mandar produzir",
+    "autorização de produção"
+   ],
+   "explicacao": "A OP é o documento que transforma o plano em ação no chão de fábrica e permite rastrear o que foi feito."
+  },
+  {
+   "id": "PCP-15",
+   "tema": "pcp",
+   "pergunta": "Em um sistema puxado, o que dispara a produção?",
+   "alternativas": [
+    "A previsão de vendas do ano",
+    "O consumo do processo seguinte ou do cliente",
+    "A disponibilidade de máquinas paradas",
+    "A chegada de matéria-prima"
+   ],
+   "correta": 1,
+   "resposta": "O consumo do cliente ou do processo seguinte",
+   "aceitar": [
+    "a demanda real",
+    "o pedido do cliente"
+   ],
+   "explicacao": "No puxado, o cliente puxa. No empurrado, produz-se pela previsão e o estoque é empurrado adiante."
+  },
+  {
+   "id": "PCP-16",
+   "tema": "pcp",
+   "pergunta": "O que é a lista de materiais (estrutura do produto)?",
+   "alternativas": [
+    "A lista de compras do refeitório",
+    "A relação de componentes e quantidades necessários para fazer um produto",
+    "O inventário do almoxarifado",
+    "O catálogo de vendas"
+   ],
+   "correta": 1,
+   "resposta": "A relação dos componentes e quantidades para fazer um produto (BOM)",
+   "aceitar": [
+    "BOM",
+    "bill of materials",
+    "estrutura do produto"
+   ],
+   "explicacao": "É a receita do produto. O MRP usa a lista de materiais para calcular cada componente a partir do produto final."
+  },
+  {
+   "id": "PCP-17",
+   "tema": "pcp",
+   "pergunta": "Uma máquina produz 50 peças por hora. Quantas peças ela faz em um turno de 8 horas, sem paradas?",
+   "alternativas": [
+    "300 peças",
+    "350 peças",
+    "400 peças",
+    "450 peças"
+   ],
+   "correta": 2,
+   "resposta": "400 peças",
+   "aceitar": [
+    "400"
+   ],
+   "explicacao": "Capacidade = 50 peças/h × 8 h = 400 peças. Na prática, paradas e setup reduzem esse número."
+  },
+  {
+   "id": "PCP-18",
+   "tema": "pcp",
+   "pergunta": "O que é um poka-yoke?",
+   "alternativas": [
+    "Um dispositivo à prova de erro",
+    "Um tipo de cartão kanban",
+    "Uma reunião diária da equipe",
+    "Uma máquina japonesa de solda"
+   ],
+   "correta": 0,
+   "resposta": "Um dispositivo à prova de erro",
+   "aceitar": [
+    "à prova de falhas",
+    "anti-erro"
+   ],
+   "explicacao": "Exemplo clássico: o pendrive que só entra de um jeito. O poka-yoke impede o erro em vez de depender de atenção."
+  },
+  {
+   "id": "PCP-19",
+   "tema": "pcp",
+   "pergunta": "O que significa Kaizen?",
+   "alternativas": [
+    "Estoque zero",
+    "Melhoria contínua",
+    "Produção em massa",
+    "Controle estatístico"
+   ],
+   "correta": 1,
+   "resposta": "Melhoria contínua",
+   "aceitar": [
+    "melhorar sempre",
+    "mudança para melhor"
+   ],
+   "explicacao": "Kaizen são pequenas melhorias feitas todos os dias, por todas as pessoas, em vez de esperar uma grande mudança."
+  },
+  {
+   "id": "PCP-20",
+   "tema": "pcp",
+   "pergunta": "Na linha de produção, para que serve o Andon?",
+   "alternativas": [
+    "Para medir a temperatura da máquina",
+    "Para avisar, com luz ou som, que há um problema",
+    "Para contar as peças produzidas",
+    "Para marcar o horário de entrada"
+   ],
+   "correta": 1,
+   "resposta": "Avisar com luz ou som que há um problema na linha",
+   "aceitar": [
+    "sinal de alerta",
+    "luz de aviso"
+   ],
+   "explicacao": "O Andon torna o problema visível na hora, para a ajuda chegar rápido e a causa ser tratada."
+  },
+  {
+   "id": "PCP-21",
+   "tema": "pcp",
+   "pergunta": "Como se chama a estimativa de quanto os clientes vão comprar no futuro?",
+   "alternativas": [
+    "Previsão de demanda",
+    "Ordem de compra",
+    "Inventário",
+    "Capacidade instalada"
+   ],
+   "correta": 0,
+   "resposta": "Previsão de demanda",
+   "aceitar": [
+    "forecast",
+    "previsão de vendas"
+   ],
+   "explicacao": "É o ponto de partida do planejamento. Toda previsão erra; o PCP precisa saber quanto ela costuma errar."
+  },
+  {
+   "id": "PCP-22",
+   "tema": "pcp",
+   "pergunta": "O que é o estoque em processo (WIP)?",
+   "alternativas": [
+    "Matéria-prima que ainda não chegou",
+    "Material que já começou a ser produzido mas ainda não está acabado",
+    "Produto acabado no CD",
+    "Peças devolvidas pelo cliente"
+   ],
+   "correta": 1,
+   "resposta": "Material que já entrou na produção mas ainda não está acabado",
+   "aceitar": [
+    "work in process",
+    "produto semiacabado"
+   ],
+   "explicacao": "Muito WIP aumenta o lead time e esconde gargalos. Por isso o Lean limita o estoque entre etapas."
+  },
+  {
+   "id": "PCP-23",
+   "tema": "pcp",
+   "pergunta": "Qual atividade do PCP define a ordem em que as ordens serão feitas em cada máquina?",
+   "alternativas": [
+    "Previsão de demanda",
+    "Sequenciamento (programação)",
+    "Inventário",
+    "Expedição"
+   ],
+   "correta": 1,
+   "resposta": "Sequenciamento (programação da produção)",
+   "aceitar": [
+    "programação",
+    "sequenciamento"
+   ],
+   "explicacao": "Sequenciar bem reduz setups e atrasos: a mesma carga de trabalho pode terminar no prazo ou não, dependendo da ordem."
+  },
+  {
+   "id": "PCP-24",
+   "tema": "pcp",
+   "pergunta": "O que é o tempo de ciclo em uma estação de trabalho?",
+   "alternativas": [
+    "O tempo para completar uma unidade naquela estação",
+    "O tempo de vida do produto",
+    "O tempo entre duas manutenções",
+    "O tempo de transporte até o cliente"
+   ],
+   "correta": 0,
+   "resposta": "O tempo para completar uma unidade na estação",
+   "aceitar": [
+    "tempo para fazer uma peça"
+   ],
+   "explicacao": "Se o tempo de ciclo for maior que o takt time, a estação não acompanha a demanda e vira gargalo."
+  },
+  {
+   "id": "PCP-25",
+   "tema": "pcp",
+   "pergunta": "Qual ferramenta usa barras ao longo de uma linha do tempo para programar atividades?",
+   "alternativas": [
+    "Diagrama de Ishikawa",
+    "Gráfico de Pareto",
+    "Gráfico de Gantt",
+    "Folha de verificação"
+   ],
+   "correta": 2,
+   "resposta": "Gráfico de Gantt",
+   "aceitar": [
+    "gantt",
+    "cronograma de barras"
+   ],
+   "explicacao": "No Gantt cada barra é uma atividade, com início e fim. Fica fácil ver sobreposições e atrasos."
+  },
+  {
+   "id": "PCP-26",
+   "tema": "pcp",
+   "pergunta": "Como se chama o produto que passou por todas as etapas e está pronto para a venda?",
+   "alternativas": [
+    "Produto acabado",
+    "Matéria-prima",
+    "Estoque em processo",
+    "Insumo"
+   ],
+   "correta": 0,
+   "resposta": "Produto acabado",
+   "aceitar": [
+    "produto final"
+   ],
+   "explicacao": "Matéria-prima entra, estoque em processo está no meio do caminho, produto acabado sai para o cliente."
+  },
+  {
+   "id": "PCP-27",
+   "tema": "pcp",
+   "pergunta": "O que é a capacidade instalada de uma fábrica?",
+   "alternativas": [
+    "O número de funcionários",
+    "O tamanho do terreno",
+    "A produção do mês passado",
+    "O máximo que ela consegue produzir em condições ideais"
+   ],
+   "correta": 3,
+   "resposta": "O máximo que ela pode produzir em condições ideais",
+   "aceitar": [
+    "produção máxima"
+   ],
+   "explicacao": "Na prática a fábrica produz menos que a capacidade instalada por causa de paradas, setups e perdas."
+  },
+  {
+   "id": "PCP-28",
+   "tema": "pcp",
+   "pergunta": "Uma linha tem capacidade de 400 peças por turno e produziu 360. Qual foi a eficiência?",
+   "alternativas": [
+    "85%",
+    "90%",
+    "80%",
+    "95%"
+   ],
+   "correta": 1,
+   "resposta": "90%",
+   "aceitar": [
+    "noventa por cento"
+   ],
+   "explicacao": "Eficiência = produzido ÷ capacidade = 360 ÷ 400 = 0,9, ou seja, 90%."
+  },
+  {
+   "id": "PCP-29",
+   "tema": "pcp",
+   "pergunta": "Refinarias e indústrias químicas, que produzem sem parar, usam qual tipo de produção?",
+   "alternativas": [
+    "Sob encomenda",
+    "Contínua",
+    "Por projeto",
+    "Artesanal"
+   ],
+   "correta": 1,
+   "resposta": "Produção contínua",
+   "aceitar": [
+    "contínua",
+    "fluxo contínuo"
+   ],
+   "explicacao": "Na produção contínua o processo roda 24 horas e parar custa caro, como numa refinaria."
+  },
+  {
+   "id": "PCP-30",
+   "tema": "pcp",
+   "pergunta": "Como se chama a produção que só começa depois que o cliente faz o pedido?",
+   "alternativas": [
+    "Para estoque",
+    "Contínua",
+    "Em massa",
+    "Sob encomenda"
+   ],
+   "correta": 3,
+   "resposta": "Sob encomenda (make to order)",
+   "aceitar": [
+    "make to order",
+    "por pedido"
+   ],
+   "explicacao": "Sob encomenda evita estoque parado, mas o cliente espera mais pela entrega."
+  },
+  {
+   "id": "PCP-31",
+   "tema": "pcp",
+   "pergunta": "Para que serve o Diagrama de Ishikawa (espinha de peixe)?",
+   "alternativas": [
+    "Identificar as possíveis causas de um problema",
+    "Programar a produção da semana",
+    "Calcular o custo do produto",
+    "Controlar o ponto dos funcionários"
+   ],
+   "correta": 0,
+   "resposta": "Identificar as causas de um problema",
+   "aceitar": [
+    "análise de causas",
+    "causa e efeito"
+   ],
+   "explicacao": "O problema vai na cabeça do peixe; as causas são organizadas nas espinhas (os 6M)."
+  },
+  {
+   "id": "PCP-32",
+   "tema": "pcp",
+   "pergunta": "No Ishikawa, os 6M são Método, Máquina, Mão de obra, Material, Meio ambiente e…",
+   "pergunta_aberta": "No Diagrama de Ishikawa, quais são os 6M?",
+   "alternativas": [
+    "Manutenção",
+    "Marketing",
+    "Medida (medição)",
+    "Mercado"
+   ],
+   "correta": 2,
+   "resposta": "Medida (medição)",
+   "aceitar": [
+    "medição",
+    "medida"
+   ],
+   "explicacao": "Medida trata de como o processo é medido: instrumento errado também causa defeito."
+  },
+  {
+   "id": "PCP-33",
+   "tema": "pcp",
+   "pergunta": "O que diz o princípio de Pareto (80/20)?",
+   "alternativas": [
+    "80% dos funcionários fazem 20% do trabalho",
+    "A meta é sempre 80% de eficiência",
+    "Cerca de 80% dos efeitos vêm de 20% das causas",
+    "Só 20% dos produtos dão lucro"
+   ],
+   "correta": 2,
+   "resposta": "Cerca de 80% dos efeitos vêm de 20% das causas",
+   "aceitar": [
+    "poucas causas geram a maioria dos problemas"
+   ],
+   "explicacao": "Por isso atacar as poucas causas principais resolve a maior parte dos problemas."
+  },
+  {
+   "id": "PCP-34",
+   "tema": "pcp",
+   "pergunta": "Para que serve a ferramenta 5W2H?",
+   "alternativas": [
+    "Montar um plano de ação: o quê, por quê, onde, quando, quem, como e quanto",
+    "Medir a eficiência das máquinas",
+    "Classificar o estoque",
+    "Calcular o takt time"
+   ],
+   "correta": 0,
+   "resposta": "Montar um plano de ação",
+   "aceitar": [
+    "plano de ação"
+   ],
+   "explicacao": "Cada pergunta vira uma coluna do plano: assim ninguém fica sem saber o que fazer, quem e até quando."
+  },
+  {
+   "id": "PCP-35",
+   "tema": "pcp",
+   "pergunta": "O que é a TPM?",
+   "alternativas": [
+    "Tempo Padrão de Montagem",
+    "Troca Programada de Máquinas",
+    "Taxa de Produção Mensal",
+    "Manutenção Produtiva Total, com os operadores cuidando dos equipamentos"
+   ],
+   "correta": 3,
+   "resposta": "Manutenção Produtiva Total",
+   "aceitar": [
+    "manutenção produtiva total",
+    "total productive maintenance"
+   ],
+   "explicacao": "Na TPM o operador faz limpeza, inspeção e pequenos ajustes, evitando quebras."
+  },
+  {
+   "id": "PCP-36",
+   "tema": "pcp",
+   "pergunta": "Como se chama a manutenção feita só depois que a máquina quebra?",
+   "alternativas": [
+    "Preventiva",
+    "Corretiva",
+    "Preditiva",
+    "Autônoma"
+   ],
+   "correta": 1,
+   "resposta": "Manutenção corretiva",
+   "aceitar": [
+    "corretiva"
+   ],
+   "explicacao": "A corretiva para a produção sem aviso. A preventiva e a preditiva tentam evitar essa parada."
+  },
+  {
+   "id": "PCP-37",
+   "tema": "pcp",
+   "pergunta": "O que significa heijunka no Lean?",
+   "alternativas": [
+    "Parar a máquina ao detectar defeito",
+    "Nivelar a produção em volume e variedade",
+    "Melhoria contínua",
+    "Organização do posto de trabalho"
+   ],
+   "correta": 1,
+   "resposta": "Nivelar a produção (volume e mix)",
+   "aceitar": [
+    "nivelamento da produção",
+    "nivelar"
+   ],
+   "explicacao": "Com heijunka a fábrica produz um pouco de cada item todo dia, em vez de grandes lotes de um só."
+  },
+  {
+   "id": "PCP-38",
+   "tema": "pcp",
+   "pergunta": "O que é o jidoka (autonomação)?",
+   "alternativas": [
+    "Produzir sem estoque",
+    "Trocar ferramentas rapidamente",
+    "Medir o tempo de ciclo",
+    "A máquina ou o operador para a produção ao detectar um problema"
+   ],
+   "correta": 3,
+   "resposta": "Parar a produção ao detectar um problema, para não gerar defeitos",
+   "aceitar": [
+    "autonomação",
+    "parar ao detectar defeito"
+   ],
+   "explicacao": "Parar na hora impede que o defeito se repita em centenas de peças."
+  },
+  {
+   "id": "PCP-39",
+   "tema": "pcp",
+   "pergunta": "O que é o fluxo de uma peça (one piece flow)?",
+   "alternativas": [
+    "Produzir e passar uma peça por vez para a etapa seguinte",
+    "Fabricar um só tipo de produto",
+    "Ter só uma máquina na fábrica",
+    "Inspecionar uma peça por lote"
+   ],
+   "correta": 0,
+   "resposta": "Produzir e passar uma peça por vez para a etapa seguinte",
+   "aceitar": [
+    "fluxo unitário",
+    "one piece flow"
+   ],
+   "explicacao": "Sem esperar o lote inteiro, a peça chega mais rápido ao fim e os defeitos aparecem logo."
+  },
+  {
+   "id": "PCP-40",
+   "tema": "pcp",
+   "pergunta": "Qual ferramenta Lean desenha todo o fluxo de materiais e de informações de um produto?",
+   "alternativas": [
+    "Gráfico de Gantt",
+    "Folha de verificação",
+    "Mapeamento do Fluxo de Valor (VSM)",
+    "Diagrama de Ishikawa"
+   ],
+   "correta": 2,
+   "resposta": "Mapeamento do Fluxo de Valor (VSM)",
+   "aceitar": [
+    "VSM",
+    "value stream mapping",
+    "mapa do fluxo de valor"
+   ],
+   "explicacao": "O VSM mostra onde há espera e estoque entre as etapas, e aponta o que melhorar."
+  },
+  {
+   "id": "PCP-41",
+   "tema": "pcp",
+   "pergunta": "No Lean, o que é um supermercado?",
+   "alternativas": [
+    "A loja onde se vende o produto",
+    "O almoxarifado de EPIs",
+    "Um estoque controlado entre processos, de onde o processo seguinte puxa",
+    "O refeitório da fábrica"
+   ],
+   "correta": 2,
+   "resposta": "Um estoque controlado entre processos, de onde se puxa o material",
+   "aceitar": [
+    "estoque de puxada"
+   ],
+   "explicacao": "Como num mercado, o processo seguinte retira o que precisa e o anterior repõe só o que saiu."
+  },
+  {
+   "id": "PCP-42",
+   "tema": "pcp",
+   "pergunta": "Um lote passa por 4 etapas e cada etapa leva 15 minutos. Quanto tempo o lote leva para passar por todas?",
+   "alternativas": [
+    "60 minutos",
+    "45 minutos",
+    "15 minutos",
+    "75 minutos"
+   ],
+   "correta": 0,
+   "resposta": "60 minutos (1 hora)",
+   "aceitar": [
+    "1 hora",
+    "uma hora"
+   ],
+   "explicacao": "4 etapas × 15 minutos = 60 minutos, sem contar esperas entre as etapas."
+  },
+  {
+   "id": "PCP-43",
+   "tema": "pcp",
+   "pergunta": "O que é o balanceamento de linha?",
+   "alternativas": [
+    "Pesar os produtos no fim da linha",
+    "Dividir o salário da equipe",
+    "Alternar os turnos de trabalho",
+    "Distribuir as tarefas para que os postos tenham tempos parecidos"
+   ],
+   "correta": 3,
+   "resposta": "Distribuir as tarefas para que os postos tenham tempos parecidos",
+   "aceitar": [
+    "equilibrar os postos"
+   ],
+   "explicacao": "Linha desbalanceada tem gente parada esperando e gargalo sobrecarregado."
+  },
+  {
+   "id": "PCP-44",
+   "tema": "pcp",
+   "pergunta": "Qual plano define quanto de cada produto final será produzido em cada período?",
+   "alternativas": [
+    "Lista de materiais",
+    "Plano Mestre de Produção (MPS)",
+    "Ordem de compra",
+    "Inventário"
+   ],
+   "correta": 1,
+   "resposta": "Plano Mestre de Produção (MPS)",
+   "aceitar": [
+    "MPS",
+    "plano mestre"
+   ],
+   "explicacao": "O MPS é a base do MRP: a partir dele se calculam os componentes e as compras."
+  },
+  {
+   "id": "PCP-45",
+   "tema": "pcp",
+   "pergunta": "Como se chama refazer uma peça defeituosa para que ela fique dentro da especificação?",
+   "alternativas": [
+    "Refugo",
+    "Retrabalho",
+    "Setup",
+    "Kaizen"
+   ],
+   "correta": 1,
+   "resposta": "Retrabalho",
+   "aceitar": [],
+   "explicacao": "Retrabalho salva a peça, mas consome tempo e máquina duas vezes: é um desperdício."
+  },
+  {
+   "id": "PCP-46",
+   "tema": "pcp",
+   "pergunta": "Como se chama a peça com defeito que não pode ser recuperada e é descartada?",
+   "alternativas": [
+    "Retrabalho",
+    "Estoque em processo",
+    "Produto acabado",
+    "Refugo (sucata)"
+   ],
+   "correta": 3,
+   "resposta": "Refugo (sucata)",
+   "aceitar": [
+    "sucata",
+    "refugo"
+   ],
+   "explicacao": "No refugo perde-se a matéria-prima e todo o trabalho já feito na peça."
+  },
+  {
+   "id": "PCP-47",
+   "tema": "pcp",
+   "pergunta": "O que é o trabalho padronizado?",
+   "alternativas": [
+    "A melhor forma conhecida de fazer uma tarefa, documentada e seguida por todos",
+    "Todos usarem o mesmo uniforme",
+    "Trabalhar sempre no mesmo horário",
+    "Produzir só um tipo de peça"
+   ],
+   "correta": 0,
+   "resposta": "A melhor forma conhecida de fazer a tarefa, documentada e seguida por todos",
+   "aceitar": [
+    "padrão de trabalho",
+    "procedimento padrão"
+   ],
+   "explicacao": "Sem padrão, cada um faz de um jeito e a qualidade varia. O padrão é a base para melhorar."
+  },
+  {
+   "id": "PCP-48",
+   "tema": "pcp",
+   "pergunta": "O que é a gestão à vista?",
+   "alternativas": [
+    "Pagar tudo à vista",
+    "Supervisionar a equipe de perto",
+    "Mostrar informações e indicadores de forma visual no local de trabalho",
+    "Usar câmeras de segurança"
+   ],
+   "correta": 2,
+   "resposta": "Mostrar informações e indicadores de forma visual no local de trabalho",
+   "aceitar": [
+    "gestão visual",
+    "quadro de indicadores"
+   ],
+   "explicacao": "Quadros, cores e sinais mostram em segundos se a produção está no ritmo ou com problema."
+  },
+  {
+   "id": "PCP-49",
+   "tema": "pcp",
+   "pergunta": "Uma máquina leva 3 minutos para fazer uma peça. Quantas peças ela faz em 1 hora?",
+   "alternativas": [
+    "15 peças",
+    "30 peças",
+    "20 peças",
+    "180 peças"
+   ],
+   "correta": 2,
+   "resposta": "20 peças",
+   "aceitar": [
+    "20",
+    "vinte"
+   ],
+   "explicacao": "1 hora = 60 minutos. 60 ÷ 3 = 20 peças."
+  },
+  {
+   "id": "PCP-50",
+   "tema": "pcp",
+   "pergunta": "Qual é a principal vantagem de produzir em lotes menores?",
+   "alternativas": [
+    "Menos estoque e mais rapidez para mudar o que se produz",
+    "Menos trocas de ferramenta (setup)",
+    "Máquinas mais rápidas",
+    "Mais estoque de segurança"
+   ],
+   "correta": 0,
+   "resposta": "Menos estoque e mais flexibilidade",
+   "aceitar": [
+    "menos estoque",
+    "mais flexibilidade"
+   ],
+   "explicacao": "Lotes menores exigem setups mais curtos, mas deixam a fábrica responder rápido ao cliente."
+  },
+  {
+   "id": "PCP-51",
+   "tema": "pcp",
+   "pergunta": "Um turno tem 8 horas, com 1 hora de almoço e duas pausas de 10 minutos. A demanda é de 200 peças. Qual é o takt time?",
+   "alternativas": [
+    "2,4 minutos por peça",
+    "1,5 minuto por peça",
+    "2,5 minutos por peça",
+    "2 minutos por peça"
+   ],
+   "correta": 3,
+   "resposta": "2 minutos por peça",
+   "aceitar": [
+    "2 minutos",
+    "120 segundos"
+   ],
+   "explicacao": "Tempo disponível = 480 − 60 − 20 = 400 min. 400 ÷ 200 = 2. Usar 480 minutos dá 2,4, a pegadinha.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-52",
+   "tema": "pcp",
+   "pergunta": "Uma máquina tem 90% de disponibilidade, 90% de performance e 90% de qualidade. Qual é o OEE?",
+   "alternativas": [
+    "90%",
+    "81%",
+    "270%",
+    "72,9%"
+   ],
+   "correta": 3,
+   "resposta": "72,9%",
+   "aceitar": [
+    "73%",
+    "72,9"
+   ],
+   "explicacao": "OEE = 0,9 × 0,9 × 0,9 = 0,729. Os três fatores se multiplicam, não se repetem nem se somam.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-53",
+   "tema": "pcp",
+   "pergunta": "Uma linha tem três máquinas em sequência: a primeira faz 60 peças/h, a segunda 40 peças/h e a terceira 50 peças/h. Quanto a linha produz por hora?",
+   "alternativas": [
+    "50 peças",
+    "40 peças",
+    "60 peças",
+    "150 peças"
+   ],
+   "correta": 1,
+   "resposta": "40 peças por hora",
+   "aceitar": [
+    "40"
+   ],
+   "explicacao": "A linha anda no ritmo do gargalo, a máquina mais lenta. Somar ou fazer média é a pegadinha.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-54",
+   "tema": "pcp",
+   "pergunta": "Cada bicicleta usa 2 rodas. O plano é fazer 100 bicicletas e há 30 rodas no estoque. Quantas rodas precisam ser compradas?",
+   "alternativas": [
+    "200",
+    "130",
+    "170",
+    "70"
+   ],
+   "correta": 2,
+   "resposta": "170 rodas",
+   "aceitar": [
+    "170"
+   ],
+   "explicacao": "Necessidade bruta = 100 × 2 = 200. Necessidade líquida = 200 − 30 em estoque = 170. É a lógica do MRP.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-55",
+   "tema": "pcp",
+   "pergunta": "Se o tempo de ciclo de um posto é maior que o takt time, o que acontece?",
+   "alternativas": [
+    "A linha não consegue atender a demanda",
+    "Sobra capacidade no posto",
+    "A produção fica mais barata",
+    "Nada muda"
+   ],
+   "correta": 0,
+   "resposta": "A linha não atende a demanda (atrasa)",
+   "aceitar": [
+    "atraso",
+    "não atende a demanda"
+   ],
+   "explicacao": "O takt é o ritmo que o cliente pede. Um posto mais lento que ele vira gargalo e gera atraso.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-56",
+   "tema": "pcp",
+   "pergunta": "Como se chama a manutenção que mede vibração e temperatura para trocar a peça só quando ela mostra sinais de desgaste?",
+   "alternativas": [
+    "Preditiva",
+    "Preventiva",
+    "Corretiva",
+    "Autônoma"
+   ],
+   "correta": 0,
+   "resposta": "Manutenção preditiva",
+   "aceitar": [
+    "preditiva"
+   ],
+   "explicacao": "Pegadinha: a preventiva troca por prazo, mesmo com a peça boa. A preditiva troca pela condição medida.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-57",
+   "tema": "pcp",
+   "pergunta": "Qual senso do 5S trata de cumprir os padrões no dia a dia sem precisar de cobrança?",
+   "alternativas": [
+    "Padronização (Seiketsu)",
+    "Ordenação (Seiton)",
+    "Autodisciplina (Shitsuke)",
+    "Limpeza (Seiso)"
+   ],
+   "correta": 2,
+   "resposta": "Autodisciplina (Shitsuke)",
+   "aceitar": [
+    "shitsuke",
+    "autodisciplina",
+    "disciplina"
+   ],
+   "explicacao": "Pegadinha: a padronização cria as regras; a autodisciplina é seguir as regras por conta própria.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-58",
+   "tema": "pcp",
+   "pergunta": "Um operador anda 30 metros toda hora para buscar uma ferramenta. Qual desperdício é esse?",
+   "alternativas": [
+    "Transporte",
+    "Movimentação",
+    "Espera",
+    "Superprodução"
+   ],
+   "correta": 1,
+   "resposta": "Movimentação",
+   "aceitar": [
+    "movimento",
+    "movimentação desnecessária"
+   ],
+   "explicacao": "Pegadinha: transporte é deslocar MATERIAL. O deslocamento desnecessário da PESSOA é movimentação.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-59",
+   "tema": "pcp",
+   "pergunta": "Qual dos 7 desperdícios é considerado o pior pelo Sistema Toyota, porque gera vários dos outros?",
+   "alternativas": [
+    "Estoque",
+    "Defeitos",
+    "Espera",
+    "Superprodução"
+   ],
+   "correta": 3,
+   "resposta": "Superprodução",
+   "aceitar": [
+    "produzir demais"
+   ],
+   "explicacao": "Produzir antes ou além do necessário gera estoque, transporte, movimentação e esconde defeitos.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-60",
+   "tema": "pcp",
+   "pergunta": "Em qual etapa do PDCA o resultado é comparado com a meta?",
+   "alternativas": [
+    "Act (Agir)",
+    "Do (Executar)",
+    "Plan (Planejar)",
+    "Check (Verificar)"
+   ],
+   "correta": 3,
+   "resposta": "Check (Verificar)",
+   "aceitar": [
+    "verificar",
+    "checar",
+    "check"
+   ],
+   "explicacao": "Pegadinha: no Act se age sobre o que foi verificado, padronizando o que deu certo ou corrigindo o que falhou.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-61",
+   "tema": "pcp",
+   "pergunta": "Quando o tamanho do lote aumenta, o que acontece com o custo de setup por peça?",
+   "alternativas": [
+    "Aumenta",
+    "Diminui",
+    "Fica igual",
+    "Zera"
+   ],
+   "correta": 1,
+   "resposta": "Diminui",
+   "aceitar": [
+    "cai",
+    "fica menor"
+   ],
+   "explicacao": "O mesmo setup é dividido por mais peças. Em compensação, o estoque e o custo de guardá-lo aumentam.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-62",
+   "tema": "pcp",
+   "pergunta": "Como as barras de um Gráfico de Pareto são organizadas?",
+   "alternativas": [
+    "Em ordem alfabética",
+    "Em ordem de data",
+    "Da maior para a menor frequência",
+    "Da menor para a maior frequência"
+   ],
+   "correta": 2,
+   "resposta": "Da maior para a menor",
+   "aceitar": [
+    "decrescente",
+    "maior para menor"
+   ],
+   "explicacao": "Assim as poucas causas mais importantes aparecem primeiro, à esquerda do gráfico.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-63",
+   "tema": "pcp",
+   "pergunta": "Uma equipe produziu as 500 peças pedidas, mas gastou o dobro do material previsto. Ela foi…",
+   "pergunta_aberta": "Qual é a diferença entre ser eficiente e ser eficaz?",
+   "alternativas": [
+    "Eficaz, mas não eficiente",
+    "Eficiente, mas não eficaz",
+    "Eficiente e eficaz",
+    "Nem eficiente nem eficaz"
+   ],
+   "correta": 0,
+   "resposta": "Eficaz, mas não eficiente",
+   "aceitar": [
+    "eficaz e não eficiente"
+   ],
+   "explicacao": "Eficaz é atingir o resultado (as 500 peças). Eficiente é usar bem os recursos, e o material foi desperdiçado.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-64",
+   "tema": "pcp",
+   "pergunta": "Sobre o Just in Time, qual afirmação está correta?",
+   "alternativas": [
+    "Busca reduzir o estoque ao mínimo necessário, não eliminá-lo totalmente",
+    "Exige estoque zero absoluto",
+    "Significa produzir o máximo possível",
+    "Significa comprar tudo uma vez por ano"
+   ],
+   "correta": 0,
+   "resposta": "Busca estoque mínimo necessário, não estoque zero absoluto",
+   "aceitar": [
+    "estoque mínimo"
+   ],
+   "explicacao": "Pegadinha comum: \"estoque zero\" é uma meta de direção, mas na prática sempre há um pouco de estoque entre os processos.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "PCP-65",
+   "tema": "pcp",
+   "pergunta": "Como se chama a sequência de atividades de um projeto que, se atrasar, atrasa o projeto inteiro?",
+   "alternativas": [
+    "Gargalo",
+    "Folga",
+    "Caminho crítico",
+    "Lead time"
+   ],
+   "correta": 2,
+   "resposta": "Caminho crítico",
+   "aceitar": [
+    "caminho critico",
+    "CPM"
+   ],
+   "explicacao": "Pegadinha: gargalo é um recurso da produção. Atividades fora do caminho crítico têm folga para atrasar um pouco.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-01",
+   "tema": "gerais",
+   "pergunta": "Qual é a capital do Brasil?",
+   "alternativas": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Brasília",
+    "Salvador"
+   ],
+   "correta": 2,
+   "resposta": "Brasília",
+   "aceitar": [],
+   "explicacao": "Brasília é a capital desde 1960. Antes, a capital era o Rio de Janeiro, e antes dele, Salvador."
+  },
+  {
+   "id": "GER-02",
+   "tema": "gerais",
+   "pergunta": "Qual é o maior planeta do Sistema Solar?",
+   "alternativas": [
+    "Saturno",
+    "Júpiter",
+    "Netuno",
+    "Terra"
+   ],
+   "correta": 1,
+   "resposta": "Júpiter",
+   "aceitar": [],
+   "explicacao": "Júpiter é um gigante gasoso: caberiam mais de mil Terras dentro dele."
+  },
+  {
+   "id": "GER-03",
+   "tema": "gerais",
+   "pergunta": "Quantos estados tem o Brasil, sem contar o Distrito Federal?",
+   "alternativas": [
+    "24",
+    "25",
+    "26",
+    "27"
+   ],
+   "correta": 2,
+   "resposta": "26 estados",
+   "aceitar": [
+    "26"
+   ],
+   "explicacao": "São 26 estados mais o Distrito Federal, totalizando 27 unidades federativas."
+  },
+  {
+   "id": "GER-04",
+   "tema": "gerais",
+   "pergunta": "Quem pintou a Mona Lisa?",
+   "alternativas": [
+    "Michelangelo",
+    "Pablo Picasso",
+    "Vincent van Gogh",
+    "Leonardo da Vinci"
+   ],
+   "correta": 3,
+   "resposta": "Leonardo da Vinci",
+   "aceitar": [
+    "da vinci"
+   ],
+   "explicacao": "Leonardo da Vinci pintou a Mona Lisa no início dos anos 1500. Hoje ela fica no Museu do Louvre, em Paris."
+  },
+  {
+   "id": "GER-05",
+   "tema": "gerais",
+   "pergunta": "Qual é a fórmula química da água?",
+   "alternativas": [
+    "CO2",
+    "H2O",
+    "O2",
+    "NaCl"
+   ],
+   "correta": 1,
+   "resposta": "H2O",
+   "aceitar": [
+    "agá dois ó"
+   ],
+   "explicacao": "Dois átomos de hidrogênio e um de oxigênio. NaCl, por exemplo, é o sal de cozinha."
+  },
+  {
+   "id": "GER-06",
+   "tema": "gerais",
+   "pergunta": "Qual é o maior oceano do planeta?",
+   "alternativas": [
+    "Atlântico",
+    "Índico",
+    "Pacífico",
+    "Ártico"
+   ],
+   "correta": 2,
+   "resposta": "Oceano Pacífico",
+   "aceitar": [
+    "pacífico"
+   ],
+   "explicacao": "O Pacífico cobre cerca de um terço da superfície da Terra, mais que todos os continentes juntos."
+  },
+  {
+   "id": "GER-07",
+   "tema": "gerais",
+   "pergunta": "Em que ano a esquadra de Pedro Álvares Cabral chegou ao Brasil?",
+   "alternativas": [
+    "1492",
+    "1500",
+    "1530",
+    "1822"
+   ],
+   "correta": 1,
+   "resposta": "1500",
+   "aceitar": [],
+   "explicacao": "Cabral chegou em abril de 1500. 1492 é a chegada de Colombo à América e 1822 é a Independência."
+  },
+  {
+   "id": "GER-08",
+   "tema": "gerais",
+   "pergunta": "Quantos lados tem um hexágono?",
+   "alternativas": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correta": 1,
+   "resposta": "6 lados",
+   "aceitar": [
+    "6",
+    "seis"
+   ],
+   "explicacao": "Hexa = seis. Os favos das abelhas são hexagonais porque essa forma aproveita bem o espaço."
+  },
+  {
+   "id": "GER-09",
+   "tema": "gerais",
+   "pergunta": "Qual é o maior país da América do Sul em área?",
+   "alternativas": [
+    "Argentina",
+    "Peru",
+    "Colômbia",
+    "Brasil"
+   ],
+   "correta": 3,
+   "resposta": "Brasil",
+   "aceitar": [],
+   "explicacao": "O Brasil ocupa quase metade da América do Sul e faz fronteira com quase todos os países do continente."
+  },
+  {
+   "id": "GER-10",
+   "tema": "gerais",
+   "pergunta": "Qual gás as plantas absorvem do ar para fazer a fotossíntese?",
+   "alternativas": [
+    "Oxigênio",
+    "Gás carbônico",
+    "Nitrogênio",
+    "Hélio"
+   ],
+   "correta": 1,
+   "resposta": "Gás carbônico (CO2)",
+   "aceitar": [
+    "dióxido de carbono",
+    "CO2"
+   ],
+   "explicacao": "As plantas usam gás carbônico, água e luz para produzir açúcar, e liberam oxigênio."
+  },
+  {
+   "id": "GER-11",
+   "tema": "gerais",
+   "pergunta": "Qual rio brasileiro tem o maior volume de água do mundo?",
+   "alternativas": [
+    "Rio São Francisco",
+    "Rio Paraná",
+    "Rio Amazonas",
+    "Rio Tietê"
+   ],
+   "correta": 2,
+   "resposta": "Rio Amazonas",
+   "aceitar": [
+    "amazonas"
+   ],
+   "explicacao": "O Amazonas despeja mais água no oceano do que os vários rios seguintes da lista somados."
+  },
+  {
+   "id": "GER-12",
+   "tema": "gerais",
+   "pergunta": "Quantos minutos tem 2 horas e meia?",
+   "alternativas": [
+    "120",
+    "130",
+    "150",
+    "250"
+   ],
+   "correta": 2,
+   "resposta": "150 minutos",
+   "aceitar": [
+    "150"
+   ],
+   "explicacao": "2 horas = 120 minutos, mais meia hora = 30 minutos. Total: 150 minutos."
+  },
+  {
+   "id": "GER-13",
+   "tema": "gerais",
+   "pergunta": "Qual é a língua mais falada no México?",
+   "alternativas": [
+    "Português",
+    "Inglês",
+    "Espanhol",
+    "Francês"
+   ],
+   "correta": 2,
+   "resposta": "Espanhol",
+   "aceitar": [
+    "castelhano"
+   ],
+   "explicacao": "O México é o país com mais falantes de espanhol do mundo."
+  },
+  {
+   "id": "GER-14",
+   "tema": "gerais",
+   "pergunta": "Qual é o menor número primo?",
+   "alternativas": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correta": 2,
+   "resposta": "2",
+   "aceitar": [
+    "dois"
+   ],
+   "explicacao": "Primo tem exatamente dois divisores: 1 e ele mesmo. O 1 não é primo, e o 2 é o único primo par."
+  },
+  {
+   "id": "GER-15",
+   "tema": "gerais",
+   "pergunta": "Quem escreveu o livro \"Dom Casmurro\"?",
+   "alternativas": [
+    "José de Alencar",
+    "Machado de Assis",
+    "Monteiro Lobato",
+    "Carlos Drummond de Andrade"
+   ],
+   "correta": 1,
+   "resposta": "Machado de Assis",
+   "aceitar": [
+    "machado"
+   ],
+   "explicacao": "Publicado em 1899, o livro tem a famosa dúvida: Capitu traiu ou não traiu Bentinho?"
+  },
+  {
+   "id": "GER-16",
+   "tema": "gerais",
+   "pergunta": "Em que ano o Brasil declarou sua independência de Portugal?",
+   "alternativas": [
+    "1500",
+    "1822",
+    "1889",
+    "1922"
+   ],
+   "correta": 1,
+   "resposta": "1822",
+   "aceitar": [
+    "7 de setembro de 1822"
+   ],
+   "explicacao": "Foi em 7 de setembro de 1822. Em 1889 veio a Proclamação da República."
+  },
+  {
+   "id": "GER-17",
+   "tema": "gerais",
+   "pergunta": "Qual órgão do corpo humano bombeia o sangue?",
+   "alternativas": [
+    "Pulmão",
+    "Fígado",
+    "Coração",
+    "Rim"
+   ],
+   "correta": 2,
+   "resposta": "Coração",
+   "aceitar": [],
+   "explicacao": "O coração bate cerca de 100 mil vezes por dia, levando sangue a todo o corpo."
+  },
+  {
+   "id": "GER-18",
+   "tema": "gerais",
+   "pergunta": "Quanto é 25% de 200?",
+   "alternativas": [
+    "25",
+    "40",
+    "50",
+    "75"
+   ],
+   "correta": 2,
+   "resposta": "50",
+   "aceitar": [],
+   "explicacao": "25% é um quarto. Um quarto de 200 é 50."
+  },
+  {
+   "id": "GER-19",
+   "tema": "gerais",
+   "pergunta": "Em qual continente fica o Egito?",
+   "alternativas": [
+    "Ásia",
+    "Europa",
+    "África",
+    "Oceania"
+   ],
+   "correta": 2,
+   "resposta": "África",
+   "aceitar": [],
+   "explicacao": "O Egito fica no nordeste da África, embora a península do Sinai já esteja na Ásia."
+  },
+  {
+   "id": "GER-20",
+   "tema": "gerais",
+   "pergunta": "Qual é o símbolo químico do ouro?",
+   "alternativas": [
+    "Ou",
+    "Ag",
+    "Au",
+    "Go"
+   ],
+   "correta": 2,
+   "resposta": "Au",
+   "aceitar": [],
+   "explicacao": "Au vem do latim aurum. Ag é a prata (argentum)."
+  },
+  {
+   "id": "GER-21",
+   "tema": "gerais",
+   "pergunta": "A que temperatura a água ferve ao nível do mar?",
+   "alternativas": [
+    "90 °C",
+    "100 °C",
+    "110 °C",
+    "120 °C"
+   ],
+   "correta": 1,
+   "resposta": "100 °C",
+   "aceitar": [
+    "100 graus"
+   ],
+   "explicacao": "Em lugares altos a pressão é menor e a água ferve antes dos 100 °C."
+  },
+  {
+   "id": "GER-22",
+   "tema": "gerais",
+   "pergunta": "Quem foi o primeiro ser humano a pisar na Lua?",
+   "alternativas": [
+    "Yuri Gagarin",
+    "Buzz Aldrin",
+    "Neil Armstrong",
+    "Marcos Pontes"
+   ],
+   "correta": 2,
+   "resposta": "Neil Armstrong",
+   "aceitar": [
+    "armstrong"
+   ],
+   "explicacao": "Foi em 1969, na missão Apollo 11. Gagarin foi o primeiro no espaço, mas não foi à Lua."
+  },
+  {
+   "id": "GER-23",
+   "tema": "gerais",
+   "pergunta": "Qual é o maior animal do planeta?",
+   "alternativas": [
+    "Elefante-africano",
+    "Tubarão-baleia",
+    "Baleia-azul",
+    "Girafa"
+   ],
+   "correta": 2,
+   "resposta": "Baleia-azul",
+   "aceitar": [
+    "baleia azul"
+   ],
+   "explicacao": "A baleia-azul pode passar de 25 metros e é o maior animal que já existiu, maior que os dinossauros."
+  },
+  {
+   "id": "GER-24",
+   "tema": "gerais",
+   "pergunta": "Em qual estado brasileiro fica a cidade de Jaú?",
+   "alternativas": [
+    "Minas Gerais",
+    "Paraná",
+    "São Paulo",
+    "Goiás"
+   ],
+   "correta": 2,
+   "resposta": "São Paulo",
+   "aceitar": [
+    "SP"
+   ],
+   "explicacao": "Jaú fica no interior paulista e é conhecida como a capital nacional do calçado feminino."
+  },
+  {
+   "id": "GER-25",
+   "tema": "gerais",
+   "pergunta": "Quantos jogadores de cada time ficam em campo em uma partida de futebol?",
+   "alternativas": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "correta": 2,
+   "resposta": "11 jogadores",
+   "aceitar": [
+    "11",
+    "onze"
+   ],
+   "explicacao": "São 10 jogadores de linha e 1 goleiro em cada time."
+  },
+  {
+   "id": "GER-26",
+   "tema": "gerais",
+   "pergunta": "Em qual país fica a Torre Eiffel?",
+   "alternativas": [
+    "Itália",
+    "Inglaterra",
+    "Espanha",
+    "França"
+   ],
+   "correta": 3,
+   "resposta": "França",
+   "aceitar": [],
+   "explicacao": "A torre fica em Paris e foi construída para a Exposição Universal de 1889."
+  },
+  {
+   "id": "GER-27",
+   "tema": "gerais",
+   "pergunta": "Qual é a moeda do Japão?",
+   "alternativas": [
+    "Yuan",
+    "Iene",
+    "Won",
+    "Rúpia"
+   ],
+   "correta": 1,
+   "resposta": "Iene",
+   "aceitar": [
+    "yen"
+   ],
+   "explicacao": "Yuan é a moeda da China e won a da Coreia do Sul."
+  },
+  {
+   "id": "GER-28",
+   "tema": "gerais",
+   "pergunta": "Qual planeta é conhecido como o planeta vermelho?",
+   "alternativas": [
+    "Vênus",
+    "Marte",
+    "Júpiter",
+    "Mercúrio"
+   ],
+   "correta": 1,
+   "resposta": "Marte",
+   "aceitar": [],
+   "explicacao": "A cor vem do óxido de ferro (ferrugem) que cobre o solo de Marte."
+  },
+  {
+   "id": "GER-29",
+   "tema": "gerais",
+   "pergunta": "Quantos ossos tem o corpo humano adulto?",
+   "alternativas": [
+    "106",
+    "306",
+    "156",
+    "206"
+   ],
+   "correta": 3,
+   "resposta": "206 ossos",
+   "aceitar": [
+    "206"
+   ],
+   "explicacao": "O bebê nasce com mais de 270; com o crescimento, vários se fundem."
+  },
+  {
+   "id": "GER-30",
+   "tema": "gerais",
+   "pergunta": "Quem escreveu o livro \"O Pequeno Príncipe\"?",
+   "alternativas": [
+    "Antoine de Saint-Exupéry",
+    "Victor Hugo",
+    "Júlio Verne",
+    "Monteiro Lobato"
+   ],
+   "correta": 0,
+   "resposta": "Antoine de Saint-Exupéry",
+   "aceitar": [
+    "saint-exupéry",
+    "exupéry"
+   ],
+   "explicacao": "O autor era piloto de avião, e o livro começa com um piloto perdido no deserto."
+  },
+  {
+   "id": "GER-31",
+   "tema": "gerais",
+   "pergunta": "Qual é a raiz quadrada de 144?",
+   "alternativas": [
+    "14",
+    "16",
+    "12",
+    "11"
+   ],
+   "correta": 2,
+   "resposta": "12",
+   "aceitar": [
+    "doze"
+   ],
+   "explicacao": "12 × 12 = 144."
+  },
+  {
+   "id": "GER-32",
+   "tema": "gerais",
+   "pergunta": "Qual é a maior floresta tropical do mundo?",
+   "alternativas": [
+    "Mata Atlântica",
+    "Floresta do Congo",
+    "Floresta Amazônica",
+    "Floresta Negra"
+   ],
+   "correta": 2,
+   "resposta": "Floresta Amazônica",
+   "aceitar": [
+    "amazônia"
+   ],
+   "explicacao": "A Amazônia se espalha por nove países, e a maior parte fica no Brasil."
+  },
+  {
+   "id": "GER-33",
+   "tema": "gerais",
+   "pergunta": "Quantos dias tem um ano bissexto?",
+   "alternativas": [
+    "366",
+    "365",
+    "364",
+    "360"
+   ],
+   "correta": 0,
+   "resposta": "366 dias",
+   "aceitar": [
+    "366"
+   ],
+   "explicacao": "O dia extra é 29 de fevereiro, que aparece a cada 4 anos."
+  },
+  {
+   "id": "GER-34",
+   "tema": "gerais",
+   "pergunta": "Qual cientista propôs a Teoria da Relatividade?",
+   "alternativas": [
+    "Isaac Newton",
+    "Galileu Galilei",
+    "Nikola Tesla",
+    "Albert Einstein"
+   ],
+   "correta": 3,
+   "resposta": "Albert Einstein",
+   "aceitar": [
+    "einstein"
+   ],
+   "explicacao": "A fórmula mais famosa dele é E = mc²."
+  },
+  {
+   "id": "GER-35",
+   "tema": "gerais",
+   "pergunta": "Qual é a capital da Argentina?",
+   "alternativas": [
+    "Córdoba",
+    "Buenos Aires",
+    "Montevidéu",
+    "Santiago"
+   ],
+   "correta": 1,
+   "resposta": "Buenos Aires",
+   "aceitar": [],
+   "explicacao": "Montevidéu é a capital do Uruguai e Santiago a do Chile."
+  },
+  {
+   "id": "GER-36",
+   "tema": "gerais",
+   "pergunta": "Qual é o gás mais abundante no ar que respiramos?",
+   "alternativas": [
+    "Oxigênio",
+    "Nitrogênio",
+    "Gás carbônico",
+    "Hidrogênio"
+   ],
+   "correta": 1,
+   "resposta": "Nitrogênio",
+   "aceitar": [
+    "azoto"
+   ],
+   "explicacao": "O ar tem cerca de 78% de nitrogênio e 21% de oxigênio."
+  },
+  {
+   "id": "GER-37",
+   "tema": "gerais",
+   "pergunta": "Quantos segundos tem uma hora?",
+   "alternativas": [
+    "360",
+    "6.000",
+    "1.200",
+    "3.600"
+   ],
+   "correta": 3,
+   "resposta": "3.600 segundos",
+   "aceitar": [
+    "3600"
+   ],
+   "explicacao": "60 minutos × 60 segundos = 3.600 segundos."
+  },
+  {
+   "id": "GER-38",
+   "tema": "gerais",
+   "pergunta": "Qual é o estado mais populoso do Brasil?",
+   "alternativas": [
+    "São Paulo",
+    "Minas Gerais",
+    "Rio de Janeiro",
+    "Bahia"
+   ],
+   "correta": 0,
+   "resposta": "São Paulo",
+   "aceitar": [
+    "SP"
+   ],
+   "explicacao": "São Paulo tem mais de 40 milhões de habitantes, cerca de um quinto da população do país."
+  },
+  {
+   "id": "GER-39",
+   "tema": "gerais",
+   "pergunta": "Qual é o maior deserto quente do mundo?",
+   "alternativas": [
+    "Atacama",
+    "Gobi",
+    "Saara",
+    "Kalahari"
+   ],
+   "correta": 2,
+   "resposta": "Deserto do Saara",
+   "aceitar": [
+    "saara"
+   ],
+   "explicacao": "O Saara ocupa boa parte do norte da África, com área parecida com a do Brasil."
+  },
+  {
+   "id": "GER-40",
+   "tema": "gerais",
+   "pergunta": "Em que ano foi proclamada a República no Brasil?",
+   "alternativas": [
+    "1822",
+    "1888",
+    "1889",
+    "1930"
+   ],
+   "correta": 2,
+   "resposta": "1889",
+   "aceitar": [
+    "15 de novembro de 1889"
+   ],
+   "explicacao": "Foi em 15 de novembro de 1889. Em 1888 veio a Lei Áurea."
+  },
+  {
+   "id": "GER-41",
+   "tema": "gerais",
+   "pergunta": "Quantas cores tem o arco-íris, na forma tradicional?",
+   "alternativas": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "correta": 0,
+   "resposta": "7 cores",
+   "aceitar": [
+    "7",
+    "sete"
+   ],
+   "explicacao": "Vermelho, laranja, amarelo, verde, azul, anil e violeta."
+  },
+  {
+   "id": "GER-42",
+   "tema": "gerais",
+   "pergunta": "Qual metal é líquido em temperatura ambiente?",
+   "alternativas": [
+    "Ferro",
+    "Alumínio",
+    "Cobre",
+    "Mercúrio"
+   ],
+   "correta": 3,
+   "resposta": "Mercúrio",
+   "aceitar": [],
+   "explicacao": "Por ser líquido, o mercúrio era usado em termômetros antigos. Ele é tóxico."
+  },
+  {
+   "id": "GER-43",
+   "tema": "gerais",
+   "pergunta": "Qual é a capital de Portugal?",
+   "alternativas": [
+    "Porto",
+    "Lisboa",
+    "Coimbra",
+    "Madri"
+   ],
+   "correta": 1,
+   "resposta": "Lisboa",
+   "aceitar": [],
+   "explicacao": "Madri é a capital da Espanha; Porto e Coimbra são cidades portuguesas."
+  },
+  {
+   "id": "GER-44",
+   "tema": "gerais",
+   "pergunta": "Quem pintou o quadro \"Abaporu\"?",
+   "alternativas": [
+    "Anita Malfatti",
+    "Tarsila do Amaral",
+    "Cândido Portinari",
+    "Di Cavalcanti"
+   ],
+   "correta": 1,
+   "resposta": "Tarsila do Amaral",
+   "aceitar": [
+    "tarsila"
+   ],
+   "explicacao": "Pintado em 1928, o Abaporu é um símbolo do Modernismo brasileiro."
+  },
+  {
+   "id": "GER-45",
+   "tema": "gerais",
+   "pergunta": "Qual é a estrela mais próxima da Terra?",
+   "alternativas": [
+    "Sirius",
+    "Alfa Centauri",
+    "Estrela Polar",
+    "O Sol"
+   ],
+   "correta": 3,
+   "resposta": "O Sol",
+   "aceitar": [
+    "sol"
+   ],
+   "explicacao": "O Sol é uma estrela. Depois dele, a mais próxima é Proxima Centauri."
+  },
+  {
+   "id": "GER-46",
+   "tema": "gerais",
+   "pergunta": "Quanto é 7 × 8?",
+   "alternativas": [
+    "56",
+    "54",
+    "48",
+    "63"
+   ],
+   "correta": 0,
+   "resposta": "56",
+   "aceitar": [
+    "cinquenta e seis"
+   ],
+   "explicacao": "7 × 8 = 56. Dica: 5, 6, 7, 8 → 56 = 7 × 8."
+  },
+  {
+   "id": "GER-47",
+   "tema": "gerais",
+   "pergunta": "Qual vitamina o corpo produz quando a pele recebe luz do sol?",
+   "alternativas": [
+    "Vitamina C",
+    "Vitamina A",
+    "Vitamina D",
+    "Vitamina B12"
+   ],
+   "correta": 2,
+   "resposta": "Vitamina D",
+   "aceitar": [
+    "D"
+   ],
+   "explicacao": "A vitamina D ajuda a fixar o cálcio nos ossos."
+  },
+  {
+   "id": "GER-48",
+   "tema": "gerais",
+   "pergunta": "Qual é a unidade de medida da corrente elétrica?",
+   "alternativas": [
+    "Volt",
+    "Watt",
+    "Ampere",
+    "Ohm"
+   ],
+   "correta": 2,
+   "resposta": "Ampere",
+   "aceitar": [
+    "ampère",
+    "A"
+   ],
+   "explicacao": "Volt mede tensão, watt mede potência e ohm mede resistência."
+  },
+  {
+   "id": "GER-49",
+   "tema": "gerais",
+   "pergunta": "Quantos graus tem um ângulo reto?",
+   "alternativas": [
+    "90°",
+    "45°",
+    "180°",
+    "360°"
+   ],
+   "correta": 0,
+   "resposta": "90 graus",
+   "aceitar": [
+    "90"
+   ],
+   "explicacao": "O canto de uma folha de papel é um ângulo reto."
+  },
+  {
+   "id": "GER-50",
+   "tema": "gerais",
+   "pergunta": "Como se chama a passagem da água do estado líquido para o gasoso?",
+   "alternativas": [
+    "Condensação",
+    "Solidificação",
+    "Fusão",
+    "Vaporização (evaporação)"
+   ],
+   "correta": 3,
+   "resposta": "Vaporização (evaporação)",
+   "aceitar": [
+    "evaporação",
+    "vaporização",
+    "ebulição"
+   ],
+   "explicacao": "Condensação é o caminho contrário: de gás para líquido."
+  },
+  {
+   "id": "GER-51",
+   "tema": "gerais",
+   "pergunta": "Qual é a capital da Austrália?",
+   "alternativas": [
+    "Sydney",
+    "Camberra",
+    "Melbourne",
+    "Perth"
+   ],
+   "correta": 1,
+   "resposta": "Camberra",
+   "aceitar": [
+    "canberra"
+   ],
+   "explicacao": "Pegadinha clássica: Sydney é a cidade mais famosa e maior, mas a capital é Camberra.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-52",
+   "tema": "gerais",
+   "pergunta": "Quantos meses do ano têm 28 dias?",
+   "alternativas": [
+    "Só 1",
+    "2",
+    "Nenhum",
+    "Todos os 12"
+   ],
+   "correta": 3,
+   "resposta": "Todos os 12",
+   "aceitar": [
+    "12",
+    "todos"
+   ],
+   "explicacao": "Todo mês tem pelo menos 28 dias. Fevereiro é o único que tem SÓ 28 (ou 29).",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-53",
+   "tema": "gerais",
+   "pergunta": "Qual é o maior país do mundo em área?",
+   "alternativas": [
+    "Canadá",
+    "China",
+    "Estados Unidos",
+    "Rússia"
+   ],
+   "correta": 3,
+   "resposta": "Rússia",
+   "aceitar": [],
+   "explicacao": "A Rússia é quase o dobro do Canadá, o segundo colocado. O Brasil é o quinto.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-54",
+   "tema": "gerais",
+   "pergunta": "Qual é a capital da Turquia?",
+   "alternativas": [
+    "Istambul",
+    "Ancara",
+    "Esmirna",
+    "Antália"
+   ],
+   "correta": 1,
+   "resposta": "Ancara",
+   "aceitar": [
+    "ankara"
+   ],
+   "explicacao": "Pegadinha: Istambul é a maior e mais famosa cidade turca, mas a capital é Ancara desde 1923.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-55",
+   "tema": "gerais",
+   "pergunta": "Qual é o maior órgão do corpo humano?",
+   "alternativas": [
+    "O fígado",
+    "O intestino",
+    "A pele",
+    "O pulmão"
+   ],
+   "correta": 2,
+   "resposta": "A pele",
+   "aceitar": [
+    "pele"
+   ],
+   "explicacao": "Pegadinha: o fígado é o maior órgão INTERNO. A pele de um adulto pesa vários quilos.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-56",
+   "tema": "gerais",
+   "pergunta": "O que pesa mais: 1 kg de algodão ou 1 kg de ferro?",
+   "alternativas": [
+    "Os dois pesam igual",
+    "O ferro",
+    "O algodão",
+    "Depende do tamanho"
+   ],
+   "correta": 0,
+   "resposta": "Os dois pesam igual (1 kg)",
+   "aceitar": [
+    "igual",
+    "pesam o mesmo"
+   ],
+   "explicacao": "Um quilo é um quilo. O algodão só ocupa muito mais espaço, porque é menos denso.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-57",
+   "tema": "gerais",
+   "pergunta": "Qual é o planeta mais quente do Sistema Solar?",
+   "alternativas": [
+    "Vênus",
+    "Mercúrio",
+    "Marte",
+    "Júpiter"
+   ],
+   "correta": 0,
+   "resposta": "Vênus",
+   "aceitar": [],
+   "explicacao": "Pegadinha: Mercúrio é o mais perto do Sol, mas a atmosfera grossa de Vênus prende o calor e passa de 450 °C.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-58",
+   "tema": "gerais",
+   "pergunta": "Quanto é 2 + 2 × 2?",
+   "alternativas": [
+    "8",
+    "4",
+    "6",
+    "10"
+   ],
+   "correta": 2,
+   "resposta": "6",
+   "aceitar": [
+    "seis"
+   ],
+   "explicacao": "A multiplicação vem antes da soma: 2 × 2 = 4, e 2 + 4 = 6. Fazer da esquerda para a direita dá 8.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-59",
+   "tema": "gerais",
+   "pergunta": "Qual é o metal mais abundante na crosta terrestre?",
+   "alternativas": [
+    "Ferro",
+    "Alumínio",
+    "Cobre",
+    "Ouro"
+   ],
+   "correta": 1,
+   "resposta": "Alumínio",
+   "aceitar": [],
+   "explicacao": "Pegadinha: o ferro é muito comum, mas o alumínio é o metal que mais aparece na crosta.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-60",
+   "tema": "gerais",
+   "pergunta": "Qual é o maior osso do corpo humano?",
+   "alternativas": [
+    "Tíbia",
+    "Úmero",
+    "Coluna vertebral",
+    "Fêmur"
+   ],
+   "correta": 3,
+   "resposta": "Fêmur",
+   "aceitar": [],
+   "explicacao": "O fêmur é o osso da coxa. A coluna é formada por várias vértebras, não é um osso só.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-61",
+   "tema": "gerais",
+   "pergunta": "Quem foi o primeiro presidente do Brasil?",
+   "alternativas": [
+    "Dom Pedro II",
+    "Getúlio Vargas",
+    "Floriano Peixoto",
+    "Deodoro da Fonseca"
+   ],
+   "correta": 3,
+   "resposta": "Marechal Deodoro da Fonseca",
+   "aceitar": [
+    "deodoro"
+   ],
+   "explicacao": "Pegadinha: Dom Pedro II foi imperador, não presidente. Floriano Peixoto foi o segundo presidente.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-62",
+   "tema": "gerais",
+   "pergunta": "Qual é o animal terrestre mais rápido?",
+   "alternativas": [
+    "Leão",
+    "Guepardo",
+    "Antílope",
+    "Cavalo"
+   ],
+   "correta": 1,
+   "resposta": "Guepardo",
+   "aceitar": [
+    "chita",
+    "cheetah"
+   ],
+   "explicacao": "O guepardo passa de 100 km/h, mas só aguenta essa velocidade por poucos segundos.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-63",
+   "tema": "gerais",
+   "pergunta": "Qual país tem o maior número de fusos horários, contando todos os seus territórios?",
+   "alternativas": [
+    "Rússia",
+    "Estados Unidos",
+    "França",
+    "China"
+   ],
+   "correta": 2,
+   "resposta": "França",
+   "aceitar": [],
+   "explicacao": "Pegadinha: a Rússia é enorme, mas a França tem territórios espalhados pelo mundo e soma mais fusos. A China usa um só.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-64",
+   "tema": "gerais",
+   "pergunta": "Contando de 1 a 100, quantas vezes o algarismo 9 aparece?",
+   "alternativas": [
+    "20",
+    "10",
+    "11",
+    "19"
+   ],
+   "correta": 0,
+   "resposta": "20 vezes",
+   "aceitar": [
+    "20",
+    "vinte"
+   ],
+   "explicacao": "Aparece 10 vezes nas unidades (9, 19… 99) e 10 vezes nas dezenas (90 a 99). O 99 conta duas vezes.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "GER-65",
+   "tema": "gerais",
+   "pergunta": "Qual é o ponto mais alto do Brasil?",
+   "alternativas": [
+    "Pico da Neblina",
+    "Pico da Bandeira",
+    "Monte Roraima",
+    "Pico das Agulhas Negras"
+   ],
+   "correta": 0,
+   "resposta": "Pico da Neblina",
+   "aceitar": [
+    "neblina"
+   ],
+   "explicacao": "O Pico da Neblina, no Amazonas, tem cerca de 2.995 m. O da Bandeira, muito citado, é o terceiro.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-01",
+   "tema": "esportes",
+   "pergunta": "Em que ano o Brasil conquistou o pentacampeonato mundial de futebol?",
+   "alternativas": [
+    "1994",
+    "2002",
+    "1998",
+    "2006"
+   ],
+   "correta": 1,
+   "resposta": "2002",
+   "aceitar": [],
+   "explicacao": "Foi na Copa da Coreia do Sul e do Japão, com dois gols de Ronaldo na final contra a Alemanha."
+  },
+  {
+   "id": "ESP-02",
+   "tema": "esportes",
+   "pergunta": "Qual jogador brasileiro é conhecido como o \"Rei do Futebol\"?",
+   "alternativas": [
+    "Zico",
+    "Garrincha",
+    "Romário",
+    "Pelé"
+   ],
+   "correta": 3,
+   "resposta": "Pelé",
+   "aceitar": [
+    "edson arantes do nascimento"
+   ],
+   "explicacao": "Pelé é o único jogador com três Copas do Mundo conquistadas: 1958, 1962 e 1970."
+  },
+  {
+   "id": "ESP-03",
+   "tema": "esportes",
+   "pergunta": "Quanto tempo dura uma partida oficial de futebol, sem contar os acréscimos?",
+   "alternativas": [
+    "90 minutos",
+    "80 minutos",
+    "100 minutos",
+    "120 minutos"
+   ],
+   "correta": 0,
+   "resposta": "90 minutos",
+   "aceitar": [
+    "90",
+    "dois tempos de 45"
+   ],
+   "explicacao": "São dois tempos de 45 minutos. A prorrogação, quando existe, tem mais 30."
+  },
+  {
+   "id": "ESP-04",
+   "tema": "esportes",
+   "pergunta": "No futebol, o que acontece com o jogador que recebe dois cartões amarelos no mesmo jogo?",
+   "alternativas": [
+    "Fica 10 minutos fora",
+    "Paga uma multa e segue jogando",
+    "É expulso (cartão vermelho)",
+    "Nada, só no terceiro amarelo"
+   ],
+   "correta": 2,
+   "resposta": "É expulso com o cartão vermelho",
+   "aceitar": [
+    "expulso",
+    "cartão vermelho"
+   ],
+   "explicacao": "Dois amarelos viram vermelho, e o time fica com um jogador a menos."
+  },
+  {
+   "id": "ESP-05",
+   "tema": "esportes",
+   "pergunta": "Qual é o nome do estádio mais famoso do Rio de Janeiro, palco de duas finais de Copa?",
+   "alternativas": [
+    "Mineirão",
+    "Morumbi",
+    "Maracanã",
+    "Arena Corinthians"
+   ],
+   "correta": 2,
+   "resposta": "Maracanã",
+   "aceitar": [
+    "estádio jornalista mário filho"
+   ],
+   "explicacao": "O Maracanã recebeu as finais das Copas de 1950 e de 2014."
+  },
+  {
+   "id": "ESP-06",
+   "tema": "esportes",
+   "pergunta": "Em qual país nasceu Lionel Messi?",
+   "alternativas": [
+    "Argentina",
+    "Espanha",
+    "Uruguai",
+    "Portugal"
+   ],
+   "correta": 0,
+   "resposta": "Argentina",
+   "aceitar": [],
+   "explicacao": "Messi nasceu em Rosário e se mudou ainda criança para a Espanha, para jogar na base do Barcelona."
+  },
+  {
+   "id": "ESP-07",
+   "tema": "esportes",
+   "pergunta": "Cristiano Ronaldo é de qual país?",
+   "alternativas": [
+    "Espanha",
+    "Brasil",
+    "Itália",
+    "Portugal"
+   ],
+   "correta": 3,
+   "resposta": "Portugal",
+   "aceitar": [],
+   "explicacao": "CR7 nasceu na Ilha da Madeira e é o maior artilheiro da história da seleção portuguesa."
+  },
+  {
+   "id": "ESP-08",
+   "tema": "esportes",
+   "pergunta": "Qual jogadora brasileira foi eleita seis vezes a melhor do mundo pela FIFA?",
+   "alternativas": [
+    "Formiga",
+    "Marta",
+    "Cristiane",
+    "Debinha"
+   ],
+   "correta": 1,
+   "resposta": "Marta",
+   "aceitar": [
+    "marta vieira da silva"
+   ],
+   "explicacao": "Marta também é a maior artilheira da história das Copas do Mundo, somando homens e mulheres."
+  },
+  {
+   "id": "ESP-09",
+   "tema": "esportes",
+   "pergunta": "Como se chama o principal torneio de clubes da Europa?",
+   "alternativas": [
+    "Copa Libertadores",
+    "Liga dos Campeões (Champions League)",
+    "Copa Sul-Americana",
+    "Mundial de Seleções"
+   ],
+   "correta": 1,
+   "resposta": "Liga dos Campeões (Champions League)",
+   "aceitar": [
+    "champions league",
+    "champions",
+    "liga dos campeões"
+   ],
+   "explicacao": "A Libertadores é o equivalente sul-americano da Champions."
+  },
+  {
+   "id": "ESP-10",
+   "tema": "esportes",
+   "pergunta": "No futebol, qual é o único jogador que pode usar as mãos dentro da própria área?",
+   "alternativas": [
+    "O zagueiro",
+    "O capitão",
+    "O lateral",
+    "O goleiro"
+   ],
+   "correta": 3,
+   "resposta": "O goleiro",
+   "aceitar": [
+    "goleiro"
+   ],
+   "explicacao": "Fora da grande área, até o goleiro é proibido de pegar a bola com as mãos."
+  },
+  {
+   "id": "ESP-11",
+   "tema": "esportes",
+   "pergunta": "O que significa a sigla VAR no futebol?",
+   "alternativas": [
+    "Árbitro Assistente de Vídeo",
+    "Validação Automática de Resultado",
+    "Vídeo de Alta Resolução",
+    "Verificação de Área Restrita"
+   ],
+   "correta": 0,
+   "resposta": "Árbitro Assistente de Vídeo (Video Assistant Referee)",
+   "aceitar": [
+    "video assistant referee",
+    "árbitro de vídeo"
+   ],
+   "explicacao": "O VAR revisa lances de gol, pênalti, cartão vermelho e identidade do jogador."
+  },
+  {
+   "id": "ESP-12",
+   "tema": "esportes",
+   "pergunta": "Qual seleção venceu a Copa do Mundo de 2022, no Catar?",
+   "alternativas": [
+    "França",
+    "Brasil",
+    "Argentina",
+    "Croácia"
+   ],
+   "correta": 2,
+   "resposta": "Argentina",
+   "aceitar": [],
+   "explicacao": "A Argentina venceu a França nos pênaltis, depois de um 3 a 3 em uma das finais mais emocionantes da história."
+  },
+  {
+   "id": "ESP-13",
+   "tema": "esportes",
+   "pergunta": "Quantos jogadores de cada time ficam em quadra no vôlei?",
+   "alternativas": [
+    "5",
+    "7",
+    "6",
+    "4"
+   ],
+   "correta": 2,
+   "resposta": "6 jogadores",
+   "aceitar": [
+    "6",
+    "seis"
+   ],
+   "explicacao": "São 6 em quadra, e eles fazem rodízio de posição a cada vez que o time recupera o saque."
+  },
+  {
+   "id": "ESP-14",
+   "tema": "esportes",
+   "pergunta": "No vôlei, quantos toques a equipe pode dar na bola antes de mandá-la para o outro lado?",
+   "alternativas": [
+    "3",
+    "2",
+    "4",
+    "Ilimitados"
+   ],
+   "correta": 0,
+   "resposta": "3 toques",
+   "aceitar": [
+    "3",
+    "três"
+   ],
+   "explicacao": "Geralmente é passe, levantamento e ataque. O toque no bloqueio não conta."
+  },
+  {
+   "id": "ESP-15",
+   "tema": "esportes",
+   "pergunta": "No vôlei, quantos pontos uma equipe precisa fazer para vencer um set normal (sem ser o tie-break)?",
+   "alternativas": [
+    "21",
+    "15",
+    "30",
+    "25"
+   ],
+   "correta": 3,
+   "resposta": "25 pontos (com 2 de vantagem)",
+   "aceitar": [
+    "25"
+   ],
+   "explicacao": "O tie-break, o quinto set, vai só até 15 pontos."
+  },
+  {
+   "id": "ESP-16",
+   "tema": "esportes",
+   "pergunta": "No vôlei, como se chama o jogador especialista em defesa, que usa uniforme de cor diferente?",
+   "alternativas": [
+    "Levantador",
+    "Líbero",
+    "Oposto",
+    "Ponteiro"
+   ],
+   "correta": 1,
+   "resposta": "Líbero",
+   "aceitar": [],
+   "explicacao": "O líbero não pode sacar nem atacar acima da rede, mas é peça-chave no passe e na defesa."
+  },
+  {
+   "id": "ESP-17",
+   "tema": "esportes",
+   "pergunta": "Quantos jogadores de cada time ficam em quadra no basquete?",
+   "alternativas": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "correta": 1,
+   "resposta": "5 jogadores",
+   "aceitar": [
+    "5",
+    "cinco"
+   ],
+   "explicacao": "Cinco em quadra, com substituições ilimitadas durante o jogo."
+  },
+  {
+   "id": "ESP-18",
+   "tema": "esportes",
+   "pergunta": "Qual é a liga de basquete dos Estados Unidos, a mais famosa do mundo?",
+   "alternativas": [
+    "NFL",
+    "MLB",
+    "NHL",
+    "NBA"
+   ],
+   "correta": 3,
+   "resposta": "NBA",
+   "aceitar": [
+    "national basketball association"
+   ],
+   "explicacao": "NFL é futebol americano, MLB é beisebol e NHL é hóquei no gelo."
+  },
+  {
+   "id": "ESP-19",
+   "tema": "esportes",
+   "pergunta": "Michael Jordan ficou famoso jogando por qual time da NBA?",
+   "alternativas": [
+    "Chicago Bulls",
+    "Los Angeles Lakers",
+    "Boston Celtics",
+    "Golden State Warriors"
+   ],
+   "correta": 0,
+   "resposta": "Chicago Bulls",
+   "aceitar": [
+    "bulls"
+   ],
+   "explicacao": "Jordan ganhou seis títulos da NBA com o Chicago Bulls nos anos 1990."
+  },
+  {
+   "id": "ESP-20",
+   "tema": "esportes",
+   "pergunta": "Qual jogador brasileiro de basquete, apelidado de \"Mão Santa\", é um dos maiores cestinhas da história?",
+   "alternativas": [
+    "Anderson Varejão",
+    "Nenê",
+    "Oscar Schmidt",
+    "Leandrinho"
+   ],
+   "correta": 2,
+   "resposta": "Oscar Schmidt",
+   "aceitar": [
+    "oscar"
+   ],
+   "explicacao": "Oscar marcou mais de 49 mil pontos na carreira e é ídolo da seleção brasileira."
+  },
+  {
+   "id": "ESP-21",
+   "tema": "esportes",
+   "pergunta": "Qual piloto brasileiro, tricampeão de Fórmula 1, ficou famoso pelo capacete amarelo e pelas vitórias na chuva?",
+   "alternativas": [
+    "Rubens Barrichello",
+    "Felipe Massa",
+    "Ayrton Senna",
+    "Emerson Fittipaldi"
+   ],
+   "correta": 2,
+   "resposta": "Ayrton Senna",
+   "aceitar": [
+    "senna"
+   ],
+   "explicacao": "Senna foi campeão em 1988, 1990 e 1991. Nelson Piquet é o outro brasileiro tricampeão."
+  },
+  {
+   "id": "ESP-22",
+   "tema": "esportes",
+   "pergunta": "Qual equipe de Fórmula 1 é conhecida pela cor vermelha e pelo cavalo empinado no símbolo?",
+   "alternativas": [
+    "Ferrari",
+    "McLaren",
+    "Red Bull",
+    "Mercedes"
+   ],
+   "correta": 0,
+   "resposta": "Ferrari",
+   "aceitar": [],
+   "explicacao": "A Ferrari é a equipe mais antiga e a que mais venceu na história da Fórmula 1."
+  },
+  {
+   "id": "ESP-23",
+   "tema": "esportes",
+   "pergunta": "Em uma corrida de automobilismo, o que significa a bandeira quadriculada?",
+   "alternativas": [
+    "Pista molhada",
+    "Acidente na pista",
+    "Entrada nos boxes",
+    "Fim da corrida"
+   ],
+   "correta": 3,
+   "resposta": "Fim da corrida",
+   "aceitar": [
+    "acabou a corrida",
+    "chegada"
+   ],
+   "explicacao": "O primeiro carro a passar pela bandeira quadriculada é o vencedor."
+  },
+  {
+   "id": "ESP-24",
+   "tema": "esportes",
+   "pergunta": "De quantos em quantos anos acontecem os Jogos Olímpicos de Verão?",
+   "alternativas": [
+    "2 anos",
+    "4 anos",
+    "3 anos",
+    "5 anos"
+   ],
+   "correta": 1,
+   "resposta": "A cada 4 anos",
+   "aceitar": [
+    "4",
+    "quatro"
+   ],
+   "explicacao": "A única vez em que houve atraso foi Tóquio 2020, adiado para 2021 por causa da pandemia."
+  },
+  {
+   "id": "ESP-25",
+   "tema": "esportes",
+   "pergunta": "Quantos anéis tem o símbolo dos Jogos Olímpicos?",
+   "alternativas": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "correta": 1,
+   "resposta": "5 anéis",
+   "aceitar": [
+    "5",
+    "cinco"
+   ],
+   "explicacao": "Os cinco anéis entrelaçados representam a união dos continentes."
+  },
+  {
+   "id": "ESP-26",
+   "tema": "esportes",
+   "pergunta": "Em qual cidade brasileira foram realizados os Jogos Olímpicos de 2016?",
+   "alternativas": [
+    "São Paulo",
+    "Brasília",
+    "Salvador",
+    "Rio de Janeiro"
+   ],
+   "correta": 3,
+   "resposta": "Rio de Janeiro",
+   "aceitar": [
+    "rio"
+   ],
+   "explicacao": "Foram os primeiros Jogos Olímpicos realizados na América do Sul."
+  },
+  {
+   "id": "ESP-27",
+   "tema": "esportes",
+   "pergunta": "Qual ginasta brasileira ganhou o ouro no solo nos Jogos Olímpicos de Paris 2024?",
+   "alternativas": [
+    "Rebeca Andrade",
+    "Daiane dos Santos",
+    "Flávia Saraiva",
+    "Jade Barbosa"
+   ],
+   "correta": 0,
+   "resposta": "Rebeca Andrade",
+   "aceitar": [
+    "rebeca"
+   ],
+   "explicacao": "Rebeca superou a americana Simone Biles e se tornou a maior medalhista olímpica do Brasil."
+  },
+  {
+   "id": "ESP-28",
+   "tema": "esportes",
+   "pergunta": "Qual skatista brasileira, apelidada de \"Fadinha\", ganhou medalha olímpica aos 13 anos?",
+   "alternativas": [
+    "Letícia Bufoni",
+    "Pâmela Rosa",
+    "Rayssa Leal",
+    "Dora Varella"
+   ],
+   "correta": 2,
+   "resposta": "Rayssa Leal",
+   "aceitar": [
+    "rayssa",
+    "fadinha"
+   ],
+   "explicacao": "Rayssa ganhou a prata em Tóquio e virou uma das atletas mais jovens a subir num pódio olímpico."
+  },
+  {
+   "id": "ESP-29",
+   "tema": "esportes",
+   "pergunta": "Qual atleta jamaicano é o recordista mundial dos 100 metros rasos?",
+   "alternativas": [
+    "Carl Lewis",
+    "Asafa Powell",
+    "Usain Bolt",
+    "Yohan Blake"
+   ],
+   "correta": 2,
+   "resposta": "Usain Bolt",
+   "aceitar": [
+    "bolt"
+   ],
+   "explicacao": "Bolt correu os 100 m em 9,58 segundos no Mundial de Berlim, em 2009."
+  },
+  {
+   "id": "ESP-30",
+   "tema": "esportes",
+   "pergunta": "Qual nadador americano é o atleta com mais medalhas olímpicas da história?",
+   "alternativas": [
+    "Michael Phelps",
+    "Mark Spitz",
+    "Ryan Lochte",
+    "Caeleb Dressel"
+   ],
+   "correta": 0,
+   "resposta": "Michael Phelps",
+   "aceitar": [
+    "phelps"
+   ],
+   "explicacao": "Phelps ganhou 28 medalhas olímpicas, 23 delas de ouro."
+  },
+  {
+   "id": "ESP-31",
+   "tema": "esportes",
+   "pergunta": "Em qual país surgiram os Jogos Olímpicos da Antiguidade?",
+   "alternativas": [
+    "Itália",
+    "Egito",
+    "França",
+    "Grécia"
+   ],
+   "correta": 3,
+   "resposta": "Grécia",
+   "aceitar": [],
+   "explicacao": "Os primeiros jogos aconteceram em Olímpia, na Grécia Antiga, por volta de 776 a.C."
+  },
+  {
+   "id": "ESP-32",
+   "tema": "esportes",
+   "pergunta": "Qual surfista brasileiro foi o primeiro campeão olímpico da história do surfe?",
+   "alternativas": [
+    "Gabriel Medina",
+    "Ítalo Ferreira",
+    "Filipe Toledo",
+    "Adriano de Souza"
+   ],
+   "correta": 1,
+   "resposta": "Ítalo Ferreira",
+   "aceitar": [
+    "ítalo"
+   ],
+   "explicacao": "O surfe estreou nas Olimpíadas em Tóquio, e Ítalo levou o ouro mesmo quebrando a prancha."
+  },
+  {
+   "id": "ESP-33",
+   "tema": "esportes",
+   "pergunta": "Qual é a organização de MMA mais famosa do mundo, conhecida pelo octógono?",
+   "alternativas": [
+    "WWE",
+    "UFC",
+    "Bellator",
+    "FIFA"
+   ],
+   "correta": 1,
+   "resposta": "UFC",
+   "aceitar": [
+    "ultimate fighting championship"
+   ],
+   "explicacao": "A WWE é luta-livre de entretenimento, com resultados combinados. O UFC é competição real."
+  },
+  {
+   "id": "ESP-34",
+   "tema": "esportes",
+   "pergunta": "Qual luta de origem brasileira mistura golpes, música e dança?",
+   "alternativas": [
+    "Jiu-jitsu",
+    "Judô",
+    "Muay thai",
+    "Capoeira"
+   ],
+   "correta": 3,
+   "resposta": "Capoeira",
+   "aceitar": [],
+   "explicacao": "A capoeira nasceu entre os africanos escravizados no Brasil e é Patrimônio Cultural da Humanidade."
+  },
+  {
+   "id": "ESP-35",
+   "tema": "esportes",
+   "pergunta": "Qual arte marcial de origem japonesa tem o ippon como golpe perfeito, que encerra a luta?",
+   "alternativas": [
+    "Judô",
+    "Caratê",
+    "Taekwondo",
+    "Boxe"
+   ],
+   "correta": 0,
+   "resposta": "Judô",
+   "aceitar": [
+    "judo"
+   ],
+   "explicacao": "No judô, o ippon é dado por uma queda perfeita, imobilização ou finalização."
+  },
+  {
+   "id": "ESP-36",
+   "tema": "esportes",
+   "pergunta": "O jiu-jitsu brasileiro foi desenvolvido principalmente por qual família?",
+   "alternativas": [
+    "Silva",
+    "Nogueira",
+    "Gracie",
+    "Machida"
+   ],
+   "correta": 2,
+   "resposta": "Família Gracie",
+   "aceitar": [
+    "gracie"
+   ],
+   "explicacao": "Os Gracie adaptaram o jiu-jitsu japonês, com foco em técnicas de chão."
+  },
+  {
+   "id": "ESP-37",
+   "tema": "esportes",
+   "pergunta": "Qual tenista brasileiro, conhecido como \"Guga\", chegou a ser número 1 do mundo?",
+   "alternativas": [
+    "Thomaz Bellucci",
+    "Fernando Meligeni",
+    "Gustavo Kuerten",
+    "João Fonseca"
+   ],
+   "correta": 2,
+   "resposta": "Gustavo Kuerten",
+   "aceitar": [
+    "guga",
+    "kuerten"
+   ],
+   "explicacao": "Guga venceu Roland Garros três vezes e terminou o ano 2000 como número 1."
+  },
+  {
+   "id": "ESP-38",
+   "tema": "esportes",
+   "pergunta": "Como se chama o conjunto dos quatro maiores torneios do tênis (Austrália, Roland Garros, Wimbledon e US Open)?",
+   "pergunta_aberta": "Qual é o nome do conjunto dos quatro maiores torneios de tênis do mundo?",
+   "alternativas": [
+    "Grand Slam",
+    "Masters",
+    "Copa Davis",
+    "ATP Finals"
+   ],
+   "correta": 0,
+   "resposta": "Grand Slam",
+   "aceitar": [],
+   "explicacao": "Vencer os quatro no mesmo ano é o feito mais raro do tênis."
+  },
+  {
+   "id": "ESP-39",
+   "tema": "esportes",
+   "pergunta": "Em qual tipo de piso é disputado o torneio de Wimbledon?",
+   "alternativas": [
+    "Saibro",
+    "Quadra dura",
+    "Carpete",
+    "Grama"
+   ],
+   "correta": 3,
+   "resposta": "Grama",
+   "aceitar": [],
+   "explicacao": "Roland Garros é no saibro (terra batida) e os torneios da Austrália e dos EUA são em quadra dura."
+  },
+  {
+   "id": "ESP-40",
+   "tema": "esportes",
+   "pergunta": "Como são chamadas as competições profissionais de videogame?",
+   "alternativas": [
+    "Gamefests",
+    "E-sports (esportes eletrônicos)",
+    "Speedruns",
+    "Lan houses"
+   ],
+   "correta": 1,
+   "resposta": "E-sports (esportes eletrônicos)",
+   "aceitar": [
+    "esports",
+    "esportes eletrônicos"
+   ],
+   "explicacao": "Os e-sports têm times profissionais, salários, patrocínio e campeonatos com estádios lotados."
+  },
+  {
+   "id": "ESP-41",
+   "tema": "esportes",
+   "pergunta": "Qual jogo da Riot Games tem no Brasil o campeonato CBLOL?",
+   "alternativas": [
+    "Valorant",
+    "League of Legends",
+    "Counter-Strike",
+    "Dota 2"
+   ],
+   "correta": 1,
+   "resposta": "League of Legends (LoL)",
+   "aceitar": [
+    "lol",
+    "league of legends"
+   ],
+   "explicacao": "CBLOL quer dizer Campeonato Brasileiro de League of Legends."
+  },
+  {
+   "id": "ESP-42",
+   "tema": "esportes",
+   "pergunta": "Quantos buracos tem um campo de golfe completo?",
+   "alternativas": [
+    "9",
+    "12",
+    "24",
+    "18"
+   ],
+   "correta": 3,
+   "resposta": "18 buracos",
+   "aceitar": [
+    "18"
+   ],
+   "explicacao": "Muitos campos menores têm 9 buracos, jogados duas vezes para completar 18."
+  },
+  {
+   "id": "ESP-43",
+   "tema": "esportes",
+   "pergunta": "No boliche, como se chama derrubar os 10 pinos na primeira jogada?",
+   "alternativas": [
+    "Strike",
+    "Spare",
+    "Bogey",
+    "Ace"
+   ],
+   "correta": 0,
+   "resposta": "Strike",
+   "aceitar": [],
+   "explicacao": "Spare é derrubar todos os pinos usando as duas jogadas."
+  },
+  {
+   "id": "ESP-44",
+   "tema": "esportes",
+   "pergunta": "Qual esporte tem o touchdown e uma final chamada Super Bowl?",
+   "alternativas": [
+    "Rúgbi",
+    "Beisebol",
+    "Futebol americano",
+    "Hóquei"
+   ],
+   "correta": 2,
+   "resposta": "Futebol americano",
+   "aceitar": [],
+   "explicacao": "O Super Bowl é um dos eventos mais vistos da TV americana, famoso também pelo show do intervalo."
+  },
+  {
+   "id": "ESP-45",
+   "tema": "esportes",
+   "pergunta": "Em qual esporte existe o home run?",
+   "alternativas": [
+    "Críquete",
+    "Golfe",
+    "Beisebol",
+    "Basquete"
+   ],
+   "correta": 2,
+   "resposta": "Beisebol",
+   "aceitar": [
+    "baseball"
+   ],
+   "explicacao": "No home run, o rebatedor manda a bola para fora do campo e dá a volta completa nas bases."
+  },
+  {
+   "id": "ESP-46",
+   "tema": "esportes",
+   "pergunta": "Quantos jogadores de cada time ficam em quadra no futsal?",
+   "alternativas": [
+    "5",
+    "6",
+    "7",
+    "4"
+   ],
+   "correta": 0,
+   "resposta": "5 jogadores (com o goleiro)",
+   "aceitar": [
+    "5",
+    "cinco"
+   ],
+   "explicacao": "São 4 jogadores de linha e 1 goleiro em cada time."
+  },
+  {
+   "id": "ESP-47",
+   "tema": "esportes",
+   "pergunta": "Qual é a distância oficial de uma maratona?",
+   "alternativas": [
+    "21,1 km",
+    "40 km",
+    "50 km",
+    "42,195 km"
+   ],
+   "correta": 3,
+   "resposta": "42,195 km",
+   "aceitar": [
+    "42 km",
+    "42 quilômetros"
+   ],
+   "explicacao": "A meia maratona tem a metade: 21,0975 km."
+  },
+  {
+   "id": "ESP-48",
+   "tema": "esportes",
+   "pergunta": "Qual jogador brasileiro foi eleito o melhor do mundo pela FIFA em 2007?",
+   "alternativas": [
+    "Ronaldinho Gaúcho",
+    "Kaká",
+    "Ronaldo",
+    "Neymar"
+   ],
+   "correta": 1,
+   "resposta": "Kaká",
+   "aceitar": [],
+   "explicacao": "Kaká jogava no Milan, da Itália, e no mesmo ano também ganhou a Bola de Ouro."
+  },
+  {
+   "id": "ESP-49",
+   "tema": "esportes",
+   "pergunta": "Qual esporte olímpico usa raquetes leves e uma peteca em vez de bola?",
+   "alternativas": [
+    "Squash",
+    "Badminton",
+    "Tênis de mesa",
+    "Padel"
+   ],
+   "correta": 1,
+   "resposta": "Badminton",
+   "aceitar": [],
+   "explicacao": "A peteca do badminton pode passar de 400 km/h em um smash."
+  },
+  {
+   "id": "ESP-50",
+   "tema": "esportes",
+   "pergunta": "Em qual clube Neymar começou a carreira profissional?",
+   "alternativas": [
+    "Flamengo",
+    "São Paulo",
+    "Palmeiras",
+    "Santos"
+   ],
+   "correta": 3,
+   "resposta": "Santos",
+   "aceitar": [],
+   "explicacao": "Neymar estreou no Santos em 2009 e foi campeão da Libertadores pelo clube em 2011."
+  },
+  {
+   "id": "ESP-51",
+   "tema": "esportes",
+   "pergunta": "No futebol, o que é um gol olímpico?",
+   "alternativas": [
+    "O gol marcado do meio de campo",
+    "O gol de bicicleta",
+    "O gol marcado direto da cobrança de escanteio",
+    "Um gol feito nos Jogos Olímpicos"
+   ],
+   "correta": 2,
+   "resposta": "Gol marcado direto de escanteio",
+   "aceitar": [
+    "direto do escanteio"
+   ],
+   "explicacao": "O nome surgiu em 1924, quando a Argentina marcou assim contra o Uruguai, que era campeão olímpico.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-52",
+   "tema": "esportes",
+   "pergunta": "Em qual destas situações NÃO existe impedimento no futebol?",
+   "alternativas": [
+    "Em um passe de um companheiro",
+    "Quando o jogador recebe direto de um arremesso lateral",
+    "Em uma cobrança de falta",
+    "Em um cruzamento da linha de fundo"
+   ],
+   "correta": 1,
+   "resposta": "Na bola recebida direto de arremesso lateral",
+   "aceitar": [
+    "lateral",
+    "arremesso lateral"
+   ],
+   "explicacao": "Também não há impedimento direto de tiro de meta e de escanteio.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-53",
+   "tema": "esportes",
+   "pergunta": "No vôlei, o que o líbero NÃO pode fazer?",
+   "alternativas": [
+    "Defender",
+    "Fazer o passe",
+    "Substituir jogadores do fundo de quadra",
+    "Sacar"
+   ],
+   "correta": 3,
+   "resposta": "Sacar",
+   "aceitar": [
+    "saque"
+   ],
+   "explicacao": "Pela regra internacional, o líbero também não pode bloquear nem atacar com a bola acima da altura da rede.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-54",
+   "tema": "esportes",
+   "pergunta": "No basquete, quantos segundos a equipe tem para arremessar a bola depois de ter a posse?",
+   "alternativas": [
+    "30 segundos",
+    "35 segundos",
+    "10 segundos",
+    "24 segundos"
+   ],
+   "correta": 3,
+   "resposta": "24 segundos",
+   "aceitar": [
+    "24"
+   ],
+   "explicacao": "Se o relógio de 24 segundos zerar sem arremesso que toque o aro, a posse vai para o adversário.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-55",
+   "tema": "esportes",
+   "pergunta": "Quantos sets uma equipe precisa vencer para ganhar uma partida de vôlei?",
+   "alternativas": [
+    "5",
+    "3",
+    "2",
+    "4"
+   ],
+   "correta": 1,
+   "resposta": "3 sets",
+   "aceitar": [
+    "3",
+    "três"
+   ],
+   "explicacao": "Pegadinha: o jogo é \"melhor de 5\", mas basta vencer 3 sets. Por isso pode terminar em 3 a 0.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-56",
+   "tema": "esportes",
+   "pergunta": "No tênis, qual é a sequência de pontos dentro de um game?",
+   "alternativas": [
+    "10, 20, 30 e game",
+    "15, 30, 45 e game",
+    "15, 30, 40 e game",
+    "1, 2, 3 e game"
+   ],
+   "correta": 2,
+   "resposta": "15, 30, 40 e game",
+   "aceitar": [
+    "15 30 40"
+   ],
+   "explicacao": "Pegadinha: seria lógico vir 45, mas o terceiro ponto é 40. Com 40 a 40, é \"iguais\" (deuce).",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-57",
+   "tema": "esportes",
+   "pergunta": "Quem foi o primeiro brasileiro campeão mundial de Fórmula 1?",
+   "alternativas": [
+    "Emerson Fittipaldi",
+    "Ayrton Senna",
+    "Nelson Piquet",
+    "Rubens Barrichello"
+   ],
+   "correta": 0,
+   "resposta": "Emerson Fittipaldi",
+   "aceitar": [
+    "fittipaldi",
+    "emerson"
+   ],
+   "explicacao": "Emerson foi campeão em 1972 e 1974, antes de Piquet e de Senna.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-58",
+   "tema": "esportes",
+   "pergunta": "No UFC, quantos rounds tem uma luta que vale cinturão?",
+   "alternativas": [
+    "5 rounds",
+    "3 rounds",
+    "12 rounds",
+    "10 rounds"
+   ],
+   "correta": 0,
+   "resposta": "5 rounds (de 5 minutos)",
+   "aceitar": [
+    "5",
+    "cinco"
+   ],
+   "explicacao": "Pegadinha: 12 rounds é o boxe. No UFC, lutas comuns têm 3 rounds e as de cinturão têm 5.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-59",
+   "tema": "esportes",
+   "pergunta": "Qual país criou as regras do futebol moderno, em 1863?",
+   "alternativas": [
+    "Brasil",
+    "Itália",
+    "Inglaterra",
+    "China"
+   ],
+   "correta": 2,
+   "resposta": "Inglaterra",
+   "aceitar": [],
+   "explicacao": "Jogos com bola nos pés já existiam na China antiga, mas as regras do futebol moderno nasceram na Inglaterra.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-60",
+   "tema": "esportes",
+   "pergunta": "No xadrez, qual peça pode pular por cima das outras?",
+   "alternativas": [
+    "A rainha",
+    "O cavalo",
+    "O bispo",
+    "A torre"
+   ],
+   "correta": 1,
+   "resposta": "O cavalo",
+   "aceitar": [
+    "cavalo"
+   ],
+   "explicacao": "Pegadinha: a rainha é a peça mais poderosa, mas só o cavalo salta sobre as outras, andando em \"L\".",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-61",
+   "tema": "esportes",
+   "pergunta": "Quantos jogadores de cada equipe ficam na água no polo aquático?",
+   "alternativas": [
+    "6",
+    "5",
+    "11",
+    "7"
+   ],
+   "correta": 3,
+   "resposta": "7 jogadores (6 + goleiro)",
+   "aceitar": [
+    "7",
+    "sete"
+   ],
+   "explicacao": "São seis jogadores de linha e um goleiro, que não podem tocar o fundo da piscina.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-62",
+   "tema": "esportes",
+   "pergunta": "Qual país sediou e venceu a primeira Copa do Mundo, em 1930?",
+   "alternativas": [
+    "Brasil",
+    "Itália",
+    "Argentina",
+    "Uruguai"
+   ],
+   "correta": 3,
+   "resposta": "Uruguai",
+   "aceitar": [],
+   "explicacao": "O Uruguai venceu a Argentina na final em Montevidéu. A Argentina foi a vice.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-63",
+   "tema": "esportes",
+   "pergunta": "Em qual país o Brasil conquistou o tricampeonato mundial, em 1970?",
+   "alternativas": [
+    "Brasil",
+    "México",
+    "Itália",
+    "Alemanha"
+   ],
+   "correta": 1,
+   "resposta": "México",
+   "aceitar": [],
+   "explicacao": "Com Pelé, Jairzinho, Tostão e Rivellino, o Brasil venceu a Itália por 4 a 1 na final.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-64",
+   "tema": "esportes",
+   "pergunta": "Uma partida de basquete da NBA tem quantos tempos (quartos) e de quantos minutos?",
+   "alternativas": [
+    "4 quartos de 10 minutos",
+    "2 tempos de 20 minutos",
+    "4 quartos de 12 minutos",
+    "4 quartos de 15 minutos"
+   ],
+   "correta": 2,
+   "resposta": "4 quartos de 12 minutos",
+   "aceitar": [
+    "4 de 12"
+   ],
+   "explicacao": "Pegadinha: nas regras internacionais (FIBA) são 4 quartos de 10 minutos. Na NBA, de 12.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ESP-65",
+   "tema": "esportes",
+   "pergunta": "Em qual edição dos Jogos Olímpicos o skate estreou?",
+   "alternativas": [
+    "Tóquio 2020",
+    "Rio 2016",
+    "Londres 2012",
+    "Paris 2024"
+   ],
+   "correta": 0,
+   "resposta": "Tóquio 2020",
+   "aceitar": [
+    "tóquio"
+   ],
+   "explicacao": "Tóquio 2020 estreou skate, surfe e escalada. Por causa da pandemia, aconteceu em 2021.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-01",
+   "tema": "entretenimento",
+   "pergunta": "Qual é o nome do prêmio mais famoso do cinema, entregue pela Academia de Hollywood?",
+   "alternativas": [
+    "Oscar",
+    "Emmy",
+    "Grammy",
+    "Globo de Ouro"
+   ],
+   "correta": 0,
+   "resposta": "Oscar",
+   "aceitar": [],
+   "explicacao": "O Emmy premia a televisão e o Grammy, a música."
+  },
+  {
+   "id": "ENT-02",
+   "tema": "entretenimento",
+   "pergunta": "Em \"Harry Potter\", qual é o nome da escola de magia?",
+   "alternativas": [
+    "Beauxbatons",
+    "Durmstrang",
+    "Hogwarts",
+    "Nárnia"
+   ],
+   "correta": 2,
+   "resposta": "Hogwarts",
+   "aceitar": [],
+   "explicacao": "Beauxbatons e Durmstrang também existem na saga, mas são escolas de outros países."
+  },
+  {
+   "id": "ENT-03",
+   "tema": "entretenimento",
+   "pergunta": "Qual ator interpretou o Homem de Ferro nos filmes da Marvel?",
+   "alternativas": [
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Robert Downey Jr.",
+    "Mark Ruffalo"
+   ],
+   "correta": 2,
+   "resposta": "Robert Downey Jr.",
+   "aceitar": [
+    "downey jr",
+    "robert downey"
+   ],
+   "explicacao": "Chris Evans fez o Capitão América, Hemsworth o Thor e Ruffalo o Hulk."
+  },
+  {
+   "id": "ENT-04",
+   "tema": "entretenimento",
+   "pergunta": "O filme \"Parasita\", primeiro em língua não inglesa a ganhar o Oscar de Melhor Filme, é de qual país?",
+   "alternativas": [
+    "Coreia do Sul",
+    "Japão",
+    "China",
+    "Tailândia"
+   ],
+   "correta": 0,
+   "resposta": "Coreia do Sul",
+   "aceitar": [
+    "coreia"
+   ],
+   "explicacao": "Parasita venceu em 2020 e abriu as portas de Hollywood para o cinema coreano."
+  },
+  {
+   "id": "ENT-05",
+   "tema": "entretenimento",
+   "pergunta": "Qual filme brasileiro mostra o crescimento do crime em uma comunidade do Rio, com o personagem Zé Pequeno?",
+   "alternativas": [
+    "Tropa de Elite",
+    "Central do Brasil",
+    "O Auto da Compadecida",
+    "Cidade de Deus"
+   ],
+   "correta": 3,
+   "resposta": "Cidade de Deus",
+   "aceitar": [],
+   "explicacao": "Lançado em 2002, recebeu quatro indicações ao Oscar."
+  },
+  {
+   "id": "ENT-06",
+   "tema": "entretenimento",
+   "pergunta": "Qual diretor fez os filmes \"Titanic\" e \"Avatar\"?",
+   "alternativas": [
+    "Steven Spielberg",
+    "James Cameron",
+    "Christopher Nolan",
+    "Quentin Tarantino"
+   ],
+   "correta": 1,
+   "resposta": "James Cameron",
+   "aceitar": [
+    "cameron"
+   ],
+   "explicacao": "Cameron dirigiu três das maiores bilheterias da história: Avatar, Titanic e Avatar 2."
+  },
+  {
+   "id": "ENT-07",
+   "tema": "entretenimento",
+   "pergunta": "Na saga \"Star Wars\", quem é o pai de Luke Skywalker?",
+   "alternativas": [
+    "Obi-Wan Kenobi",
+    "Darth Vader",
+    "Han Solo",
+    "Yoda"
+   ],
+   "correta": 1,
+   "resposta": "Darth Vader (Anakin Skywalker)",
+   "aceitar": [
+    "anakin",
+    "anakin skywalker",
+    "vader"
+   ],
+   "explicacao": "A revelação \"eu sou seu pai\" é um dos maiores spoilers da história do cinema."
+  },
+  {
+   "id": "ENT-08",
+   "tema": "entretenimento",
+   "pergunta": "Qual estúdio criou \"Toy Story\", o primeiro longa-metragem feito todo em computação gráfica?",
+   "alternativas": [
+    "DreamWorks",
+    "Studio Ghibli",
+    "Illumination",
+    "Pixar"
+   ],
+   "correta": 3,
+   "resposta": "Pixar",
+   "aceitar": [],
+   "explicacao": "Toy Story é de 1995. A DreamWorks fez Shrek e a Illumination fez Meu Malvado Favorito."
+  },
+  {
+   "id": "ENT-09",
+   "tema": "entretenimento",
+   "pergunta": "Qual filme deu ao Brasil seu primeiro Oscar de Melhor Filme Internacional, em 2025?",
+   "alternativas": [
+    "Ainda Estou Aqui",
+    "Cidade de Deus",
+    "Central do Brasil",
+    "O Auto da Compadecida"
+   ],
+   "correta": 0,
+   "resposta": "Ainda Estou Aqui",
+   "aceitar": [],
+   "explicacao": "Dirigido por Walter Salles, o filme também levou Fernanda Torres a ser indicada a Melhor Atriz."
+  },
+  {
+   "id": "ENT-10",
+   "tema": "entretenimento",
+   "pergunta": "Em qual série os amigos Ross, Rachel, Monica, Chandler, Joey e Phoebe se encontram no café Central Perk?",
+   "alternativas": [
+    "How I Met Your Mother",
+    "The Big Bang Theory",
+    "Friends",
+    "Seinfeld"
+   ],
+   "correta": 2,
+   "resposta": "Friends",
+   "aceitar": [],
+   "explicacao": "Friends ficou no ar de 1994 a 2004 e continua entre as séries mais vistas no streaming."
+  },
+  {
+   "id": "ENT-11",
+   "tema": "entretenimento",
+   "pergunta": "Qual série da Netflix se passa na cidade de Hawkins e tem o \"Mundo Invertido\"?",
+   "alternativas": [
+    "Wandinha",
+    "Dark",
+    "Stranger Things",
+    "The Witcher"
+   ],
+   "correta": 2,
+   "resposta": "Stranger Things",
+   "aceitar": [],
+   "explicacao": "A série se passa nos anos 1980 e trouxe de volta músicas e moda daquela época."
+  },
+  {
+   "id": "ENT-12",
+   "tema": "entretenimento",
+   "pergunta": "Em \"Round 6\" (Squid Game), qual é a brincadeira infantil da primeira prova?",
+   "alternativas": [
+    "Batatinha frita 1, 2, 3",
+    "Cabo de guerra",
+    "Bolinha de gude",
+    "Amarelinha"
+   ],
+   "correta": 0,
+   "resposta": "Batatinha frita 1, 2, 3",
+   "aceitar": [
+    "batatinha frita"
+   ],
+   "explicacao": "A boneca gigante que vira a cabeça virou um dos símbolos da série sul-coreana."
+  },
+  {
+   "id": "ENT-13",
+   "tema": "entretenimento",
+   "pergunta": "Qual desenho animado mostra uma família amarela que mora em Springfield?",
+   "alternativas": [
+    "Family Guy",
+    "Futurama",
+    "Bob Esponja",
+    "Os Simpsons"
+   ],
+   "correta": 3,
+   "resposta": "Os Simpsons",
+   "aceitar": [
+    "simpsons"
+   ],
+   "explicacao": "Os Simpsons estreou como série em 1989 e é a animação de horário nobre mais longa dos EUA."
+  },
+  {
+   "id": "ENT-14",
+   "tema": "entretenimento",
+   "pergunta": "Em \"Bob Esponja\", em qual lanchonete o Bob Esponja trabalha?",
+   "alternativas": [
+    "Balde de Lixo",
+    "Siri Cascudo",
+    "Fenda do Biquíni",
+    "Restaurante do Plankton"
+   ],
+   "correta": 1,
+   "resposta": "Siri Cascudo",
+   "aceitar": [],
+   "explicacao": "O Balde de Lixo é o restaurante rival, do Plankton, que vive tentando roubar a receita do hambúrguer de siri."
+  },
+  {
+   "id": "ENT-15",
+   "tema": "entretenimento",
+   "pergunta": "No anime \"Naruto\", qual é o grande sonho do protagonista?",
+   "alternativas": [
+    "Ser o Rei dos Piratas",
+    "Tornar-se Hokage, o líder da vila",
+    "Ser Mestre Pokémon",
+    "Ser o mais forte do universo"
+   ],
+   "correta": 1,
+   "resposta": "Tornar-se Hokage (líder da Vila da Folha)",
+   "aceitar": [
+    "ser hokage",
+    "hokage"
+   ],
+   "explicacao": "Ser o Rei dos Piratas é o sonho do Luffy, de One Piece."
+  },
+  {
+   "id": "ENT-16",
+   "tema": "entretenimento",
+   "pergunta": "Em \"One Piece\", qual é o sonho de Monkey D. Luffy?",
+   "alternativas": [
+    "Ser Hokage",
+    "Ser caçador de demônios",
+    "Ser um herói profissional",
+    "Ser o Rei dos Piratas"
+   ],
+   "correta": 3,
+   "resposta": "Ser o Rei dos Piratas",
+   "aceitar": [
+    "rei dos piratas"
+   ],
+   "explicacao": "Para isso ele precisa encontrar o tesouro One Piece, deixado pelo pirata Gol D. Roger."
+  },
+  {
+   "id": "ENT-17",
+   "tema": "entretenimento",
+   "pergunta": "De qual novela é a vilã Nazaré Tedesco, que virou um dos memes mais famosos da internet?",
+   "alternativas": [
+    "Senhora do Destino",
+    "Avenida Brasil",
+    "O Clone",
+    "Mulheres Apaixonadas"
+   ],
+   "correta": 0,
+   "resposta": "Senhora do Destino",
+   "aceitar": [],
+   "explicacao": "A cena da Nazaré fazendo contas, com números voando na tela, virou meme no mundo todo."
+  },
+  {
+   "id": "ENT-18",
+   "tema": "entretenimento",
+   "pergunta": "Em \"Avenida Brasil\", qual era o nome da vilã interpretada por Adriana Esteves?",
+   "alternativas": [
+    "Nazaré",
+    "Odete Roitman",
+    "Carminha",
+    "Flora"
+   ],
+   "correta": 2,
+   "resposta": "Carminha",
+   "aceitar": [],
+   "explicacao": "A novela de 2012 parou o país no último capítulo."
+  },
+  {
+   "id": "ENT-19",
+   "tema": "entretenimento",
+   "pergunta": "Qual reality show tem \"paredão\", \"anjo\" e \"líder\", e é transmitido ao vivo pela TV Globo?",
+   "alternativas": [
+    "A Fazenda",
+    "No Limite",
+    "Big Brother Brasil (BBB)",
+    "MasterChef"
+   ],
+   "correta": 2,
+   "resposta": "Big Brother Brasil (BBB)",
+   "aceitar": [
+    "bbb",
+    "big brother"
+   ],
+   "explicacao": "Em A Fazenda, a eliminação é chamada de \"roça\", não de paredão."
+  },
+  {
+   "id": "ENT-20",
+   "tema": "entretenimento",
+   "pergunta": "Qual cantora brasileira ficou famosa no mundo com a música \"Envolver\"?",
+   "alternativas": [
+    "Anitta",
+    "Ludmilla",
+    "Luísa Sonza",
+    "Iza"
+   ],
+   "correta": 0,
+   "resposta": "Anitta",
+   "aceitar": [],
+   "explicacao": "\"Envolver\" chegou ao topo do ranking global do Spotify em 2022, um feito inédito para uma brasileira solo."
+  },
+  {
+   "id": "ENT-21",
+   "tema": "entretenimento",
+   "pergunta": "Qual banda britânica tinha John Lennon e Paul McCartney?",
+   "alternativas": [
+    "The Rolling Stones",
+    "Queen",
+    "Pink Floyd",
+    "The Beatles"
+   ],
+   "correta": 3,
+   "resposta": "The Beatles",
+   "aceitar": [
+    "beatles"
+   ],
+   "explicacao": "Os Beatles, de Liverpool, são a banda que mais vendeu discos na história."
+  },
+  {
+   "id": "ENT-22",
+   "tema": "entretenimento",
+   "pergunta": "Qual grupo sul-coreano de K-pop, com sete integrantes, fez sucesso mundial com \"Dynamite\"?",
+   "alternativas": [
+    "BLACKPINK",
+    "BTS",
+    "EXO",
+    "Stray Kids"
+   ],
+   "correta": 1,
+   "resposta": "BTS",
+   "aceitar": [],
+   "explicacao": "O BTS levou o K-pop ao topo das paradas americanas. BLACKPINK é um grupo feminino."
+  },
+  {
+   "id": "ENT-23",
+   "tema": "entretenimento",
+   "pergunta": "Qual estilo musical nasceu na Jamaica e tem Bob Marley como seu maior nome?",
+   "alternativas": [
+    "Rap",
+    "Reggae",
+    "Blues",
+    "Samba"
+   ],
+   "correta": 1,
+   "resposta": "Reggae",
+   "aceitar": [],
+   "explicacao": "O reggae chegou forte ao Brasil, principalmente no Maranhão, apelidado de \"Jamaica brasileira\"."
+  },
+  {
+   "id": "ENT-24",
+   "tema": "entretenimento",
+   "pergunta": "Qual cantor é conhecido como o \"Rei do Pop\"?",
+   "alternativas": [
+    "Elvis Presley",
+    "Justin Bieber",
+    "Bruno Mars",
+    "Michael Jackson"
+   ],
+   "correta": 3,
+   "resposta": "Michael Jackson",
+   "aceitar": [],
+   "explicacao": "Elvis é chamado de \"Rei do Rock\". O álbum Thriller, de Michael, é o mais vendido da história."
+  },
+  {
+   "id": "ENT-25",
+   "tema": "entretenimento",
+   "pergunta": "Qual cantora lançou os álbuns \"1989\" e \"Midnights\" e fez a turnê \"The Eras Tour\"?",
+   "alternativas": [
+    "Taylor Swift",
+    "Billie Eilish",
+    "Ariana Grande",
+    "Olivia Rodrigo"
+   ],
+   "correta": 0,
+   "resposta": "Taylor Swift",
+   "aceitar": [
+    "taylor"
+   ],
+   "explicacao": "A Eras Tour se tornou a turnê de maior faturamento da história."
+  },
+  {
+   "id": "ENT-26",
+   "tema": "entretenimento",
+   "pergunta": "Qual é o nome do irmão que faz dupla com Chitãozinho?",
+   "alternativas": [
+    "Leonardo",
+    "Luciano",
+    "Xororó",
+    "Zezé"
+   ],
+   "correta": 2,
+   "resposta": "Xororó",
+   "aceitar": [],
+   "explicacao": "Chitãozinho & Xororó estão entre as duplas sertanejas mais antigas e famosas do Brasil."
+  },
+  {
+   "id": "ENT-27",
+   "tema": "entretenimento",
+   "pergunta": "A cantora Marília Mendonça ficou conhecida como a \"Rainha da…\"",
+   "pergunta_aberta": "Marília Mendonça era chamada de \"Rainha\" de qual estilo musical?",
+   "alternativas": [
+    "Pisadinha",
+    "Axé",
+    "Sofrência",
+    "Bossa Nova"
+   ],
+   "correta": 2,
+   "resposta": "Sofrência",
+   "aceitar": [],
+   "explicacao": "A sofrência é o sertanejo com letras sobre amor e desilusão, e Marília foi a maior voz do estilo."
+  },
+  {
+   "id": "ENT-28",
+   "tema": "entretenimento",
+   "pergunta": "Qual rapper brasileiro lançou o álbum \"AmarElo\"?",
+   "alternativas": [
+    "Emicida",
+    "Criolo",
+    "Djonga",
+    "Mano Brown"
+   ],
+   "correta": 0,
+   "resposta": "Emicida",
+   "aceitar": [],
+   "explicacao": "AmarElo virou também documentário na Netflix, gravado no Theatro Municipal de São Paulo."
+  },
+  {
+   "id": "ENT-29",
+   "tema": "entretenimento",
+   "pergunta": "Qual banda brasileira de rock tinha Renato Russo como vocalista?",
+   "alternativas": [
+    "Titãs",
+    "Paralamas do Sucesso",
+    "Capital Inicial",
+    "Legião Urbana"
+   ],
+   "correta": 3,
+   "resposta": "Legião Urbana",
+   "aceitar": [],
+   "explicacao": "A Legião Urbana surgiu em Brasília nos anos 1980 e é uma das bandas mais ouvidas do rock nacional."
+  },
+  {
+   "id": "ENT-30",
+   "tema": "entretenimento",
+   "pergunta": "Qual é o nome do encanador mais famoso dos videogames, mascote da Nintendo?",
+   "alternativas": [
+    "Luigi",
+    "Mario",
+    "Wario",
+    "Toad"
+   ],
+   "correta": 1,
+   "resposta": "Mario",
+   "aceitar": [
+    "super mario"
+   ],
+   "explicacao": "Luigi é o irmão mais alto, de roupa verde."
+  },
+  {
+   "id": "ENT-31",
+   "tema": "entretenimento",
+   "pergunta": "Em \"Minecraft\", qual criatura verde chega de fininho e explode perto do jogador?",
+   "alternativas": [
+    "Enderman",
+    "Creeper",
+    "Zumbi",
+    "Esqueleto"
+   ],
+   "correta": 1,
+   "resposta": "Creeper",
+   "aceitar": [],
+   "explicacao": "O Creeper virou o símbolo do jogo. O Enderman é a criatura alta e preta que teleporta."
+  },
+  {
+   "id": "ENT-32",
+   "tema": "entretenimento",
+   "pergunta": "Qual empresa fabrica o console PlayStation?",
+   "alternativas": [
+    "Microsoft",
+    "Nintendo",
+    "Sega",
+    "Sony"
+   ],
+   "correta": 3,
+   "resposta": "Sony",
+   "aceitar": [],
+   "explicacao": "A Microsoft fabrica o Xbox e a Nintendo, o Switch."
+  },
+  {
+   "id": "ENT-33",
+   "tema": "entretenimento",
+   "pergunta": "Em qual jogo os jogadores saltam de um ônibus voador sobre uma ilha e podem construir estruturas?",
+   "alternativas": [
+    "Fortnite",
+    "Free Fire",
+    "PUBG",
+    "Minecraft"
+   ],
+   "correta": 0,
+   "resposta": "Fortnite",
+   "aceitar": [],
+   "explicacao": "A construção rápida durante o tiroteio é o que diferencia o Fortnite dos outros battle royale."
+  },
+  {
+   "id": "ENT-34",
+   "tema": "entretenimento",
+   "pergunta": "Qual jogo battle royale de celular, da Garena, é um dos mais jogados no Brasil?",
+   "alternativas": [
+    "PUBG Mobile",
+    "Fortnite",
+    "Free Fire",
+    "Call of Duty Mobile"
+   ],
+   "correta": 2,
+   "resposta": "Free Fire",
+   "aceitar": [
+    "ff"
+   ],
+   "explicacao": "O Free Fire roda bem em celulares simples, por isso se espalhou tanto no Brasil."
+  },
+  {
+   "id": "ENT-35",
+   "tema": "entretenimento",
+   "pergunta": "Em \"The Legend of Zelda\", qual é o nome do herói que o jogador controla?",
+   "alternativas": [
+    "Zelda",
+    "Ganon",
+    "Link",
+    "Navi"
+   ],
+   "correta": 2,
+   "resposta": "Link",
+   "aceitar": [],
+   "explicacao": "Pegadinha clássica: Zelda é a princesa. O herói de roupa verde se chama Link."
+  },
+  {
+   "id": "ENT-36",
+   "tema": "entretenimento",
+   "pergunta": "Qual é o Pokémon número 1 da Pokédex?",
+   "alternativas": [
+    "Bulbasaur",
+    "Pikachu",
+    "Charmander",
+    "Mew"
+   ],
+   "correta": 0,
+   "resposta": "Bulbasaur",
+   "aceitar": [],
+   "explicacao": "Pikachu é o número 25. Bulbasaur abre a Pokédex nacional."
+  },
+  {
+   "id": "ENT-37",
+   "tema": "entretenimento",
+   "pergunta": "Qual jogo clássico, criado na antiga União Soviética, usa peças que caem e precisam completar linhas?",
+   "alternativas": [
+    "Pac-Man",
+    "Space Invaders",
+    "Snake",
+    "Tetris"
+   ],
+   "correta": 3,
+   "resposta": "Tetris",
+   "aceitar": [],
+   "explicacao": "O Tetris foi criado em 1984 por Alexey Pajitnov e é um dos jogos mais vendidos de todos os tempos."
+  },
+  {
+   "id": "ENT-38",
+   "tema": "entretenimento",
+   "pergunta": "Qual personagem da Sega é um ouriço azul super veloz?",
+   "alternativas": [
+    "Knuckles",
+    "Sonic",
+    "Shadow",
+    "Tails"
+   ],
+   "correta": 1,
+   "resposta": "Sonic",
+   "aceitar": [],
+   "explicacao": "Sonic foi criado para competir com o Mario. Tails é a raposa de duas caudas, amiga dele."
+  },
+  {
+   "id": "ENT-39",
+   "tema": "entretenimento",
+   "pergunta": "Qual rede social de vídeos curtos pertence à empresa chinesa ByteDance?",
+   "alternativas": [
+    "Instagram",
+    "TikTok",
+    "Kwai",
+    "YouTube"
+   ],
+   "correta": 1,
+   "resposta": "TikTok",
+   "aceitar": [],
+   "explicacao": "O Instagram é da Meta, o YouTube é do Google e o Kwai é de outra empresa chinesa."
+  },
+  {
+   "id": "ENT-40",
+   "tema": "entretenimento",
+   "pergunta": "Qual plataforma de vídeos foi comprada pelo Google em 2006?",
+   "alternativas": [
+    "Netflix",
+    "Twitch",
+    "Vimeo",
+    "YouTube"
+   ],
+   "correta": 3,
+   "resposta": "YouTube",
+   "aceitar": [],
+   "explicacao": "O YouTube foi criado em 2005, e o primeiro vídeo foi gravado num zoológico."
+  },
+  {
+   "id": "ENT-41",
+   "tema": "entretenimento",
+   "pergunta": "Na internet, o que quer dizer chamar alguém de \"GOAT\"?",
+   "alternativas": [
+    "O maior de todos os tempos",
+    "Uma pessoa teimosa",
+    "Um jogador iniciante",
+    "Alguém que só copia"
+   ],
+   "correta": 0,
+   "resposta": "O maior de todos os tempos (Greatest Of All Time)",
+   "aceitar": [
+    "greatest of all time",
+    "o melhor de todos"
+   ],
+   "explicacao": "GOAT quer dizer \"bode\" em inglês, por isso o emoji 🐐 aparece nos comentários."
+  },
+  {
+   "id": "ENT-42",
+   "tema": "entretenimento",
+   "pergunta": "Na internet, o que significa \"dar print\"?",
+   "alternativas": [
+    "Imprimir no papel",
+    "Apagar a mensagem",
+    "Capturar a imagem da tela",
+    "Bloquear alguém"
+   ],
+   "correta": 2,
+   "resposta": "Capturar a imagem da tela (screenshot)",
+   "aceitar": [
+    "captura de tela",
+    "screenshot",
+    "tirar foto da tela"
+   ],
+   "explicacao": "Print vem de printscreen, a tecla que captura a tela do computador."
+  },
+  {
+   "id": "ENT-43",
+   "tema": "entretenimento",
+   "pergunta": "Como se chama o golpe com mensagem ou site falso que tenta roubar senhas e dados?",
+   "alternativas": [
+    "Spam",
+    "Bug",
+    "Phishing",
+    "Backup"
+   ],
+   "correta": 2,
+   "resposta": "Phishing",
+   "aceitar": [
+    "golpe do link falso"
+   ],
+   "explicacao": "Phishing vem de \"pescar\" em inglês: o golpista joga a isca e espera a vítima morder."
+  },
+  {
+   "id": "ENT-44",
+   "tema": "entretenimento",
+   "pergunta": "O que é um \"spoiler\"?",
+   "alternativas": [
+    "Contar detalhes importantes de um filme ou série antes de a pessoa assistir",
+    "Um efeito especial",
+    "O trailer oficial",
+    "Um filme muito ruim"
+   ],
+   "correta": 0,
+   "resposta": "Revelar detalhes de um filme ou série antes de a pessoa assistir",
+   "aceitar": [
+    "contar o final",
+    "estragar a surpresa"
+   ],
+   "explicacao": "Spoil quer dizer \"estragar\" em inglês: o spoiler estraga a surpresa."
+  },
+  {
+   "id": "ENT-45",
+   "tema": "entretenimento",
+   "pergunta": "Qual é o nome do protagonista de \"Dragon Ball\", um saiyajin?",
+   "alternativas": [
+    "Vegeta",
+    "Gohan",
+    "Piccolo",
+    "Goku"
+   ],
+   "correta": 3,
+   "resposta": "Goku",
+   "aceitar": [
+    "son goku",
+    "kakaroto"
+   ],
+   "explicacao": "O nome saiyajin de Goku é Kakaroto. Vegeta é o príncipe dos saiyajins e eterno rival dele."
+  },
+  {
+   "id": "ENT-46",
+   "tema": "entretenimento",
+   "pergunta": "Qual é a identidade secreta do Homem-Aranha?",
+   "alternativas": [
+    "Bruce Wayne",
+    "Peter Parker",
+    "Clark Kent",
+    "Tony Stark"
+   ],
+   "correta": 1,
+   "resposta": "Peter Parker",
+   "aceitar": [
+    "peter",
+    "miles morales"
+   ],
+   "explicacao": "Bruce Wayne é o Batman, Clark Kent é o Superman e Tony Stark é o Homem de Ferro."
+  },
+  {
+   "id": "ENT-47",
+   "tema": "entretenimento",
+   "pergunta": "Qual cidade o Batman protege?",
+   "alternativas": [
+    "Metrópolis",
+    "Gotham City",
+    "Nova York",
+    "Star City"
+   ],
+   "correta": 1,
+   "resposta": "Gotham City",
+   "aceitar": [
+    "gotham"
+   ],
+   "explicacao": "Metrópolis é a cidade do Superman. Os dois são heróis da DC."
+  },
+  {
+   "id": "ENT-48",
+   "tema": "entretenimento",
+   "pergunta": "Qual é o planeta natal do Superman?",
+   "alternativas": [
+    "Asgard",
+    "Titã",
+    "Vulcano",
+    "Krypton"
+   ],
+   "correta": 3,
+   "resposta": "Krypton",
+   "aceitar": [
+    "kripton"
+   ],
+   "explicacao": "A kryptonita, pedra do planeta natal dele, é a única coisa que enfraquece o Superman."
+  },
+  {
+   "id": "ENT-49",
+   "tema": "entretenimento",
+   "pergunta": "Quantas Joias do Infinito Thanos precisava reunir na Manopla?",
+   "alternativas": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "correta": 0,
+   "resposta": "6 joias",
+   "aceitar": [
+    "6",
+    "seis"
+   ],
+   "explicacao": "Espaço, Mente, Realidade, Poder, Tempo e Alma. Com as seis, ele estalou os dedos."
+  },
+  {
+   "id": "ENT-50",
+   "tema": "entretenimento",
+   "pergunta": "Mangá é o nome das histórias em quadrinhos de qual país?",
+   "alternativas": [
+    "Coreia do Sul",
+    "China",
+    "Japão",
+    "Estados Unidos"
+   ],
+   "correta": 2,
+   "resposta": "Japão",
+   "aceitar": [],
+   "explicacao": "Os quadrinhos coreanos se chamam manhwa e os chineses, manhua."
+  },
+  {
+   "id": "ENT-51",
+   "tema": "entretenimento",
+   "pergunta": "No livro de Mary Shelley, quem é Frankenstein?",
+   "alternativas": [
+    "O cientista que cria a criatura",
+    "O monstro",
+    "O mordomo do castelo",
+    "O vilão que persegue o monstro"
+   ],
+   "correta": 0,
+   "resposta": "O cientista (Victor Frankenstein) que cria a criatura",
+   "aceitar": [
+    "o cientista",
+    "victor frankenstein",
+    "o criador"
+   ],
+   "explicacao": "Pegadinha famosa: o monstro não tem nome no livro. Frankenstein é o sobrenome do cientista Victor.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-52",
+   "tema": "entretenimento",
+   "pergunta": "Em \"Toy Story\", qual é o nome do dinossauro?",
+   "alternativas": [
+    "Slinky",
+    "Bala no Alvo",
+    "Rex",
+    "Porquinho"
+   ],
+   "correta": 2,
+   "resposta": "Rex",
+   "aceitar": [],
+   "explicacao": "Slinky é o cachorro de mola, Bala no Alvo é o cavalo da Jessie e Porquinho é o cofrinho.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-53",
+   "tema": "entretenimento",
+   "pergunta": "Em \"Shrek 2\", como se chama o reino dos pais da Fiona?",
+   "alternativas": [
+    "Duloc",
+    "Tão Tão Distante",
+    "Nárnia",
+    "Arendelle"
+   ],
+   "correta": 1,
+   "resposta": "Tão Tão Distante",
+   "aceitar": [
+    "tão tão distante"
+   ],
+   "explicacao": "Pegadinha: Duloc é o reino do Lorde Farquaad, do primeiro filme. Arendelle é de Frozen.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-54",
+   "tema": "entretenimento",
+   "pergunta": "Quantos filmes tem a saga principal de \"Harry Potter\"?",
+   "alternativas": [
+    "7",
+    "9",
+    "6",
+    "8"
+   ],
+   "correta": 3,
+   "resposta": "8 filmes",
+   "aceitar": [
+    "8",
+    "oito"
+   ],
+   "explicacao": "Pegadinha: são 7 livros, mas o último virou dois filmes, \"Relíquias da Morte\" partes 1 e 2.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-55",
+   "tema": "entretenimento",
+   "pergunta": "Em \"O Rei Leão\", quem é o tio de Simba?",
+   "alternativas": [
+    "Mufasa",
+    "Rafiki",
+    "Zazu",
+    "Scar"
+   ],
+   "correta": 3,
+   "resposta": "Scar",
+   "aceitar": [],
+   "explicacao": "Mufasa é o pai, Rafiki é o macaco sábio e Zazu é o pássaro conselheiro.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-56",
+   "tema": "entretenimento",
+   "pergunta": "Qual Pokémon evolui para Pikachu?",
+   "alternativas": [
+    "Raichu",
+    "Pichu",
+    "Pachirisu",
+    "Plusle"
+   ],
+   "correta": 1,
+   "resposta": "Pichu",
+   "aceitar": [],
+   "explicacao": "Pegadinha: o Raichu é a evolução DEPOIS do Pikachu. O Pichu é o estágio antes.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-57",
+   "tema": "entretenimento",
+   "pergunta": "Em \"Os Simpsons\", qual é o nome do bar onde Homer costuma ir?",
+   "alternativas": [
+    "Krusty Burger",
+    "Kwik-E-Mart",
+    "Bar do Moe",
+    "Central Perk"
+   ],
+   "correta": 2,
+   "resposta": "Bar do Moe",
+   "aceitar": [
+    "moe's",
+    "moe"
+   ],
+   "explicacao": "Krusty Burger é a lanchonete, Kwik-E-Mart é a loja de conveniência do Apu e Central Perk é o café de Friends.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-58",
+   "tema": "entretenimento",
+   "pergunta": "No visual mais conhecido do Mario (o dos jogos e do filme atuais), de que cor é o macacão (jardineira)?",
+   "alternativas": [
+    "Azul",
+    "Vermelho",
+    "Verde",
+    "Amarelo"
+   ],
+   "correta": 0,
+   "resposta": "Azul",
+   "aceitar": [],
+   "explicacao": "Pegadinha: o boné e a camisa do Mario são vermelhos, mas o macacão é azul. No primeiro jogo, de 1985, as cores eram outras.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-59",
+   "tema": "entretenimento",
+   "pergunta": "No Minecraft, qual material faz as ferramentas mais fortes do jogo?",
+   "alternativas": [
+    "Netherita",
+    "Diamante",
+    "Ferro",
+    "Ouro"
+   ],
+   "correta": 0,
+   "resposta": "Netherita",
+   "aceitar": [
+    "netherite"
+   ],
+   "explicacao": "Pegadinha: por muito tempo o diamante foi o melhor, mas a netherita é ainda mais forte. O ouro é rápido, mas quebra fácil.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-60",
+   "tema": "entretenimento",
+   "pergunta": "Qual destes heróis NÃO é da Marvel?",
+   "alternativas": [
+    "Pantera Negra",
+    "Doutor Estranho",
+    "Mulher-Maravilha",
+    "Viúva Negra"
+   ],
+   "correta": 2,
+   "resposta": "Mulher-Maravilha",
+   "aceitar": [
+    "wonder woman"
+   ],
+   "explicacao": "A Mulher-Maravilha é da DC, junto com Batman e Superman.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-61",
+   "tema": "entretenimento",
+   "pergunta": "Nos filmes da Marvel, quem é o irmão adotivo de Thor?",
+   "alternativas": [
+    "Odin",
+    "Loki",
+    "Heimdall",
+    "Hela"
+   ],
+   "correta": 1,
+   "resposta": "Loki",
+   "aceitar": [],
+   "explicacao": "Odin é o pai de Thor. Hela é a irmã mais velha, que aparece em \"Thor: Ragnarok\".",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-62",
+   "tema": "entretenimento",
+   "pergunta": "De que material são as garras do Wolverine?",
+   "alternativas": [
+    "Vibranium",
+    "Kryptonita",
+    "Uru",
+    "Adamantium"
+   ],
+   "correta": 3,
+   "resposta": "Adamantium",
+   "aceitar": [
+    "adamantio"
+   ],
+   "explicacao": "Pegadinha: o vibranium é o metal do escudo do Capitão América e de Wakanda. O uru é o metal do martelo do Thor.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-63",
+   "tema": "entretenimento",
+   "pergunta": "Qual banda gravou \"Bohemian Rhapsody\"?",
+   "alternativas": [
+    "The Beatles",
+    "Led Zeppelin",
+    "Nirvana",
+    "Queen"
+   ],
+   "correta": 3,
+   "resposta": "Queen",
+   "aceitar": [],
+   "explicacao": "A música de 1975, com o vocalista Freddie Mercury, deu nome ao filme de 2018 sobre a banda.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-64",
+   "tema": "entretenimento",
+   "pergunta": "Em \"Stranger Things\", qual é o principal poder da Eleven (Onze)?",
+   "alternativas": [
+    "Ficar invisível",
+    "Telecinese, mover coisas com a mente",
+    "Super velocidade",
+    "Voar"
+   ],
+   "correta": 1,
+   "resposta": "Telecinese (mover objetos com a mente)",
+   "aceitar": [
+    "telecinese",
+    "mover coisas com a mente",
+    "poderes mentais"
+   ],
+   "explicacao": "Quando usa os poderes, o nariz dela sangra, uma marca da série.",
+   "dificuldade": "dificil"
+  },
+  {
+   "id": "ENT-65",
+   "tema": "entretenimento",
+   "pergunta": "O que significa o \"www\" nos endereços de sites?",
+   "alternativas": [
+    "Web World Wide",
+    "Wide World Web",
+    "World Wide Web",
+    "World Web Window"
+   ],
+   "correta": 2,
+   "resposta": "World Wide Web",
+   "aceitar": [],
+   "explicacao": "Quer dizer \"rede de alcance mundial\". Ela foi criada por Tim Berners-Lee em 1989.",
+   "dificuldade": "dificil"
+  }
+ ]
+}
