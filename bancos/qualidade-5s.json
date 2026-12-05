@@ -1,0 +1,557 @@
+{
+ "meta": {
+  "titulo": "Qualidade e 5S",
+  "versao": "1.0",
+  "autor": "NginxL"
+ },
+ "temas": [
+  {
+   "id": "qualidade-5s",
+   "nome": "Qualidade e 5S",
+   "cor": "#20C08A",
+   "icone": "✅"
+  }
+ ],
+ "perguntas": [
+  {
+   "id": "Q5S-01",
+   "tema": "qualidade-5s",
+   "pergunta": "O que representa o programa 5S em um ambiente de trabalho?",
+   "alternativas": [
+    "Um método de vendas voltado a cinco clientes",
+    "Um sistema de cinco metas financeiras",
+    "Um conjunto de cinco sensos para organizar, limpar, padronizar e manter a disciplina",
+    "Uma norma ambiental com cinco limites de emissão"
+   ],
+   "correta": 2,
+   "resposta": "Um conjunto de cinco sensos para organizar, limpar, padronizar e manter a disciplina",
+   "aceitar": [
+    "cinco sensos",
+    "organização e disciplina"
+   ],
+   "explicacao": "O 5S organiza o ambiente e cria condições para segurança, qualidade e produtividade."
+  },
+  {
+   "id": "Q5S-02",
+   "tema": "qualidade-5s",
+   "pergunta": "No 5S, qual é o objetivo do senso de utilização, também chamado de Seiri?",
+   "alternativas": [
+    "Separar o que é necessário do que deve ser removido",
+    "Pintar todas as máquinas da mesma cor",
+    "Criar cinco indicadores de produção",
+    "Aumentar o estoque de itens pouco usados"
+   ],
+   "correta": 0,
+   "resposta": "Separar o que é necessário do que deve ser removido",
+   "aceitar": [
+    "separar o necessário do desnecessário",
+    "seiri"
+   ],
+   "explicacao": "O Seiri remove ou realoca materiais desnecessários para liberar espaço e reduzir confusão."
+  },
+  {
+   "id": "Q5S-03",
+   "tema": "qualidade-5s",
+   "pergunta": "O senso de organização, ou Seiton, propõe principalmente:",
+   "alternativas": [
+    "Descartar todos os documentos antigos",
+    "Definir lugares e identificações para que cada item seja encontrado e devolvido facilmente",
+    "Executar a limpeza apenas uma vez por ano",
+    "Substituir os procedimentos operacionais"
+   ],
+   "correta": 1,
+   "resposta": "Definir lugares e identificações para que cada item seja encontrado e devolvido facilmente",
+   "aceitar": [
+    "um lugar para cada coisa",
+    "seiton"
+   ],
+   "explicacao": "O Seiton reduz o tempo gasto procurando ferramentas, documentos e materiais."
+  },
+  {
+   "id": "Q5S-04",
+   "tema": "qualidade-5s",
+   "pergunta": "Qual atividade pertence ao senso de limpeza, ou Seiso?",
+   "alternativas": [
+    "Classificar pedidos por prioridade",
+    "Padronizar os salários",
+    "Realizar auditorias financeiras",
+    "Limpar equipamentos e usar essa prática para identificar vazamentos, sujeira e desgaste"
+   ],
+   "correta": 3,
+   "resposta": "Limpar equipamentos e usar essa prática para identificar vazamentos, sujeira e desgaste",
+   "aceitar": [
+    "limpar e inspecionar",
+    "seiso"
+   ],
+   "explicacao": "A limpeza também é inspeção: sinais de anormalidade podem ser encontrados durante a rotina."
+  },
+  {
+   "id": "Q5S-05",
+   "tema": "qualidade-5s",
+   "pergunta": "O senso de padronização, ou Seiketsu, busca:",
+   "alternativas": [
+    "Manter apenas o primeiro S e abandonar os demais",
+    "Aplicar cinco regras diferentes a cada turno",
+    "Transformar as boas práticas em procedimentos visuais e repetíveis",
+    "Eliminar todos os registros do setor"
+   ],
+   "correta": 2,
+   "resposta": "Transformar as boas práticas em procedimentos visuais e repetíveis",
+   "aceitar": [
+    "padronizar as boas práticas",
+    "seiketsu"
+   ],
+   "explicacao": "Padronizar faz com que organização e limpeza não dependam apenas do esforço de uma pessoa."
+  },
+  {
+   "id": "Q5S-06",
+   "tema": "qualidade-5s",
+   "pergunta": "O senso de disciplina, ou Shitsuke, significa:",
+   "alternativas": [
+    "Punir qualquer atraso sem análise",
+    "Manter os padrões e melhorar continuamente os hábitos da equipe",
+    "Trabalhar sem seguir procedimentos",
+    "Realizar o 5S somente durante auditorias"
+   ],
+   "correta": 1,
+   "resposta": "Manter os padrões e melhorar continuamente os hábitos da equipe",
+   "aceitar": [
+    "cumprir os padrões",
+    "shitsuke"
+   ],
+   "explicacao": "A disciplina sustenta os outros sensos por meio de hábitos, treinamento e acompanhamento."
+  },
+  {
+   "id": "Q5S-07",
+   "tema": "qualidade-5s",
+   "pergunta": "Para que serve uma campanha de etiqueta vermelha no 5S?",
+   "alternativas": [
+    "Identificar itens desnecessários ou duvidosos e encaminhá-los para análise de destino",
+    "Marcar produtos aprovados para venda",
+    "Indicar máquinas recém-pintadas",
+    "Registrar pedidos urgentes de clientes"
+   ],
+   "correta": 0,
+   "resposta": "Identificar itens desnecessários ou duvidosos e encaminhá-los para análise de destino",
+   "aceitar": [
+    "etiquetar itens desnecessários",
+    "red tag"
+   ],
+   "explicacao": "A etiqueta vermelha torna visível o que precisa ser avaliado antes de descartar, transferir ou recuperar."
+  },
+  {
+   "id": "Q5S-08",
+   "tema": "qualidade-5s",
+   "pergunta": "Qual é a relação mais direta entre o 5S e a qualidade?",
+   "alternativas": [
+    "O 5S substitui todos os testes do produto",
+    "O 5S garante lucro imediato",
+    "O 5S elimina a necessidade de treinamento",
+    "Ambientes organizados reduzem misturas, perdas, contaminação e erros de operação"
+   ],
+   "correta": 3,
+   "resposta": "Ambientes organizados reduzem misturas, perdas, contaminação e erros de operação",
+   "aceitar": [
+    "reduz erros e desperdícios",
+    "organização ajuda a qualidade"
+   ],
+   "explicacao": "O 5S não substitui controles específicos de qualidade, mas reduz condições que favorecem falhas."
+  },
+  {
+   "id": "Q5S-09",
+   "tema": "qualidade-5s",
+   "pergunta": "No ciclo PDCA, a letra P corresponde a qual etapa?",
+   "alternativas": [
+    "Produzir imediatamente sem plano",
+    "Planejar objetivos, metas e ações",
+    "Publicar os resultados",
+    "Punir desvios"
+   ],
+   "correta": 1,
+   "resposta": "Planejar objetivos, metas e ações",
+   "aceitar": [
+    "planejar",
+    "plan"
+   ],
+   "explicacao": "O planejamento define o problema, as metas, as causas possíveis e as ações antes da execução."
+  },
+  {
+   "id": "Q5S-10",
+   "tema": "qualidade-5s",
+   "pergunta": "No PDCA, o que deve ser feito na etapa D?",
+   "alternativas": [
+    "Verificar os resultados antes de executar qualquer ação",
+    "Descartar os dados coletados",
+    "Executar o plano, preferencialmente em pequena escala, e registrar o que acontece",
+    "Definir novos objetivos sem acompanhamento"
+   ],
+   "correta": 2,
+   "resposta": "Executar o plano, preferencialmente em pequena escala, e registrar o que acontece",
+   "aceitar": [
+    "executar o plano",
+    "do"
+   ],
+   "explicacao": "A execução controlada permite testar as ações e coletar evidências sobre seus efeitos."
+  },
+  {
+   "id": "Q5S-11",
+   "tema": "qualidade-5s",
+   "pergunta": "Qual é o objetivo da etapa C do PDCA?",
+   "alternativas": [
+    "Comparar os resultados obtidos com as metas e verificar se as ações funcionaram",
+    "Cancelar todas as medições",
+    "Contratar novos fornecedores",
+    "Reescrever o planejamento sem dados"
+   ],
+   "correta": 0,
+   "resposta": "Comparar os resultados obtidos com as metas e verificar se as ações funcionaram",
+   "aceitar": [
+    "checar os resultados",
+    "check"
+   ],
+   "explicacao": "A checagem usa dados para distinguir melhoria real, ausência de efeito e efeitos colaterais."
+  },
+  {
+   "id": "Q5S-12",
+   "tema": "qualidade-5s",
+   "pergunta": "Na etapa A do PDCA, quando uma ação deu certo, o que é mais adequado?",
+   "alternativas": [
+    "Abandonar o procedimento",
+    "Guardar o resultado apenas na memória",
+    "Repetir a ação em outro problema sem avaliar",
+    "Padronizar a melhoria e planejar o próximo ciclo"
+   ],
+   "correta": 3,
+   "resposta": "Padronizar a melhoria e planejar o próximo ciclo",
+   "aceitar": [
+    "padronizar a melhoria",
+    "act"
+   ],
+   "explicacao": "Padronizar consolida o ganho; o ciclo seguinte pode tratar novas causas ou oportunidades."
+  },
+  {
+   "id": "Q5S-13",
+   "tema": "qualidade-5s",
+   "pergunta": "Por que o PDCA é chamado de ciclo?",
+   "alternativas": [
+    "Porque cada etapa só pode ser feita uma vez",
+    "Porque a revisão e a padronização alimentam um novo planejamento",
+    "Porque não permite ajustes após a verificação",
+    "Porque os resultados são sempre idênticos"
+   ],
+   "correta": 1,
+   "resposta": "Porque a revisão e a padronização alimentam um novo planejamento",
+   "aceitar": [
+    "melhoria contínua",
+    "ciclo de melhoria"
+   ],
+   "explicacao": "O PDCA organiza a melhoria contínua em ciclos consecutivos de planejamento, execução, verificação e ação."
+  },
+  {
+   "id": "Q5S-14",
+   "tema": "qualidade-5s",
+   "pergunta": "Para que serve o diagrama de Ishikawa, também chamado de espinha de peixe?",
+   "alternativas": [
+    "Para calcular o lucro por produto",
+    "Para organizar cronogramas de pagamento",
+    "Para explorar e organizar possíveis causas de um problema",
+    "Para medir a altura de uma peça"
+   ],
+   "correta": 2,
+   "resposta": "Para explorar e organizar possíveis causas de um problema",
+   "aceitar": [
+    "analisar causas",
+    "diagrama de causa e efeito"
+   ],
+   "explicacao": "O diagrama ajuda a equipe a levantar causas possíveis sem confundi-las com o efeito observado."
+  },
+  {
+   "id": "Q5S-15",
+   "tema": "qualidade-5s",
+   "pergunta": "Qual conjunto representa categorias comuns dos 6M usadas no Ishikawa?",
+   "alternativas": [
+    "Mão de obra, método, máquina, material, medida e meio ambiente",
+    "Marketing, moeda, mercado, meta, missão e mídia",
+    "Mensagem, mídia, marca, margem, meta e mapa",
+    "Matéria, molde, montagem, manutenção, medida e marketing"
+   ],
+   "correta": 0,
+   "resposta": "Mão de obra, método, máquina, material, medida e meio ambiente",
+   "aceitar": [
+    "mão de obra método máquina material medida meio ambiente",
+    "6m"
+   ],
+   "explicacao": "As categorias orientam a investigação, mas devem ser adaptadas ao processo e às evidências disponíveis."
+  },
+  {
+   "id": "Q5S-16",
+   "tema": "qualidade-5s",
+   "pergunta": "O princípio de Pareto, aplicado à qualidade, sugere que:",
+   "alternativas": [
+    "Todos os defeitos têm exatamente o mesmo custo",
+    "Os resultados dependem apenas da sorte",
+    "A qualidade deve ser inspecionada somente no cliente",
+    "Uma parte pequena das causas pode responder pela maior parte dos problemas"
+   ],
+   "correta": 3,
+   "resposta": "Uma parte pequena das causas pode responder pela maior parte dos problemas",
+   "aceitar": [
+    "poucas causas vitais",
+    "80 20"
+   ],
+   "explicacao": "Pareto ajuda a priorizar as causas ou defeitos que mais contribuem para o resultado, sem presumir uma proporção exata universal."
+  },
+  {
+   "id": "Q5S-17",
+   "tema": "qualidade-5s",
+   "pergunta": "Como um gráfico de Pareto normalmente organiza as categorias de defeitos?",
+   "alternativas": [
+    "Em ordem alfabética",
+    "Em ordem decrescente de frequência ou impacto, com uma linha acumulada",
+    "Em ordem crescente de frequência",
+    "Aleatoriamente"
+   ],
+   "correta": 1,
+   "resposta": "Em ordem decrescente de frequência ou impacto, com uma linha acumulada",
+   "aceitar": [
+    "mais frequentes primeiro",
+    "barras decrescentes e linha acumulada"
+   ],
+   "explicacao": "A ordem decrescente destaca os poucos itens que merecem atenção prioritária."
+  },
+  {
+   "id": "Q5S-18",
+   "tema": "qualidade-5s",
+   "pergunta": "Uma equipe tem dados de vários defeitos e quer decidir por onde começar. Qual ferramenta é mais direta?",
+   "alternativas": [
+    "Diagrama de Pareto",
+    "Diagrama de dispersão",
+    "Fluxograma",
+    "Histograma"
+   ],
+   "correta": 0,
+   "resposta": "Diagrama de Pareto",
+   "aceitar": [
+    "pareto",
+    "gráfico de pareto"
+   ],
+   "explicacao": "O Pareto compara a contribuição das categorias e apoia a escolha das causas vitais."
+  },
+  {
+   "id": "Q5S-19",
+   "tema": "qualidade-5s",
+   "pergunta": "O que um histograma mostra?",
+   "alternativas": [
+    "A relação entre duas variáveis numéricas",
+    "A sequência de etapas de um processo",
+    "A distribuição de frequência de valores em classes ou intervalos",
+    "A hierarquia de cargos da empresa"
+   ],
+   "correta": 2,
+   "resposta": "A distribuição de frequência de valores em classes ou intervalos",
+   "aceitar": [
+    "distribuição de frequência",
+    "histograma"
+   ],
+   "explicacao": "O histograma revela centro, dispersão e formato da distribuição de uma característica medida."
+  },
+  {
+   "id": "Q5S-20",
+   "tema": "qualidade-5s",
+   "pergunta": "Para que serve um gráfico de controle?",
+   "alternativas": [
+    "Para substituir a especificação do produto",
+    "Para listar fornecedores em ordem alfabética",
+    "Para desenhar o layout da fábrica",
+    "Para acompanhar a variação de um processo ao longo do tempo e identificar sinais de instabilidade"
+   ],
+   "correta": 3,
+   "resposta": "Para acompanhar a variação de um processo ao longo do tempo e identificar sinais de instabilidade",
+   "aceitar": [
+    "monitorar variação ao longo do tempo",
+    "gráfico de controle"
+   ],
+   "explicacao": "Limites de controle ajudam a distinguir variação comum de sinais que exigem investigação especial."
+  },
+  {
+   "id": "Q5S-21",
+   "tema": "qualidade-5s",
+   "pergunta": "Qual é a função de uma folha de verificação?",
+   "alternativas": [
+    "Calcular automaticamente o salário da equipe",
+    "Registrar dados de forma simples e padronizada durante a operação",
+    "Criar campanhas de marketing",
+    "Substituir todos os procedimentos da qualidade"
+   ],
+   "correta": 1,
+   "resposta": "Registrar dados de forma simples e padronizada durante a operação",
+   "aceitar": [
+    "coletar e registrar dados",
+    "check sheet"
+   ],
+   "explicacao": "Uma folha bem desenhada facilita a coleta consistente de frequências, locais e tipos de defeito."
+  },
+  {
+   "id": "Q5S-22",
+   "tema": "qualidade-5s",
+   "pergunta": "O que significa estratificar dados de qualidade?",
+   "alternativas": [
+    "Separar os dados por grupos como máquina, turno, fornecedor ou produto para compará-los",
+    "Somar todos os resultados em um único total",
+    "Excluir os valores que parecem diferentes",
+    "Ordenar as perguntas de um questionário"
+   ],
+   "correta": 0,
+   "resposta": "Separar os dados por grupos como máquina, turno, fornecedor ou produto para compará-los",
+   "aceitar": [
+    "separar por grupos",
+    "estratificação"
+   ],
+   "explicacao": "A estratificação pode revelar diferenças entre grupos que ficam escondidas no total geral."
+  },
+  {
+   "id": "Q5S-23",
+   "tema": "qualidade-5s",
+   "pergunta": "Um diagrama de dispersão é usado principalmente para:",
+   "alternativas": [
+    "Representar a sequência de atividades de um processo",
+    "Mostrar apenas frequências acumuladas",
+    "Explorar a possível relação entre duas variáveis numéricas",
+    "Listar causas em categorias"
+   ],
+   "correta": 2,
+   "resposta": "Explorar a possível relação entre duas variáveis numéricas",
+   "aceitar": [
+    "relação entre duas variáveis",
+    "scatter plot"
+   ],
+   "explicacao": "O gráfico sugere padrões de associação, mas correlação não prova causalidade."
+  },
+  {
+   "id": "Q5S-24",
+   "tema": "qualidade-5s",
+   "pergunta": "Qual ferramenta representa graficamente as etapas, decisões e caminhos de um processo?",
+   "alternativas": [
+    "Histograma",
+    "Gráfico de Pareto",
+    "Folha de verificação",
+    "Fluxograma"
+   ],
+   "correta": 3,
+   "resposta": "Fluxograma",
+   "aceitar": [
+    "fluxograma",
+    "flowchart"
+   ],
+   "explicacao": "O fluxograma ajuda a entender o processo real e a identificar pontos de espera, retrabalho e decisão."
+  },
+  {
+   "id": "Q5S-25",
+   "tema": "qualidade-5s",
+   "pergunta": "O que é um dispositivo poka-yoke?",
+   "alternativas": [
+    "Um relatório mensal de vendas",
+    "Um mecanismo ou procedimento que impede ou detecta erros antes que avancem",
+    "Um tipo de auditoria financeira",
+    "Um gráfico de causa e efeito"
+   ],
+   "correta": 1,
+   "resposta": "Um mecanismo ou procedimento que impede ou detecta erros antes que avancem",
+   "aceitar": [
+    "à prova de erros",
+    "poka yoke"
+   ],
+   "explicacao": "O poka-yoke reduz a dependência de atenção e memória, por exemplo com encaixe único ou validação obrigatória."
+  },
+  {
+   "id": "Q5S-26",
+   "tema": "qualidade-5s",
+   "pergunta": "Por que a padronização de um procedimento operacional ajuda a qualidade?",
+   "alternativas": [
+    "Porque reduz variações desnecessárias e facilita treinamento, auditoria e melhoria",
+    "Porque impede qualquer alteração futura",
+    "Porque elimina a necessidade de medir resultados",
+    "Porque garante que todos os clientes fiquem satisfeitos"
+   ],
+   "correta": 0,
+   "resposta": "Porque reduz variações desnecessárias e facilita treinamento, auditoria e melhoria",
+   "aceitar": [
+    "reduz variação",
+    "procedimento padrão"
+   ],
+   "explicacao": "Um padrão claro preserva o conhecimento atual e cria uma base para melhorias posteriores."
+  },
+  {
+   "id": "Q5S-27",
+   "tema": "qualidade-5s",
+   "pergunta": "No contexto de controle estatístico de processo, variação comum é aquela:",
+   "alternativas": [
+    "Causada por um evento isolado e facilmente identificável",
+    "Que aparece apenas em um turno específico",
+    "Inerente ao sistema e presente de forma relativamente consistente ao longo do tempo",
+    "Que sempre deve ser eliminada sem analisar o processo"
+   ],
+   "correta": 2,
+   "resposta": "Inerente ao sistema e presente de forma relativamente consistente ao longo do tempo",
+   "aceitar": [
+    "variação natural do processo",
+    "causas comuns"
+   ],
+   "explicacao": "A variação comum pertence ao sistema; reduzi-la costuma exigir mudanças no processo, não apenas ajustes pontuais."
+  },
+  {
+   "id": "Q5S-28",
+   "tema": "qualidade-5s",
+   "pergunta": "Qual situação sugere uma causa especial de variação?",
+   "alternativas": [
+    "Pequenas oscilações habíveis em torno da média",
+    "Dados dentro dos limites sem padrão adicional",
+    "Variação constante entre lotes ao longo de meses",
+    "Um ponto fora dos limites de controle ou uma sequência incomum de pontos"
+   ],
+   "correta": 3,
+   "resposta": "Um ponto fora dos limites de controle ou uma sequência incomum de pontos",
+   "aceitar": [
+    "ponto fora dos limites",
+    "causa especial"
+   ],
+   "explicacao": "Sinais específicos no gráfico de controle indicam que uma causa excepcional deve ser investigada."
+  },
+  {
+   "id": "Q5S-29",
+   "tema": "qualidade-5s",
+   "pergunta": "Qual afirmação diferencia prevenção de inspeção final?",
+   "alternativas": [
+    "Prevenção encontra defeitos depois que o produto está pronto; inspeção evita que eles ocorram",
+    "Prevenção atua nas causas para evitar defeitos; inspeção final identifica produtos não conformes depois da produção",
+    "As duas são sinônimos e acontecem no mesmo momento",
+    "Inspeção final elimina todas as causas do processo"
+   ],
+   "correta": 1,
+   "resposta": "Prevenção atua nas causas para evitar defeitos; inspeção final identifica produtos não conformes depois da produção",
+   "aceitar": [
+    "prevenir é melhor que inspecionar",
+    "prevenção evita defeitos"
+   ],
+   "explicacao": "A inspeção contém defeitos, enquanto as ações preventivas reduzem a probabilidade de que eles sejam produzidos."
+  },
+  {
+   "id": "Q5S-30",
+   "tema": "qualidade-5s",
+   "pergunta": "Em uma auditoria de acompanhamento do 5S, qual evidência mostra sustentação do programa?",
+   "alternativas": [
+    "Os padrões continuam visíveis, os itens têm lugar definido e a equipe corrige anormalidades rotineiramente",
+    "A organização aparece apenas no dia da visita",
+    "As etiquetas e os procedimentos foram retirados",
+    "Cada turno adota um critério diferente sem registro"
+   ],
+   "correta": 0,
+   "resposta": "Os padrões continuam visíveis, os itens têm lugar definido e a equipe corrige anormalidades rotineiramente",
+   "aceitar": [
+    "padrões mantidos e melhoria contínua",
+    "auditoria 5s"
+   ],
+   "explicacao": "A sustentação aparece na rotina e na correção das anormalidades, não apenas na aparência de uma inspeção isolada."
+  }
+ ]
+}
